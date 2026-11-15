@@ -1,0 +1,133 @@
+dataset,subject,model,condition,acc,episodes
+UCI HAR,30,protonet,H-gait-k1-strat,0.6262,100
+UCI HAR,17,protonet,H-gait-k1-strat,0.6332,100
+UCI HAR,8,protonet,H-gait-k1-strat,0.61,100
+UCI HAR,26,protonet,H-gait-k1-strat,0.6438,100
+UCI HAR,25,protonet,H-gait-k1-strat,0.62,100
+UCI HAR,23,protonet,H-gait-k1-strat,0.6118,100
+UCI HAR,30,protonet,_done,0.0,1
+UCI HAR,17,protonet,_done,0.0,1
+UCI HAR,8,protonet,_done,0.0,1
+UCI HAR,26,protonet,_done,0.0,1
+UCI HAR,25,protonet,_done,0.0,1
+UCI HAR,23,protonet,_done,0.0,1
+UCI HAR,6,protonet,H-gait-k1-strat,0.4868,100
+UCI HAR,22,protonet,H-gait-k1-strat,0.5154,100
+UCI HAR,27,protonet,H-gait-k1-strat,0.5056,100
+UCI HAR,11,protonet,H-gait-k1-strat,0.5438,100
+UCI HAR,20,protonet,H-gait-k1-strat,0.5112,100
+UCI HAR,21,protonet,H-gait-k1-strat,0.5294,100
+UCI HAR,6,protonet,_done,0.0,1
+UCI HAR,22,protonet,_done,0.0,1
+UCI HAR,27,protonet,_done,0.0,1
+UCI HAR,11,protonet,_done,0.0,1
+UCI HAR,20,protonet,_done,0.0,1
+UCI HAR,21,protonet,_done,0.0,1
+UCI HAR,10,protonet,H-gait-k1-strat,0.3884,100
+UCI HAR,7,protonet,H-gait-k1-strat,0.4258,100
+UCI HAR,19,protonet,H-gait-k1-strat,0.3908,100
+UCI HAR,4,protonet,H-gait-k1-strat,0.4478,100
+UCI HAR,1,protonet,H-gait-k1-strat,0.4192,100
+UCI HAR,16,protonet,H-gait-k1-strat,0.3972,100
+UCI HAR,10,protonet,_done,0.0,1
+UCI HAR,7,protonet,_done,0.0,1
+UCI HAR,19,protonet,_done,0.0,1
+UCI HAR,4,protonet,_done,0.0,1
+UCI HAR,1,protonet,_done,0.0,1
+UCI HAR,16,protonet,_done,0.0,1
+UCI HAR,18,protonet,H-gait-k1-strat,0.322,100
+UCI HAR,24,protonet,H-gait-k1-strat,0.3216,100
+UCI HAR,13,protonet,H-gait-k1-strat,0.357,100
+UCI HAR,12,protonet,H-gait-k1-strat,0.3172,100
+UCI HAR,15,protonet,H-gait-k1-strat,0.3112,100
+UCI HAR,29,protonet,H-gait-k1-strat,0.3494,100
+UCI HAR,18,protonet,_done,0.0,1
+UCI HAR,24,protonet,_done,0.0,1
+UCI HAR,13,protonet,_done,0.0,1
+UCI HAR,12,protonet,_done,0.0,1
+UCI HAR,15,protonet,_done,0.0,1
+UCI HAR,29,protonet,_done,0.0,1
+UCI HAR,3,protonet,H-gait-k1-strat,0.576,100
+UCI HAR,5,protonet,H-gait-k1-strat,0.5906,100
+UCI HAR,28,protonet,H-gait-k1-strat,0.5834,100
+UCI HAR,2,protonet,H-gait-k1-strat,0.5968,100
+UCI HAR,14,protonet,H-gait-k1-strat,0.6168,100
+UCI HAR,9,protonet,H-gait-k1-strat,0.6022,100
+UCI HAR,3,protonet,_done,0.0,1
+UCI HAR,5,protonet,_done,0.0,1
+UCI HAR,28,protonet,_done,0.0,1
+UCI HAR,2,protonet,_done,0.0,1
+UCI HAR,14,protonet,_done,0.0,1
+UCI HAR,9,protonet,_done,0.0,1
+WISDM,28,protonet,H-gait-k1-strat,0.482,100
+WISDM,19,protonet,H-gait-k1-strat,0.4578,100
+WISDM,27,protonet,H-gait-k1-strat,0.4568,100
+WISDM,6,protonet,H-gait-k1-strat,0.474,100
+WISDM,5,protonet,H-gait-k1-strat,0.4818,100
+WISDM,24,protonet,H-gait-k1-strat,0.457,100
+WISDM,36,protonet,H-gait-k1-strat,0.476,100
+WISDM,8,protonet,H-gait-k1-strat,0.4576,100
+WISDM,28,protonet,_done,0.0,1
+WISDM,19,protonet,_done,0.0,1
+WISDM,27,protonet,_done,0.0,1
+WISDM,6,protonet,_done,0.0,1
+WISDM,5,protonet,_done,0.0,1
+WISDM,24,protonet,_done,0.0,1
+WISDM,36,protonet,_done,0.0,1
+WISDM,8,protonet,_done,0.0,1
+WISDM,26,protonet,H-gait-k1-strat,0.5542,100
+WISDM,33,protonet,H-gait-k1-strat,0.5434,100
+WISDM,11,protonet,H-gait-k1-strat,0.5348,100
+WISDM,23,protonet,H-gait-k1-strat,0.561,100
+WISDM,21,protonet,H-gait-k1-strat,0.5432,100
+WISDM,34,protonet,H-gait-k1-strat,0.5194,100
+WISDM,17,protonet,H-gait-k1-strat,0.551,100
+WISDM,26,protonet,_done,0.0,1
+WISDM,33,protonet,_done,0.0,1
+WISDM,11,protonet,_done,0.0,1
+WISDM,23,protonet,_done,0.0,1
+WISDM,21,protonet,_done,0.0,1
+WISDM,34,protonet,_done,0.0,1
+WISDM,17,protonet,_done,0.0,1
+WISDM,7,protonet,H-gait-k1-strat,0.4802,100
+WISDM,25,protonet,H-gait-k1-strat,0.4614,100
+WISDM,30,protonet,H-gait-k1-strat,0.4984,100
+WISDM,29,protonet,H-gait-k1-strat,0.4848,100
+WISDM,10,protonet,H-gait-k1-strat,0.4954,100
+WISDM,31,protonet,H-gait-k1-strat,0.4754,100
+WISDM,20,protonet,H-gait-k1-strat,0.47,100
+WISDM,7,protonet,_done,0.0,1
+WISDM,25,protonet,_done,0.0,1
+WISDM,30,protonet,_done,0.0,1
+WISDM,29,protonet,_done,0.0,1
+WISDM,10,protonet,_done,0.0,1
+WISDM,31,protonet,_done,0.0,1
+WISDM,20,protonet,_done,0.0,1
+WISDM,4,protonet,H-gait-k1-strat,0.5388,100
+WISDM,1,protonet,H-gait-k1-strat,0.5292,100
+WISDM,16,protonet,H-gait-k1-strat,0.5678,100
+WISDM,18,protonet,H-gait-k1-strat,0.5414,100
+WISDM,32,protonet,H-gait-k1-strat,0.5464,100
+WISDM,13,protonet,H-gait-k1-strat,0.5366,100
+WISDM,22,protonet,H-gait-k1-strat,0.5536,100
+WISDM,4,protonet,_done,0.0,1
+WISDM,1,protonet,_done,0.0,1
+WISDM,16,protonet,_done,0.0,1
+WISDM,18,protonet,_done,0.0,1
+WISDM,32,protonet,_done,0.0,1
+WISDM,13,protonet,_done,0.0,1
+WISDM,22,protonet,_done,0.0,1
+WISDM,12,protonet,H-gait-k1-strat,0.4366,100
+WISDM,15,protonet,H-gait-k1-strat,0.423,100
+WISDM,35,protonet,H-gait-k1-strat,0.4388,100
+WISDM,3,protonet,H-gait-k1-strat,0.4392,100
+WISDM,2,protonet,H-gait-k1-strat,0.4486,100
+WISDM,14,protonet,H-gait-k1-strat,0.4608,100
+WISDM,9,protonet,H-gait-k1-strat,0.4296,100
+WISDM,12,protonet,_done,0.0,1
+WISDM,15,protonet,_done,0.0,1
+WISDM,35,protonet,_done,0.0,1
+WISDM,3,protonet,_done,0.0,1
+WISDM,2,protonet,_done,0.0,1
+WISDM,14,protonet,_done,0.0,1
+WISDM,9,protonet,_done,0.0,1

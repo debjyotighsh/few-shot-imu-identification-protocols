@@ -1,0 +1,133 @@
+dataset,subject,model,condition,acc,episodes
+UCI HAR,30,mldsta_looT_separate_g010s05,F,0.6756,100
+UCI HAR,17,mldsta_looT_separate_g010s05,F,0.6508,100
+UCI HAR,8,mldsta_looT_separate_g010s05,F,0.6428,100
+UCI HAR,26,mldsta_looT_separate_g010s05,F,0.6742,100
+UCI HAR,25,mldsta_looT_separate_g010s05,F,0.6646,100
+UCI HAR,23,mldsta_looT_separate_g010s05,F,0.6676,100
+UCI HAR,30,mldsta_looT_separate,_done,0.0,1
+UCI HAR,17,mldsta_looT_separate,_done,0.0,1
+UCI HAR,8,mldsta_looT_separate,_done,0.0,1
+UCI HAR,26,mldsta_looT_separate,_done,0.0,1
+UCI HAR,25,mldsta_looT_separate,_done,0.0,1
+UCI HAR,23,mldsta_looT_separate,_done,0.0,1
+UCI HAR,6,mldsta_looT_separate_g010s05,F,0.8532,100
+UCI HAR,22,mldsta_looT_separate_g010s05,F,0.8666,100
+UCI HAR,27,mldsta_looT_separate_g010s05,F,0.8628,100
+UCI HAR,11,mldsta_looT_separate_g010s05,F,0.8696,100
+UCI HAR,20,mldsta_looT_separate_g010s05,F,0.8524,100
+UCI HAR,21,mldsta_looT_separate_g010s05,F,0.8654,100
+UCI HAR,6,mldsta_looT_separate,_done,0.0,1
+UCI HAR,22,mldsta_looT_separate,_done,0.0,1
+UCI HAR,27,mldsta_looT_separate,_done,0.0,1
+UCI HAR,11,mldsta_looT_separate,_done,0.0,1
+UCI HAR,20,mldsta_looT_separate,_done,0.0,1
+UCI HAR,21,mldsta_looT_separate,_done,0.0,1
+UCI HAR,10,mldsta_looT_separate_g010s05,F,0.6526,100
+UCI HAR,7,mldsta_looT_separate_g010s05,F,0.637,100
+UCI HAR,19,mldsta_looT_separate_g010s05,F,0.6564,100
+UCI HAR,4,mldsta_looT_separate_g010s05,F,0.6438,100
+UCI HAR,1,mldsta_looT_separate_g010s05,F,0.6412,100
+UCI HAR,16,mldsta_looT_separate_g010s05,F,0.6234,100
+UCI HAR,10,mldsta_looT_separate,_done,0.0,1
+UCI HAR,7,mldsta_looT_separate,_done,0.0,1
+UCI HAR,19,mldsta_looT_separate,_done,0.0,1
+UCI HAR,4,mldsta_looT_separate,_done,0.0,1
+UCI HAR,1,mldsta_looT_separate,_done,0.0,1
+UCI HAR,16,mldsta_looT_separate,_done,0.0,1
+UCI HAR,18,mldsta_looT_separate_g010s05,F,0.4332,100
+UCI HAR,24,mldsta_looT_separate_g010s05,F,0.4958,100
+UCI HAR,13,mldsta_looT_separate_g010s05,F,0.4588,100
+UCI HAR,12,mldsta_looT_separate_g010s05,F,0.4334,100
+UCI HAR,15,mldsta_looT_separate_g010s05,F,0.4674,100
+UCI HAR,29,mldsta_looT_separate_g010s05,F,0.4704,100
+UCI HAR,18,mldsta_looT_separate,_done,0.0,1
+UCI HAR,24,mldsta_looT_separate,_done,0.0,1
+UCI HAR,13,mldsta_looT_separate,_done,0.0,1
+UCI HAR,12,mldsta_looT_separate,_done,0.0,1
+UCI HAR,15,mldsta_looT_separate,_done,0.0,1
+UCI HAR,29,mldsta_looT_separate,_done,0.0,1
+UCI HAR,3,mldsta_looT_separate_g010s05,F,0.6852,100
+UCI HAR,5,mldsta_looT_separate_g010s05,F,0.7024,100
+UCI HAR,28,mldsta_looT_separate_g010s05,F,0.6846,100
+UCI HAR,2,mldsta_looT_separate_g010s05,F,0.6558,100
+UCI HAR,14,mldsta_looT_separate_g010s05,F,0.6986,100
+UCI HAR,9,mldsta_looT_separate_g010s05,F,0.6684,100
+UCI HAR,3,mldsta_looT_separate,_done,0.0,1
+UCI HAR,5,mldsta_looT_separate,_done,0.0,1
+UCI HAR,28,mldsta_looT_separate,_done,0.0,1
+UCI HAR,2,mldsta_looT_separate,_done,0.0,1
+UCI HAR,14,mldsta_looT_separate,_done,0.0,1
+UCI HAR,9,mldsta_looT_separate,_done,0.0,1
+WISDM,28,mldsta_looT_separate_g010s05,F,0.5306,100
+WISDM,19,mldsta_looT_separate_g010s05,F,0.5078,100
+WISDM,27,mldsta_looT_separate_g010s05,F,0.4764,100
+WISDM,6,mldsta_looT_separate_g010s05,F,0.5046,100
+WISDM,5,mldsta_looT_separate_g010s05,F,0.5104,100
+WISDM,24,mldsta_looT_separate_g010s05,F,0.5068,100
+WISDM,36,mldsta_looT_separate_g010s05,F,0.5176,100
+WISDM,8,mldsta_looT_separate_g010s05,F,0.498,100
+WISDM,28,mldsta_looT_separate,_done,0.0,1
+WISDM,19,mldsta_looT_separate,_done,0.0,1
+WISDM,27,mldsta_looT_separate,_done,0.0,1
+WISDM,6,mldsta_looT_separate,_done,0.0,1
+WISDM,5,mldsta_looT_separate,_done,0.0,1
+WISDM,24,mldsta_looT_separate,_done,0.0,1
+WISDM,36,mldsta_looT_separate,_done,0.0,1
+WISDM,8,mldsta_looT_separate,_done,0.0,1
+WISDM,26,mldsta_looT_separate_g010s05,F,0.5594,100
+WISDM,33,mldsta_looT_separate_g010s05,F,0.517,100
+WISDM,11,mldsta_looT_separate_g010s05,F,0.5344,100
+WISDM,23,mldsta_looT_separate_g010s05,F,0.5614,100
+WISDM,21,mldsta_looT_separate_g010s05,F,0.5572,100
+WISDM,34,mldsta_looT_separate_g010s05,F,0.5332,100
+WISDM,17,mldsta_looT_separate_g010s05,F,0.5156,100
+WISDM,26,mldsta_looT_separate,_done,0.0,1
+WISDM,33,mldsta_looT_separate,_done,0.0,1
+WISDM,11,mldsta_looT_separate,_done,0.0,1
+WISDM,23,mldsta_looT_separate,_done,0.0,1
+WISDM,21,mldsta_looT_separate,_done,0.0,1
+WISDM,34,mldsta_looT_separate,_done,0.0,1
+WISDM,17,mldsta_looT_separate,_done,0.0,1
+WISDM,7,mldsta_looT_separate_g010s05,F,0.5632,100
+WISDM,25,mldsta_looT_separate_g010s05,F,0.5286,100
+WISDM,30,mldsta_looT_separate_g010s05,F,0.5354,100
+WISDM,29,mldsta_looT_separate_g010s05,F,0.5634,100
+WISDM,10,mldsta_looT_separate_g010s05,F,0.552,100
+WISDM,31,mldsta_looT_separate_g010s05,F,0.5416,100
+WISDM,20,mldsta_looT_separate_g010s05,F,0.5124,100
+WISDM,7,mldsta_looT_separate,_done,0.0,1
+WISDM,25,mldsta_looT_separate,_done,0.0,1
+WISDM,30,mldsta_looT_separate,_done,0.0,1
+WISDM,29,mldsta_looT_separate,_done,0.0,1
+WISDM,10,mldsta_looT_separate,_done,0.0,1
+WISDM,31,mldsta_looT_separate,_done,0.0,1
+WISDM,20,mldsta_looT_separate,_done,0.0,1
+WISDM,4,mldsta_looT_separate_g010s05,F,0.5878,100
+WISDM,1,mldsta_looT_separate_g010s05,F,0.611,100
+WISDM,16,mldsta_looT_separate_g010s05,F,0.6424,100
+WISDM,18,mldsta_looT_separate_g010s05,F,0.6176,100
+WISDM,32,mldsta_looT_separate_g010s05,F,0.6294,100
+WISDM,13,mldsta_looT_separate_g010s05,F,0.6346,100
+WISDM,22,mldsta_looT_separate_g010s05,F,0.6294,100
+WISDM,4,mldsta_looT_separate,_done,0.0,1
+WISDM,1,mldsta_looT_separate,_done,0.0,1
+WISDM,16,mldsta_looT_separate,_done,0.0,1
+WISDM,18,mldsta_looT_separate,_done,0.0,1
+WISDM,32,mldsta_looT_separate,_done,0.0,1
+WISDM,13,mldsta_looT_separate,_done,0.0,1
+WISDM,22,mldsta_looT_separate,_done,0.0,1
+WISDM,12,mldsta_looT_separate_g010s05,F,0.4868,100
+WISDM,15,mldsta_looT_separate_g010s05,F,0.4502,100
+WISDM,35,mldsta_looT_separate_g010s05,F,0.488,100
+WISDM,3,mldsta_looT_separate_g010s05,F,0.4498,100
+WISDM,2,mldsta_looT_separate_g010s05,F,0.4406,100
+WISDM,14,mldsta_looT_separate_g010s05,F,0.4582,100
+WISDM,9,mldsta_looT_separate_g010s05,F,0.4164,100
+WISDM,12,mldsta_looT_separate,_done,0.0,1
+WISDM,15,mldsta_looT_separate,_done,0.0,1
+WISDM,35,mldsta_looT_separate,_done,0.0,1
+WISDM,3,mldsta_looT_separate,_done,0.0,1
+WISDM,2,mldsta_looT_separate,_done,0.0,1
+WISDM,14,mldsta_looT_separate,_done,0.0,1
+WISDM,9,mldsta_looT_separate,_done,0.0,1

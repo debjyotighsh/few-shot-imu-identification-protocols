@@ -1,0 +1,10 @@
+dataset,subject,model,condition,acc,episodes
+UCI HAR,1,mldsta_shared,A,0.98148,600
+UCI HAR,1,mldsta_shared,B,0.98433,600
+UCI HAR,1,mldsta_shared,H-har-k1,0.82565,600
+UCI HAR,1,mldsta_shared,H-har-k3,0.96767,600
+UCI HAR,1,mldsta_shared,C,0.9923,600
+UCI HAR,1,mldsta_shared,D,0.99177,600
+UCI HAR,1,mldsta_shared,E,0.89097,600
+UCI HAR,1,mldsta_shared,F,0.62633,600
+UCI HAR,1,mldsta_shared,H-gait-k1,0.48663,600

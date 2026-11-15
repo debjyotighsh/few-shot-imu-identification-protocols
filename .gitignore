@@ -1,0 +1,20 @@
+# datasets (download separately, see README.md)
+data/
+UCI HAR Dataset/
+Wisdm/
+
+# caches, models, logs
+results_audit/**/*.npz
+*.pt
+*.log
+__pycache__/
+*.pyc
+
+# Kaggle bundles built by make_*_bundle.py (the kaggle/ folder is tracked)
+/kaggle_*/
+*.zip
+
+# generated LaTeX tables and figures
+paper/
+
+.claude/

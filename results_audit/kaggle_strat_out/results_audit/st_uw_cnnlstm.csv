@@ -1,0 +1,199 @@
+dataset,subject,model,condition,acc,episodes
+UCI HAR,30,cnnlstm,D-strat,0.8102,100
+UCI HAR,30,cnnlstm,F-strat,0.6396,100
+UCI HAR,17,cnnlstm,D-strat,0.6572,100
+UCI HAR,17,cnnlstm,F-strat,0.6272,100
+UCI HAR,8,cnnlstm,D-strat,0.6842,100
+UCI HAR,8,cnnlstm,F-strat,0.588,100
+UCI HAR,26,cnnlstm,D-strat,0.8444,100
+UCI HAR,26,cnnlstm,F-strat,0.6046,100
+UCI HAR,25,cnnlstm,D-strat,0.7586,100
+UCI HAR,25,cnnlstm,F-strat,0.59,100
+UCI HAR,23,cnnlstm,D-strat,0.7818,100
+UCI HAR,23,cnnlstm,F-strat,0.6432,100
+UCI HAR,30,cnnlstm,_done,0.0,1
+UCI HAR,17,cnnlstm,_done,0.0,1
+UCI HAR,8,cnnlstm,_done,0.0,1
+UCI HAR,26,cnnlstm,_done,0.0,1
+UCI HAR,25,cnnlstm,_done,0.0,1
+UCI HAR,23,cnnlstm,_done,0.0,1
+UCI HAR,6,cnnlstm,D-strat,0.712,100
+UCI HAR,6,cnnlstm,F-strat,0.5422,100
+UCI HAR,22,cnnlstm,D-strat,0.6242,100
+UCI HAR,22,cnnlstm,F-strat,0.473,100
+UCI HAR,27,cnnlstm,D-strat,0.6112,100
+UCI HAR,27,cnnlstm,F-strat,0.5334,100
+UCI HAR,11,cnnlstm,D-strat,0.7604,100
+UCI HAR,11,cnnlstm,F-strat,0.5084,100
+UCI HAR,20,cnnlstm,D-strat,0.6554,100
+UCI HAR,20,cnnlstm,F-strat,0.5114,100
+UCI HAR,21,cnnlstm,D-strat,0.8026,100
+UCI HAR,21,cnnlstm,F-strat,0.5492,100
+UCI HAR,6,cnnlstm,_done,0.0,1
+UCI HAR,22,cnnlstm,_done,0.0,1
+UCI HAR,27,cnnlstm,_done,0.0,1
+UCI HAR,11,cnnlstm,_done,0.0,1
+UCI HAR,20,cnnlstm,_done,0.0,1
+UCI HAR,21,cnnlstm,_done,0.0,1
+UCI HAR,10,cnnlstm,D-strat,0.779,100
+UCI HAR,10,cnnlstm,F-strat,0.4248,100
+UCI HAR,7,cnnlstm,D-strat,0.7282,100
+UCI HAR,7,cnnlstm,F-strat,0.3976,100
+UCI HAR,19,cnnlstm,D-strat,0.6754,100
+UCI HAR,19,cnnlstm,F-strat,0.4004,100
+UCI HAR,4,cnnlstm,D-strat,0.8544,100
+UCI HAR,4,cnnlstm,F-strat,0.434,100
+UCI HAR,1,cnnlstm,D-strat,0.8186,100
+UCI HAR,1,cnnlstm,F-strat,0.4294,100
+UCI HAR,16,cnnlstm,D-strat,0.6962,100
+UCI HAR,16,cnnlstm,F-strat,0.3748,100
+UCI HAR,10,cnnlstm,_done,0.0,1
+UCI HAR,7,cnnlstm,_done,0.0,1
+UCI HAR,19,cnnlstm,_done,0.0,1
+UCI HAR,4,cnnlstm,_done,0.0,1
+UCI HAR,1,cnnlstm,_done,0.0,1
+UCI HAR,16,cnnlstm,_done,0.0,1
+UCI HAR,18,cnnlstm,D-strat,0.7028,100
+UCI HAR,18,cnnlstm,F-strat,0.3258,100
+UCI HAR,24,cnnlstm,D-strat,0.8006,100
+UCI HAR,24,cnnlstm,F-strat,0.3618,100
+UCI HAR,13,cnnlstm,D-strat,0.6598,100
+UCI HAR,13,cnnlstm,F-strat,0.3388,100
+UCI HAR,12,cnnlstm,D-strat,0.7002,100
+UCI HAR,12,cnnlstm,F-strat,0.3304,100
+UCI HAR,15,cnnlstm,D-strat,0.8246,100
+UCI HAR,15,cnnlstm,F-strat,0.328,100
+UCI HAR,29,cnnlstm,D-strat,0.9062,100
+UCI HAR,29,cnnlstm,F-strat,0.3622,100
+UCI HAR,18,cnnlstm,_done,0.0,1
+UCI HAR,24,cnnlstm,_done,0.0,1
+UCI HAR,13,cnnlstm,_done,0.0,1
+UCI HAR,12,cnnlstm,_done,0.0,1
+UCI HAR,15,cnnlstm,_done,0.0,1
+UCI HAR,29,cnnlstm,_done,0.0,1
+UCI HAR,3,cnnlstm,D-strat,0.688,100
+UCI HAR,3,cnnlstm,F-strat,0.7414,100
+UCI HAR,5,cnnlstm,D-strat,0.7268,100
+UCI HAR,5,cnnlstm,F-strat,0.7482,100
+UCI HAR,28,cnnlstm,D-strat,0.7248,100
+UCI HAR,28,cnnlstm,F-strat,0.7386,100
+UCI HAR,2,cnnlstm,D-strat,0.6918,100
+UCI HAR,2,cnnlstm,F-strat,0.7274,100
+UCI HAR,14,cnnlstm,D-strat,0.7424,100
+UCI HAR,14,cnnlstm,F-strat,0.7498,100
+UCI HAR,9,cnnlstm,D-strat,0.6154,100
+UCI HAR,9,cnnlstm,F-strat,0.6972,100
+UCI HAR,3,cnnlstm,_done,0.0,1
+UCI HAR,5,cnnlstm,_done,0.0,1
+UCI HAR,28,cnnlstm,_done,0.0,1
+UCI HAR,2,cnnlstm,_done,0.0,1
+UCI HAR,14,cnnlstm,_done,0.0,1
+UCI HAR,9,cnnlstm,_done,0.0,1
+WISDM,28,cnnlstm,D-strat,0.9636,100
+WISDM,28,cnnlstm,F-strat,0.6996,100
+WISDM,19,cnnlstm,D-strat,0.9418,100
+WISDM,19,cnnlstm,F-strat,0.698,100
+WISDM,27,cnnlstm,D-strat,0.8988,100
+WISDM,27,cnnlstm,F-strat,0.6656,100
+WISDM,6,cnnlstm,D-strat,0.918,100
+WISDM,6,cnnlstm,F-strat,0.6668,100
+WISDM,5,cnnlstm,D-strat,0.9554,100
+WISDM,5,cnnlstm,F-strat,0.704,100
+WISDM,24,cnnlstm,D-strat,0.941,100
+WISDM,24,cnnlstm,F-strat,0.689,100
+WISDM,36,cnnlstm,D-strat,0.9694,100
+WISDM,36,cnnlstm,F-strat,0.7088,100
+WISDM,8,cnnlstm,D-strat,0.889,100
+WISDM,8,cnnlstm,F-strat,0.6708,100
+WISDM,28,cnnlstm,_done,0.0,1
+WISDM,19,cnnlstm,_done,0.0,1
+WISDM,27,cnnlstm,_done,0.0,1
+WISDM,6,cnnlstm,_done,0.0,1
+WISDM,5,cnnlstm,_done,0.0,1
+WISDM,24,cnnlstm,_done,0.0,1
+WISDM,36,cnnlstm,_done,0.0,1
+WISDM,8,cnnlstm,_done,0.0,1
+WISDM,26,cnnlstm,D-strat,0.9358,100
+WISDM,26,cnnlstm,F-strat,0.7418,100
+WISDM,33,cnnlstm,D-strat,0.9172,100
+WISDM,33,cnnlstm,F-strat,0.7368,100
+WISDM,11,cnnlstm,D-strat,0.9012,100
+WISDM,11,cnnlstm,F-strat,0.75,100
+WISDM,23,cnnlstm,D-strat,0.946,100
+WISDM,23,cnnlstm,F-strat,0.7638,100
+WISDM,21,cnnlstm,D-strat,0.9494,100
+WISDM,21,cnnlstm,F-strat,0.754,100
+WISDM,34,cnnlstm,D-strat,0.8866,100
+WISDM,34,cnnlstm,F-strat,0.7244,100
+WISDM,17,cnnlstm,D-strat,0.9354,100
+WISDM,17,cnnlstm,F-strat,0.7734,100
+WISDM,26,cnnlstm,_done,0.0,1
+WISDM,33,cnnlstm,_done,0.0,1
+WISDM,11,cnnlstm,_done,0.0,1
+WISDM,23,cnnlstm,_done,0.0,1
+WISDM,21,cnnlstm,_done,0.0,1
+WISDM,34,cnnlstm,_done,0.0,1
+WISDM,17,cnnlstm,_done,0.0,1
+WISDM,7,cnnlstm,D-strat,0.9308,100
+WISDM,7,cnnlstm,F-strat,0.7478,100
+WISDM,25,cnnlstm,D-strat,0.9618,100
+WISDM,25,cnnlstm,F-strat,0.7476,100
+WISDM,30,cnnlstm,D-strat,0.9654,100
+WISDM,30,cnnlstm,F-strat,0.7676,100
+WISDM,29,cnnlstm,D-strat,0.9464,100
+WISDM,29,cnnlstm,F-strat,0.7578,100
+WISDM,10,cnnlstm,D-strat,0.9442,100
+WISDM,10,cnnlstm,F-strat,0.7592,100
+WISDM,31,cnnlstm,D-strat,0.9316,100
+WISDM,31,cnnlstm,F-strat,0.7424,100
+WISDM,20,cnnlstm,D-strat,0.9088,100
+WISDM,20,cnnlstm,F-strat,0.7284,100
+WISDM,7,cnnlstm,_done,0.0,1
+WISDM,25,cnnlstm,_done,0.0,1
+WISDM,30,cnnlstm,_done,0.0,1
+WISDM,29,cnnlstm,_done,0.0,1
+WISDM,10,cnnlstm,_done,0.0,1
+WISDM,31,cnnlstm,_done,0.0,1
+WISDM,20,cnnlstm,_done,0.0,1
+WISDM,4,cnnlstm,D-strat,0.9608,100
+WISDM,4,cnnlstm,F-strat,0.7922,100
+WISDM,1,cnnlstm,D-strat,0.9192,100
+WISDM,1,cnnlstm,F-strat,0.796,100
+WISDM,16,cnnlstm,D-strat,0.9606,100
+WISDM,16,cnnlstm,F-strat,0.8234,100
+WISDM,18,cnnlstm,D-strat,0.966,100
+WISDM,18,cnnlstm,F-strat,0.7948,100
+WISDM,32,cnnlstm,D-strat,0.933,100
+WISDM,32,cnnlstm,F-strat,0.7752,100
+WISDM,13,cnnlstm,D-strat,0.939,100
+WISDM,13,cnnlstm,F-strat,0.8158,100
+WISDM,22,cnnlstm,D-strat,0.9634,100
+WISDM,22,cnnlstm,F-strat,0.8136,100
+WISDM,4,cnnlstm,_done,0.0,1
+WISDM,1,cnnlstm,_done,0.0,1
+WISDM,16,cnnlstm,_done,0.0,1
+WISDM,18,cnnlstm,_done,0.0,1
+WISDM,32,cnnlstm,_done,0.0,1
+WISDM,13,cnnlstm,_done,0.0,1
+WISDM,22,cnnlstm,_done,0.0,1
+WISDM,12,cnnlstm,D-strat,0.954,100
+WISDM,12,cnnlstm,F-strat,0.599,100
+WISDM,15,cnnlstm,D-strat,0.9484,100
+WISDM,15,cnnlstm,F-strat,0.5942,100
+WISDM,35,cnnlstm,D-strat,0.9424,100
+WISDM,35,cnnlstm,F-strat,0.6094,100
+WISDM,3,cnnlstm,D-strat,0.9096,100
+WISDM,3,cnnlstm,F-strat,0.5784,100
+WISDM,2,cnnlstm,D-strat,0.9152,100
+WISDM,2,cnnlstm,F-strat,0.5982,100
+WISDM,14,cnnlstm,D-strat,0.9378,100
+WISDM,14,cnnlstm,F-strat,0.604,100
+WISDM,9,cnnlstm,D-strat,0.843,100
+WISDM,9,cnnlstm,F-strat,0.578,100
+WISDM,12,cnnlstm,_done,0.0,1
+WISDM,15,cnnlstm,_done,0.0,1
+WISDM,35,cnnlstm,_done,0.0,1
+WISDM,3,cnnlstm,_done,0.0,1
+WISDM,2,cnnlstm,_done,0.0,1
+WISDM,14,cnnlstm,_done,0.0,1
+WISDM,9,cnnlstm,_done,0.0,1

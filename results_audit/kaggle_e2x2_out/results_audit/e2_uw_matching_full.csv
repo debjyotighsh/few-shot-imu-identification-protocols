@@ -1,0 +1,331 @@
+dataset,subject,model,condition,acc,episodes
+UCI HAR,30,matching_full,C,0.9684,100
+UCI HAR,30,matching_full,D,0.782,100
+UCI HAR,30,matching_full,E,0.9108,100
+UCI HAR,30,matching_full,F,0.5832,100
+UCI HAR,17,matching_full,C,0.935,100
+UCI HAR,17,matching_full,D,0.6138,100
+UCI HAR,17,matching_full,E,0.9068,100
+UCI HAR,17,matching_full,F,0.545,100
+UCI HAR,8,matching_full,C,0.918,100
+UCI HAR,8,matching_full,D,0.609,100
+UCI HAR,8,matching_full,E,0.9034,100
+UCI HAR,8,matching_full,F,0.5306,100
+UCI HAR,26,matching_full,C,0.9624,100
+UCI HAR,26,matching_full,D,0.8024,100
+UCI HAR,26,matching_full,E,0.889,100
+UCI HAR,26,matching_full,F,0.559,100
+UCI HAR,25,matching_full,C,0.9658,100
+UCI HAR,25,matching_full,D,0.7278,100
+UCI HAR,25,matching_full,E,0.895,100
+UCI HAR,25,matching_full,F,0.546,100
+UCI HAR,23,matching_full,C,0.9632,100
+UCI HAR,23,matching_full,D,0.7738,100
+UCI HAR,23,matching_full,E,0.905,100
+UCI HAR,23,matching_full,F,0.5654,100
+UCI HAR,30,matching_full,_done,0.0,1
+UCI HAR,17,matching_full,_done,0.0,1
+UCI HAR,8,matching_full,_done,0.0,1
+UCI HAR,26,matching_full,_done,0.0,1
+UCI HAR,25,matching_full,_done,0.0,1
+UCI HAR,23,matching_full,_done,0.0,1
+UCI HAR,6,matching_full,C,0.9626,100
+UCI HAR,6,matching_full,D,0.721,100
+UCI HAR,6,matching_full,E,0.9288,100
+UCI HAR,6,matching_full,F,0.572,100
+UCI HAR,22,matching_full,C,0.966,100
+UCI HAR,22,matching_full,D,0.5702,100
+UCI HAR,22,matching_full,E,0.919,100
+UCI HAR,22,matching_full,F,0.5084,100
+UCI HAR,27,matching_full,C,0.9622,100
+UCI HAR,27,matching_full,D,0.5782,100
+UCI HAR,27,matching_full,E,0.9376,100
+UCI HAR,27,matching_full,F,0.5576,100
+UCI HAR,11,matching_full,C,0.9716,100
+UCI HAR,11,matching_full,D,0.6672,100
+UCI HAR,11,matching_full,E,0.925,100
+UCI HAR,11,matching_full,F,0.5258,100
+UCI HAR,20,matching_full,C,0.9702,100
+UCI HAR,20,matching_full,D,0.6174,100
+UCI HAR,20,matching_full,E,0.9324,100
+UCI HAR,20,matching_full,F,0.5452,100
+UCI HAR,21,matching_full,C,0.9848,100
+UCI HAR,21,matching_full,D,0.7502,100
+UCI HAR,21,matching_full,E,0.9374,100
+UCI HAR,21,matching_full,F,0.5868,100
+UCI HAR,6,matching_full,_done,0.0,1
+UCI HAR,22,matching_full,_done,0.0,1
+UCI HAR,27,matching_full,_done,0.0,1
+UCI HAR,11,matching_full,_done,0.0,1
+UCI HAR,20,matching_full,_done,0.0,1
+UCI HAR,21,matching_full,_done,0.0,1
+UCI HAR,10,matching_full,C,0.9436,100
+UCI HAR,10,matching_full,D,0.5866,100
+UCI HAR,10,matching_full,E,0.9188,100
+UCI HAR,10,matching_full,F,0.477,100
+UCI HAR,7,matching_full,C,0.926,100
+UCI HAR,7,matching_full,D,0.5882,100
+UCI HAR,7,matching_full,E,0.904,100
+UCI HAR,7,matching_full,F,0.4474,100
+UCI HAR,19,matching_full,C,0.9098,100
+UCI HAR,19,matching_full,D,0.6084,100
+UCI HAR,19,matching_full,E,0.914,100
+UCI HAR,19,matching_full,F,0.4742,100
+UCI HAR,4,matching_full,C,0.9502,100
+UCI HAR,4,matching_full,D,0.7142,100
+UCI HAR,4,matching_full,E,0.9236,100
+UCI HAR,4,matching_full,F,0.4632,100
+UCI HAR,1,matching_full,C,0.9302,100
+UCI HAR,1,matching_full,D,0.6602,100
+UCI HAR,1,matching_full,E,0.9148,100
+UCI HAR,1,matching_full,F,0.4684,100
+UCI HAR,16,matching_full,C,0.921,100
+UCI HAR,16,matching_full,D,0.6306,100
+UCI HAR,16,matching_full,E,0.9136,100
+UCI HAR,16,matching_full,F,0.432,100
+UCI HAR,10,matching_full,_done,0.0,1
+UCI HAR,7,matching_full,_done,0.0,1
+UCI HAR,19,matching_full,_done,0.0,1
+UCI HAR,4,matching_full,_done,0.0,1
+UCI HAR,1,matching_full,_done,0.0,1
+UCI HAR,16,matching_full,_done,0.0,1
+UCI HAR,18,matching_full,C,0.9756,100
+UCI HAR,18,matching_full,D,0.6426,100
+UCI HAR,18,matching_full,E,0.8988,100
+UCI HAR,18,matching_full,F,0.4474,100
+UCI HAR,24,matching_full,C,0.9866,100
+UCI HAR,24,matching_full,D,0.779,100
+UCI HAR,24,matching_full,E,0.8948,100
+UCI HAR,24,matching_full,F,0.4752,100
+UCI HAR,13,matching_full,C,0.9666,100
+UCI HAR,13,matching_full,D,0.6184,100
+UCI HAR,13,matching_full,E,0.9028,100
+UCI HAR,13,matching_full,F,0.4456,100
+UCI HAR,12,matching_full,C,0.9648,100
+UCI HAR,12,matching_full,D,0.7008,100
+UCI HAR,12,matching_full,E,0.8872,100
+UCI HAR,12,matching_full,F,0.4526,100
+UCI HAR,15,matching_full,C,0.9826,100
+UCI HAR,15,matching_full,D,0.7552,100
+UCI HAR,15,matching_full,E,0.8976,100
+UCI HAR,15,matching_full,F,0.4496,100
+UCI HAR,29,matching_full,C,0.9916,100
+UCI HAR,29,matching_full,D,0.815,100
+UCI HAR,29,matching_full,E,0.9042,100
+UCI HAR,29,matching_full,F,0.4738,100
+UCI HAR,18,matching_full,_done,0.0,1
+UCI HAR,24,matching_full,_done,0.0,1
+UCI HAR,13,matching_full,_done,0.0,1
+UCI HAR,12,matching_full,_done,0.0,1
+UCI HAR,15,matching_full,_done,0.0,1
+UCI HAR,29,matching_full,_done,0.0,1
+UCI HAR,3,matching_full,C,0.9732,100
+UCI HAR,3,matching_full,D,0.6618,100
+UCI HAR,3,matching_full,E,0.935,100
+UCI HAR,3,matching_full,F,0.8914,100
+UCI HAR,5,matching_full,C,0.9718,100
+UCI HAR,5,matching_full,D,0.6706,100
+UCI HAR,5,matching_full,E,0.9324,100
+UCI HAR,5,matching_full,F,0.8924,100
+UCI HAR,28,matching_full,C,0.9762,100
+UCI HAR,28,matching_full,D,0.7048,100
+UCI HAR,28,matching_full,E,0.9302,100
+UCI HAR,28,matching_full,F,0.8854,100
+UCI HAR,2,matching_full,C,0.9528,100
+UCI HAR,2,matching_full,D,0.672,100
+UCI HAR,2,matching_full,E,0.9282,100
+UCI HAR,2,matching_full,F,0.888,100
+UCI HAR,14,matching_full,C,0.976,100
+UCI HAR,14,matching_full,D,0.7076,100
+UCI HAR,14,matching_full,E,0.9344,100
+UCI HAR,14,matching_full,F,0.9046,100
+UCI HAR,9,matching_full,C,0.9722,100
+UCI HAR,9,matching_full,D,0.6464,100
+UCI HAR,9,matching_full,E,0.9338,100
+UCI HAR,9,matching_full,F,0.8944,100
+UCI HAR,3,matching_full,_done,0.0,1
+UCI HAR,5,matching_full,_done,0.0,1
+UCI HAR,28,matching_full,_done,0.0,1
+UCI HAR,2,matching_full,_done,0.0,1
+UCI HAR,14,matching_full,_done,0.0,1
+UCI HAR,9,matching_full,_done,0.0,1
+WISDM,28,matching_full,C,0.9544,100
+WISDM,28,matching_full,D,0.8132,100
+WISDM,28,matching_full,E,0.8346,100
+WISDM,28,matching_full,F,0.6126,100
+WISDM,19,matching_full,C,0.9384,100
+WISDM,19,matching_full,D,0.7212,100
+WISDM,19,matching_full,E,0.8086,100
+WISDM,19,matching_full,F,0.5946,100
+WISDM,27,matching_full,C,0.9086,100
+WISDM,27,matching_full,D,0.7028,100
+WISDM,27,matching_full,E,0.7976,100
+WISDM,27,matching_full,F,0.5302,100
+WISDM,6,matching_full,C,0.9144,100
+WISDM,6,matching_full,D,0.6326,100
+WISDM,6,matching_full,E,0.8098,100
+WISDM,6,matching_full,F,0.5694,100
+WISDM,5,matching_full,C,0.9434,100
+WISDM,5,matching_full,D,0.7354,100
+WISDM,5,matching_full,E,0.8412,100
+WISDM,5,matching_full,F,0.5836,100
+WISDM,24,matching_full,C,0.9304,100
+WISDM,24,matching_full,D,0.7206,100
+WISDM,24,matching_full,E,0.8098,100
+WISDM,24,matching_full,F,0.574,100
+WISDM,36,matching_full,C,0.9416,100
+WISDM,36,matching_full,D,0.7998,100
+WISDM,36,matching_full,E,0.8398,100
+WISDM,36,matching_full,F,0.6124,100
+WISDM,8,matching_full,C,0.9232,100
+WISDM,8,matching_full,D,0.6772,100
+WISDM,8,matching_full,E,0.8126,100
+WISDM,8,matching_full,F,0.5502,100
+WISDM,28,matching_full,_done,0.0,1
+WISDM,19,matching_full,_done,0.0,1
+WISDM,27,matching_full,_done,0.0,1
+WISDM,6,matching_full,_done,0.0,1
+WISDM,5,matching_full,_done,0.0,1
+WISDM,24,matching_full,_done,0.0,1
+WISDM,36,matching_full,_done,0.0,1
+WISDM,8,matching_full,_done,0.0,1
+WISDM,26,matching_full,C,0.9472,100
+WISDM,26,matching_full,D,0.7294,100
+WISDM,26,matching_full,E,0.9014,100
+WISDM,26,matching_full,F,0.6244,100
+WISDM,33,matching_full,C,0.9564,100
+WISDM,33,matching_full,D,0.7798,100
+WISDM,33,matching_full,E,0.8764,100
+WISDM,33,matching_full,F,0.5938,100
+WISDM,11,matching_full,C,0.927,100
+WISDM,11,matching_full,D,0.6486,100
+WISDM,11,matching_full,E,0.8808,100
+WISDM,11,matching_full,F,0.593,100
+WISDM,23,matching_full,C,0.9648,100
+WISDM,23,matching_full,D,0.7462,100
+WISDM,23,matching_full,E,0.9008,100
+WISDM,23,matching_full,F,0.6018,100
+WISDM,21,matching_full,C,0.955,100
+WISDM,21,matching_full,D,0.7746,100
+WISDM,21,matching_full,E,0.8822,100
+WISDM,21,matching_full,F,0.6278,100
+WISDM,34,matching_full,C,0.9462,100
+WISDM,34,matching_full,D,0.7264,100
+WISDM,34,matching_full,E,0.889,100
+WISDM,34,matching_full,F,0.5964,100
+WISDM,17,matching_full,C,0.9518,100
+WISDM,17,matching_full,D,0.7138,100
+WISDM,17,matching_full,E,0.8934,100
+WISDM,17,matching_full,F,0.607,100
+WISDM,26,matching_full,_done,0.0,1
+WISDM,33,matching_full,_done,0.0,1
+WISDM,11,matching_full,_done,0.0,1
+WISDM,23,matching_full,_done,0.0,1
+WISDM,21,matching_full,_done,0.0,1
+WISDM,34,matching_full,_done,0.0,1
+WISDM,17,matching_full,_done,0.0,1
+WISDM,7,matching_full,C,0.9214,100
+WISDM,7,matching_full,D,0.7392,100
+WISDM,7,matching_full,E,0.897,100
+WISDM,7,matching_full,F,0.6602,100
+WISDM,25,matching_full,C,0.9542,100
+WISDM,25,matching_full,D,0.6822,100
+WISDM,25,matching_full,E,0.9068,100
+WISDM,25,matching_full,F,0.6308,100
+WISDM,30,matching_full,C,0.964,100
+WISDM,30,matching_full,D,0.7676,100
+WISDM,30,matching_full,E,0.903,100
+WISDM,30,matching_full,F,0.6586,100
+WISDM,29,matching_full,C,0.9414,100
+WISDM,29,matching_full,D,0.7492,100
+WISDM,29,matching_full,E,0.8882,100
+WISDM,29,matching_full,F,0.6584,100
+WISDM,10,matching_full,C,0.9486,100
+WISDM,10,matching_full,D,0.762,100
+WISDM,10,matching_full,E,0.8976,100
+WISDM,10,matching_full,F,0.627,100
+WISDM,31,matching_full,C,0.9318,100
+WISDM,31,matching_full,D,0.698,100
+WISDM,31,matching_full,E,0.8948,100
+WISDM,31,matching_full,F,0.6348,100
+WISDM,20,matching_full,C,0.933,100
+WISDM,20,matching_full,D,0.7058,100
+WISDM,20,matching_full,E,0.8892,100
+WISDM,20,matching_full,F,0.6672,100
+WISDM,7,matching_full,_done,0.0,1
+WISDM,25,matching_full,_done,0.0,1
+WISDM,30,matching_full,_done,0.0,1
+WISDM,29,matching_full,_done,0.0,1
+WISDM,10,matching_full,_done,0.0,1
+WISDM,31,matching_full,_done,0.0,1
+WISDM,20,matching_full,_done,0.0,1
+WISDM,4,matching_full,C,0.9638,100
+WISDM,4,matching_full,D,0.7548,100
+WISDM,4,matching_full,E,0.8848,100
+WISDM,4,matching_full,F,0.511,100
+WISDM,1,matching_full,C,0.9432,100
+WISDM,1,matching_full,D,0.7876,100
+WISDM,1,matching_full,E,0.8862,100
+WISDM,1,matching_full,F,0.5118,100
+WISDM,16,matching_full,C,0.9598,100
+WISDM,16,matching_full,D,0.8288,100
+WISDM,16,matching_full,E,0.902,100
+WISDM,16,matching_full,F,0.572,100
+WISDM,18,matching_full,C,0.9632,100
+WISDM,18,matching_full,D,0.8396,100
+WISDM,18,matching_full,E,0.889,100
+WISDM,18,matching_full,F,0.5054,100
+WISDM,32,matching_full,C,0.9502,100
+WISDM,32,matching_full,D,0.8224,100
+WISDM,32,matching_full,E,0.8942,100
+WISDM,32,matching_full,F,0.5466,100
+WISDM,13,matching_full,C,0.9522,100
+WISDM,13,matching_full,D,0.8272,100
+WISDM,13,matching_full,E,0.8984,100
+WISDM,13,matching_full,F,0.5918,100
+WISDM,22,matching_full,C,0.9762,100
+WISDM,22,matching_full,D,0.7082,100
+WISDM,22,matching_full,E,0.9056,100
+WISDM,22,matching_full,F,0.5276,100
+WISDM,4,matching_full,_done,0.0,1
+WISDM,1,matching_full,_done,0.0,1
+WISDM,16,matching_full,_done,0.0,1
+WISDM,18,matching_full,_done,0.0,1
+WISDM,32,matching_full,_done,0.0,1
+WISDM,13,matching_full,_done,0.0,1
+WISDM,22,matching_full,_done,0.0,1
+WISDM,12,matching_full,C,0.9014,100
+WISDM,12,matching_full,D,0.7072,100
+WISDM,12,matching_full,E,0.839,100
+WISDM,12,matching_full,F,0.4272,100
+WISDM,15,matching_full,C,0.9,100
+WISDM,15,matching_full,D,0.6204,100
+WISDM,15,matching_full,E,0.8546,100
+WISDM,15,matching_full,F,0.3968,100
+WISDM,35,matching_full,C,0.9124,100
+WISDM,35,matching_full,D,0.6792,100
+WISDM,35,matching_full,E,0.8498,100
+WISDM,35,matching_full,F,0.4158,100
+WISDM,3,matching_full,C,0.9064,100
+WISDM,3,matching_full,D,0.6722,100
+WISDM,3,matching_full,E,0.837,100
+WISDM,3,matching_full,F,0.4072,100
+WISDM,2,matching_full,C,0.907,100
+WISDM,2,matching_full,D,0.5538,100
+WISDM,2,matching_full,E,0.8468,100
+WISDM,2,matching_full,F,0.3896,100
+WISDM,14,matching_full,C,0.8896,100
+WISDM,14,matching_full,D,0.6402,100
+WISDM,14,matching_full,E,0.8578,100
+WISDM,14,matching_full,F,0.3974,100
+WISDM,9,matching_full,C,0.8912,100
+WISDM,9,matching_full,D,0.5802,100
+WISDM,9,matching_full,E,0.8558,100
+WISDM,9,matching_full,F,0.3962,100
+WISDM,12,matching_full,_done,0.0,1
+WISDM,15,matching_full,_done,0.0,1
+WISDM,35,matching_full,_done,0.0,1
+WISDM,3,matching_full,_done,0.0,1
+WISDM,2,matching_full,_done,0.0,1
+WISDM,14,matching_full,_done,0.0,1
+WISDM,9,matching_full,_done,0.0,1

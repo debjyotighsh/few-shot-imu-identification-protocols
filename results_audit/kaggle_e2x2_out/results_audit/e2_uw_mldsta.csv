@@ -1,0 +1,331 @@
+dataset,subject,model,condition,acc,episodes
+UCI HAR,30,mldsta_e2x2_separate,C,0.993,100
+UCI HAR,30,mldsta_e2x2_separate,D,0.9832,100
+UCI HAR,30,mldsta_e2x2_separate,E,0.9236,100
+UCI HAR,30,mldsta_e2x2_separate,F,0.6728,100
+UCI HAR,17,mldsta_e2x2_separate,C,0.9846,100
+UCI HAR,17,mldsta_e2x2_separate,D,0.8836,100
+UCI HAR,17,mldsta_e2x2_separate,E,0.921,100
+UCI HAR,17,mldsta_e2x2_separate,F,0.6412,100
+UCI HAR,8,mldsta_e2x2_separate,C,0.9864,100
+UCI HAR,8,mldsta_e2x2_separate,D,0.8586,100
+UCI HAR,8,mldsta_e2x2_separate,E,0.9292,100
+UCI HAR,8,mldsta_e2x2_separate,F,0.6374,100
+UCI HAR,26,mldsta_e2x2_separate,C,0.9938,100
+UCI HAR,26,mldsta_e2x2_separate,D,0.995,100
+UCI HAR,26,mldsta_e2x2_separate,E,0.9252,100
+UCI HAR,26,mldsta_e2x2_separate,F,0.668,100
+UCI HAR,25,mldsta_e2x2_separate,C,0.9932,100
+UCI HAR,25,mldsta_e2x2_separate,D,0.9842,100
+UCI HAR,25,mldsta_e2x2_separate,E,0.9248,100
+UCI HAR,25,mldsta_e2x2_separate,F,0.6646,100
+UCI HAR,23,mldsta_e2x2_separate,C,0.9936,100
+UCI HAR,23,mldsta_e2x2_separate,D,0.9954,100
+UCI HAR,23,mldsta_e2x2_separate,E,0.9224,100
+UCI HAR,23,mldsta_e2x2_separate,F,0.6672,100
+UCI HAR,30,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,17,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,8,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,26,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,25,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,23,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,6,mldsta_e2x2_separate,C,0.9804,100
+UCI HAR,6,mldsta_e2x2_separate,D,0.8886,100
+UCI HAR,6,mldsta_e2x2_separate,E,0.9504,100
+UCI HAR,6,mldsta_e2x2_separate,F,0.8432,100
+UCI HAR,22,mldsta_e2x2_separate,C,0.9934,100
+UCI HAR,22,mldsta_e2x2_separate,D,0.979,100
+UCI HAR,22,mldsta_e2x2_separate,E,0.9554,100
+UCI HAR,22,mldsta_e2x2_separate,F,0.8638,100
+UCI HAR,27,mldsta_e2x2_separate,C,0.9826,100
+UCI HAR,27,mldsta_e2x2_separate,D,0.9458,100
+UCI HAR,27,mldsta_e2x2_separate,E,0.9516,100
+UCI HAR,27,mldsta_e2x2_separate,F,0.8596,100
+UCI HAR,11,mldsta_e2x2_separate,C,0.9926,100
+UCI HAR,11,mldsta_e2x2_separate,D,0.9802,100
+UCI HAR,11,mldsta_e2x2_separate,E,0.952,100
+UCI HAR,11,mldsta_e2x2_separate,F,0.8594,100
+UCI HAR,20,mldsta_e2x2_separate,C,0.988,100
+UCI HAR,20,mldsta_e2x2_separate,D,0.9394,100
+UCI HAR,20,mldsta_e2x2_separate,E,0.954,100
+UCI HAR,20,mldsta_e2x2_separate,F,0.845,100
+UCI HAR,21,mldsta_e2x2_separate,C,0.9898,100
+UCI HAR,21,mldsta_e2x2_separate,D,0.9722,100
+UCI HAR,21,mldsta_e2x2_separate,E,0.956,100
+UCI HAR,21,mldsta_e2x2_separate,F,0.856,100
+UCI HAR,6,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,22,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,27,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,11,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,20,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,21,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,10,mldsta_e2x2_separate,C,0.9882,100
+UCI HAR,10,mldsta_e2x2_separate,D,0.9496,100
+UCI HAR,10,mldsta_e2x2_separate,E,0.8926,100
+UCI HAR,10,mldsta_e2x2_separate,F,0.6452,100
+UCI HAR,7,mldsta_e2x2_separate,C,0.9836,100
+UCI HAR,7,mldsta_e2x2_separate,D,0.962,100
+UCI HAR,7,mldsta_e2x2_separate,E,0.8966,100
+UCI HAR,7,mldsta_e2x2_separate,F,0.6352,100
+UCI HAR,19,mldsta_e2x2_separate,C,0.984,100
+UCI HAR,19,mldsta_e2x2_separate,D,0.95,100
+UCI HAR,19,mldsta_e2x2_separate,E,0.8912,100
+UCI HAR,19,mldsta_e2x2_separate,F,0.6512,100
+UCI HAR,4,mldsta_e2x2_separate,C,0.9952,100
+UCI HAR,4,mldsta_e2x2_separate,D,0.9852,100
+UCI HAR,4,mldsta_e2x2_separate,E,0.8978,100
+UCI HAR,4,mldsta_e2x2_separate,F,0.6424,100
+UCI HAR,1,mldsta_e2x2_separate,C,0.995,100
+UCI HAR,1,mldsta_e2x2_separate,D,0.9928,100
+UCI HAR,1,mldsta_e2x2_separate,E,0.895,100
+UCI HAR,1,mldsta_e2x2_separate,F,0.6436,100
+UCI HAR,16,mldsta_e2x2_separate,C,0.987,100
+UCI HAR,16,mldsta_e2x2_separate,D,0.8374,100
+UCI HAR,16,mldsta_e2x2_separate,E,0.8938,100
+UCI HAR,16,mldsta_e2x2_separate,F,0.6202,100
+UCI HAR,10,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,7,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,19,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,4,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,1,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,16,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,18,mldsta_e2x2_separate,C,0.9848,100
+UCI HAR,18,mldsta_e2x2_separate,D,0.8742,100
+UCI HAR,18,mldsta_e2x2_separate,E,0.8824,100
+UCI HAR,18,mldsta_e2x2_separate,F,0.4376,100
+UCI HAR,24,mldsta_e2x2_separate,C,0.9968,100
+UCI HAR,24,mldsta_e2x2_separate,D,0.9872,100
+UCI HAR,24,mldsta_e2x2_separate,E,0.8832,100
+UCI HAR,24,mldsta_e2x2_separate,F,0.4932,100
+UCI HAR,13,mldsta_e2x2_separate,C,0.9808,100
+UCI HAR,13,mldsta_e2x2_separate,D,0.8514,100
+UCI HAR,13,mldsta_e2x2_separate,E,0.8914,100
+UCI HAR,13,mldsta_e2x2_separate,F,0.461,100
+UCI HAR,12,mldsta_e2x2_separate,C,0.9862,100
+UCI HAR,12,mldsta_e2x2_separate,D,0.8766,100
+UCI HAR,12,mldsta_e2x2_separate,E,0.863,100
+UCI HAR,12,mldsta_e2x2_separate,F,0.4444,100
+UCI HAR,15,mldsta_e2x2_separate,C,0.9884,100
+UCI HAR,15,mldsta_e2x2_separate,D,0.9618,100
+UCI HAR,15,mldsta_e2x2_separate,E,0.8852,100
+UCI HAR,15,mldsta_e2x2_separate,F,0.4778,100
+UCI HAR,29,mldsta_e2x2_separate,C,0.9974,100
+UCI HAR,29,mldsta_e2x2_separate,D,0.999,100
+UCI HAR,29,mldsta_e2x2_separate,E,0.8856,100
+UCI HAR,29,mldsta_e2x2_separate,F,0.471,100
+UCI HAR,18,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,24,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,13,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,12,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,15,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,29,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,3,mldsta_e2x2_separate,C,0.9864,100
+UCI HAR,3,mldsta_e2x2_separate,D,0.9656,100
+UCI HAR,3,mldsta_e2x2_separate,E,0.868,100
+UCI HAR,3,mldsta_e2x2_separate,F,0.6804,100
+UCI HAR,5,mldsta_e2x2_separate,C,0.9902,100
+UCI HAR,5,mldsta_e2x2_separate,D,0.9722,100
+UCI HAR,5,mldsta_e2x2_separate,E,0.8746,100
+UCI HAR,5,mldsta_e2x2_separate,F,0.6878,100
+UCI HAR,28,mldsta_e2x2_separate,C,0.9932,100
+UCI HAR,28,mldsta_e2x2_separate,D,0.9792,100
+UCI HAR,28,mldsta_e2x2_separate,E,0.862,100
+UCI HAR,28,mldsta_e2x2_separate,F,0.6714,100
+UCI HAR,2,mldsta_e2x2_separate,C,0.9896,100
+UCI HAR,2,mldsta_e2x2_separate,D,0.9736,100
+UCI HAR,2,mldsta_e2x2_separate,E,0.8608,100
+UCI HAR,2,mldsta_e2x2_separate,F,0.6488,100
+UCI HAR,14,mldsta_e2x2_separate,C,0.9984,100
+UCI HAR,14,mldsta_e2x2_separate,D,0.9924,100
+UCI HAR,14,mldsta_e2x2_separate,E,0.881,100
+UCI HAR,14,mldsta_e2x2_separate,F,0.685,100
+UCI HAR,9,mldsta_e2x2_separate,C,0.985,100
+UCI HAR,9,mldsta_e2x2_separate,D,0.9242,100
+UCI HAR,9,mldsta_e2x2_separate,E,0.8706,100
+UCI HAR,9,mldsta_e2x2_separate,F,0.6622,100
+UCI HAR,3,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,5,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,28,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,2,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,14,mldsta_e2x2_separate,_done,0.0,1
+UCI HAR,9,mldsta_e2x2_separate,_done,0.0,1
+WISDM,28,mldsta_e2x2_separate,C,0.9828,100
+WISDM,28,mldsta_e2x2_separate,D,0.9308,100
+WISDM,28,mldsta_e2x2_separate,E,0.8276,100
+WISDM,28,mldsta_e2x2_separate,F,0.526,100
+WISDM,19,mldsta_e2x2_separate,C,0.9722,100
+WISDM,19,mldsta_e2x2_separate,D,0.8984,100
+WISDM,19,mldsta_e2x2_separate,E,0.8134,100
+WISDM,19,mldsta_e2x2_separate,F,0.5034,100
+WISDM,27,mldsta_e2x2_separate,C,0.957,100
+WISDM,27,mldsta_e2x2_separate,D,0.8578,100
+WISDM,27,mldsta_e2x2_separate,E,0.8106,100
+WISDM,27,mldsta_e2x2_separate,F,0.4746,100
+WISDM,6,mldsta_e2x2_separate,C,0.9674,100
+WISDM,6,mldsta_e2x2_separate,D,0.873,100
+WISDM,6,mldsta_e2x2_separate,E,0.8172,100
+WISDM,6,mldsta_e2x2_separate,F,0.4994,100
+WISDM,5,mldsta_e2x2_separate,C,0.9786,100
+WISDM,5,mldsta_e2x2_separate,D,0.8774,100
+WISDM,5,mldsta_e2x2_separate,E,0.831,100
+WISDM,5,mldsta_e2x2_separate,F,0.4998,100
+WISDM,24,mldsta_e2x2_separate,C,0.9754,100
+WISDM,24,mldsta_e2x2_separate,D,0.8572,100
+WISDM,24,mldsta_e2x2_separate,E,0.8188,100
+WISDM,24,mldsta_e2x2_separate,F,0.4868,100
+WISDM,36,mldsta_e2x2_separate,C,0.9824,100
+WISDM,36,mldsta_e2x2_separate,D,0.9312,100
+WISDM,36,mldsta_e2x2_separate,E,0.827,100
+WISDM,36,mldsta_e2x2_separate,F,0.5162,100
+WISDM,8,mldsta_e2x2_separate,C,0.9614,100
+WISDM,8,mldsta_e2x2_separate,D,0.833,100
+WISDM,8,mldsta_e2x2_separate,E,0.8232,100
+WISDM,8,mldsta_e2x2_separate,F,0.4996,100
+WISDM,28,mldsta_e2x2_separate,_done,0.0,1
+WISDM,19,mldsta_e2x2_separate,_done,0.0,1
+WISDM,27,mldsta_e2x2_separate,_done,0.0,1
+WISDM,6,mldsta_e2x2_separate,_done,0.0,1
+WISDM,5,mldsta_e2x2_separate,_done,0.0,1
+WISDM,24,mldsta_e2x2_separate,_done,0.0,1
+WISDM,36,mldsta_e2x2_separate,_done,0.0,1
+WISDM,8,mldsta_e2x2_separate,_done,0.0,1
+WISDM,26,mldsta_e2x2_separate,C,0.977,100
+WISDM,26,mldsta_e2x2_separate,D,0.9624,100
+WISDM,26,mldsta_e2x2_separate,E,0.8764,100
+WISDM,26,mldsta_e2x2_separate,F,0.5594,100
+WISDM,33,mldsta_e2x2_separate,C,0.973,100
+WISDM,33,mldsta_e2x2_separate,D,0.949,100
+WISDM,33,mldsta_e2x2_separate,E,0.868,100
+WISDM,33,mldsta_e2x2_separate,F,0.5192,100
+WISDM,11,mldsta_e2x2_separate,C,0.9724,100
+WISDM,11,mldsta_e2x2_separate,D,0.8456,100
+WISDM,11,mldsta_e2x2_separate,E,0.8712,100
+WISDM,11,mldsta_e2x2_separate,F,0.5352,100
+WISDM,23,mldsta_e2x2_separate,C,0.9892,100
+WISDM,23,mldsta_e2x2_separate,D,0.9622,100
+WISDM,23,mldsta_e2x2_separate,E,0.886,100
+WISDM,23,mldsta_e2x2_separate,F,0.5628,100
+WISDM,21,mldsta_e2x2_separate,C,0.9864,100
+WISDM,21,mldsta_e2x2_separate,D,0.9606,100
+WISDM,21,mldsta_e2x2_separate,E,0.873,100
+WISDM,21,mldsta_e2x2_separate,F,0.545,100
+WISDM,34,mldsta_e2x2_separate,C,0.9874,100
+WISDM,34,mldsta_e2x2_separate,D,0.9266,100
+WISDM,34,mldsta_e2x2_separate,E,0.8646,100
+WISDM,34,mldsta_e2x2_separate,F,0.5306,100
+WISDM,17,mldsta_e2x2_separate,C,0.97,100
+WISDM,17,mldsta_e2x2_separate,D,0.9294,100
+WISDM,17,mldsta_e2x2_separate,E,0.866,100
+WISDM,17,mldsta_e2x2_separate,F,0.5184,100
+WISDM,26,mldsta_e2x2_separate,_done,0.0,1
+WISDM,33,mldsta_e2x2_separate,_done,0.0,1
+WISDM,11,mldsta_e2x2_separate,_done,0.0,1
+WISDM,23,mldsta_e2x2_separate,_done,0.0,1
+WISDM,21,mldsta_e2x2_separate,_done,0.0,1
+WISDM,34,mldsta_e2x2_separate,_done,0.0,1
+WISDM,17,mldsta_e2x2_separate,_done,0.0,1
+WISDM,7,mldsta_e2x2_separate,C,0.9602,100
+WISDM,7,mldsta_e2x2_separate,D,0.926,100
+WISDM,7,mldsta_e2x2_separate,E,0.859,100
+WISDM,7,mldsta_e2x2_separate,F,0.5624,100
+WISDM,25,mldsta_e2x2_separate,C,0.9844,100
+WISDM,25,mldsta_e2x2_separate,D,0.84,100
+WISDM,25,mldsta_e2x2_separate,E,0.8694,100
+WISDM,25,mldsta_e2x2_separate,F,0.5132,100
+WISDM,30,mldsta_e2x2_separate,C,0.9844,100
+WISDM,30,mldsta_e2x2_separate,D,0.8698,100
+WISDM,30,mldsta_e2x2_separate,E,0.873,100
+WISDM,30,mldsta_e2x2_separate,F,0.54,100
+WISDM,29,mldsta_e2x2_separate,C,0.96,100
+WISDM,29,mldsta_e2x2_separate,D,0.908,100
+WISDM,29,mldsta_e2x2_separate,E,0.8556,100
+WISDM,29,mldsta_e2x2_separate,F,0.5434,100
+WISDM,10,mldsta_e2x2_separate,C,0.9788,100
+WISDM,10,mldsta_e2x2_separate,D,0.8926,100
+WISDM,10,mldsta_e2x2_separate,E,0.8648,100
+WISDM,10,mldsta_e2x2_separate,F,0.5378,100
+WISDM,31,mldsta_e2x2_separate,C,0.9728,100
+WISDM,31,mldsta_e2x2_separate,D,0.908,100
+WISDM,31,mldsta_e2x2_separate,E,0.8624,100
+WISDM,31,mldsta_e2x2_separate,F,0.5412,100
+WISDM,20,mldsta_e2x2_separate,C,0.9576,100
+WISDM,20,mldsta_e2x2_separate,D,0.8706,100
+WISDM,20,mldsta_e2x2_separate,E,0.8562,100
+WISDM,20,mldsta_e2x2_separate,F,0.5058,100
+WISDM,7,mldsta_e2x2_separate,_done,0.0,1
+WISDM,25,mldsta_e2x2_separate,_done,0.0,1
+WISDM,30,mldsta_e2x2_separate,_done,0.0,1
+WISDM,29,mldsta_e2x2_separate,_done,0.0,1
+WISDM,10,mldsta_e2x2_separate,_done,0.0,1
+WISDM,31,mldsta_e2x2_separate,_done,0.0,1
+WISDM,20,mldsta_e2x2_separate,_done,0.0,1
+WISDM,4,mldsta_e2x2_separate,C,0.9752,100
+WISDM,4,mldsta_e2x2_separate,D,0.8608,100
+WISDM,4,mldsta_e2x2_separate,E,0.8776,100
+WISDM,4,mldsta_e2x2_separate,F,0.5744,100
+WISDM,1,mldsta_e2x2_separate,C,0.974,100
+WISDM,1,mldsta_e2x2_separate,D,0.9188,100
+WISDM,1,mldsta_e2x2_separate,E,0.88,100
+WISDM,1,mldsta_e2x2_separate,F,0.6126,100
+WISDM,16,mldsta_e2x2_separate,C,0.977,100
+WISDM,16,mldsta_e2x2_separate,D,0.9504,100
+WISDM,16,mldsta_e2x2_separate,E,0.8794,100
+WISDM,16,mldsta_e2x2_separate,F,0.635,100
+WISDM,18,mldsta_e2x2_separate,C,0.973,100
+WISDM,18,mldsta_e2x2_separate,D,0.958,100
+WISDM,18,mldsta_e2x2_separate,E,0.8834,100
+WISDM,18,mldsta_e2x2_separate,F,0.6178,100
+WISDM,32,mldsta_e2x2_separate,C,0.9822,100
+WISDM,32,mldsta_e2x2_separate,D,0.9446,100
+WISDM,32,mldsta_e2x2_separate,E,0.8794,100
+WISDM,32,mldsta_e2x2_separate,F,0.6238,100
+WISDM,13,mldsta_e2x2_separate,C,0.9808,100
+WISDM,13,mldsta_e2x2_separate,D,0.9502,100
+WISDM,13,mldsta_e2x2_separate,E,0.8866,100
+WISDM,13,mldsta_e2x2_separate,F,0.6378,100
+WISDM,22,mldsta_e2x2_separate,C,0.9844,100
+WISDM,22,mldsta_e2x2_separate,D,0.8996,100
+WISDM,22,mldsta_e2x2_separate,E,0.884,100
+WISDM,22,mldsta_e2x2_separate,F,0.6312,100
+WISDM,4,mldsta_e2x2_separate,_done,0.0,1
+WISDM,1,mldsta_e2x2_separate,_done,0.0,1
+WISDM,16,mldsta_e2x2_separate,_done,0.0,1
+WISDM,18,mldsta_e2x2_separate,_done,0.0,1
+WISDM,32,mldsta_e2x2_separate,_done,0.0,1
+WISDM,13,mldsta_e2x2_separate,_done,0.0,1
+WISDM,22,mldsta_e2x2_separate,_done,0.0,1
+WISDM,12,mldsta_e2x2_separate,C,0.9648,100
+WISDM,12,mldsta_e2x2_separate,D,0.9074,100
+WISDM,12,mldsta_e2x2_separate,E,0.8804,100
+WISDM,12,mldsta_e2x2_separate,F,0.4784,100
+WISDM,15,mldsta_e2x2_separate,C,0.958,100
+WISDM,15,mldsta_e2x2_separate,D,0.8382,100
+WISDM,15,mldsta_e2x2_separate,E,0.8788,100
+WISDM,15,mldsta_e2x2_separate,F,0.4408,100
+WISDM,35,mldsta_e2x2_separate,C,0.963,100
+WISDM,35,mldsta_e2x2_separate,D,0.8812,100
+WISDM,35,mldsta_e2x2_separate,E,0.8946,100
+WISDM,35,mldsta_e2x2_separate,F,0.4772,100
+WISDM,3,mldsta_e2x2_separate,C,0.9552,100
+WISDM,3,mldsta_e2x2_separate,D,0.8674,100
+WISDM,3,mldsta_e2x2_separate,E,0.8706,100
+WISDM,3,mldsta_e2x2_separate,F,0.4432,100
+WISDM,2,mldsta_e2x2_separate,C,0.9672,100
+WISDM,2,mldsta_e2x2_separate,D,0.7536,100
+WISDM,2,mldsta_e2x2_separate,E,0.879,100
+WISDM,2,mldsta_e2x2_separate,F,0.4268,100
+WISDM,14,mldsta_e2x2_separate,C,0.957,100
+WISDM,14,mldsta_e2x2_separate,D,0.8448,100
+WISDM,14,mldsta_e2x2_separate,E,0.8922,100
+WISDM,14,mldsta_e2x2_separate,F,0.452,100
+WISDM,9,mldsta_e2x2_separate,C,0.9718,100
+WISDM,9,mldsta_e2x2_separate,D,0.7828,100
+WISDM,9,mldsta_e2x2_separate,E,0.8914,100
+WISDM,9,mldsta_e2x2_separate,F,0.4022,100
+WISDM,12,mldsta_e2x2_separate,_done,0.0,1
+WISDM,15,mldsta_e2x2_separate,_done,0.0,1
+WISDM,35,mldsta_e2x2_separate,_done,0.0,1
+WISDM,3,mldsta_e2x2_separate,_done,0.0,1
+WISDM,2,mldsta_e2x2_separate,_done,0.0,1
+WISDM,14,mldsta_e2x2_separate,_done,0.0,1
+WISDM,9,mldsta_e2x2_separate,_done,0.0,1

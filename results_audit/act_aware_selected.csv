@@ -1,0 +1,331 @@
+dataset,subject,model,condition,acc,episodes
+UCI HAR,30,mldsta_aa,C,0.9948,100
+UCI HAR,30,mldsta_aa,D,0.9842,100
+UCI HAR,30,mldsta_aa,F,0.7,100
+UCI HAR,30,mldsta_aa,H-gait-k1,0.5792,100
+UCI HAR,30,mldsta_aa,H-gait-k5,0.6664,100
+UCI HAR,17,mldsta_aa,C,0.975,100
+UCI HAR,17,mldsta_aa,D,0.8908,100
+UCI HAR,17,mldsta_aa,F,0.666,100
+UCI HAR,17,mldsta_aa,H-gait-k1,0.5692,100
+UCI HAR,17,mldsta_aa,H-gait-k5,0.6592,100
+UCI HAR,8,mldsta_aa,C,0.9752,100
+UCI HAR,8,mldsta_aa,D,0.87,100
+UCI HAR,8,mldsta_aa,F,0.6652,100
+UCI HAR,8,mldsta_aa,H-gait-k1,0.562,100
+UCI HAR,8,mldsta_aa,H-gait-k5,0.6494,100
+UCI HAR,26,mldsta_aa,C,0.9968,100
+UCI HAR,26,mldsta_aa,D,0.9972,100
+UCI HAR,26,mldsta_aa,F,0.7048000000000001,100
+UCI HAR,26,mldsta_aa,H-gait-k1,0.585,100
+UCI HAR,26,mldsta_aa,H-gait-k5,0.6704000000000001,100
+UCI HAR,25,mldsta_aa,C,0.9952,100
+UCI HAR,25,mldsta_aa,D,0.9908,100
+UCI HAR,25,mldsta_aa,F,0.6918,100
+UCI HAR,25,mldsta_aa,H-gait-k1,0.563,100
+UCI HAR,25,mldsta_aa,H-gait-k5,0.6706,100
+UCI HAR,23,mldsta_aa,C,0.9936,100
+UCI HAR,23,mldsta_aa,D,0.997,100
+UCI HAR,23,mldsta_aa,F,0.694,100
+UCI HAR,23,mldsta_aa,H-gait-k1,0.571,100
+UCI HAR,23,mldsta_aa,H-gait-k5,0.68,100
+UCI HAR,6,mldsta_aa,C,0.982,100
+UCI HAR,6,mldsta_aa,D,0.8798,100
+UCI HAR,6,mldsta_aa,F,0.8576,100
+UCI HAR,6,mldsta_aa,H-gait-k1,0.6058,100
+UCI HAR,6,mldsta_aa,H-gait-k5,0.7980000000000002,100
+UCI HAR,22,mldsta_aa,C,0.9942,100
+UCI HAR,22,mldsta_aa,D,0.9793999999999999,100
+UCI HAR,22,mldsta_aa,F,0.877,100
+UCI HAR,22,mldsta_aa,H-gait-k1,0.6522,100
+UCI HAR,22,mldsta_aa,H-gait-k5,0.81,100
+UCI HAR,27,mldsta_aa,C,0.9865999999999999,100
+UCI HAR,27,mldsta_aa,D,0.9532,100
+UCI HAR,27,mldsta_aa,F,0.8706,100
+UCI HAR,27,mldsta_aa,H-gait-k1,0.628,100
+UCI HAR,27,mldsta_aa,H-gait-k5,0.8106,100
+UCI HAR,11,mldsta_aa,C,0.9954,100
+UCI HAR,11,mldsta_aa,D,0.9808,100
+UCI HAR,11,mldsta_aa,F,0.8759999999999999,100
+UCI HAR,11,mldsta_aa,H-gait-k1,0.6632000000000001,100
+UCI HAR,11,mldsta_aa,H-gait-k5,0.8254,100
+UCI HAR,20,mldsta_aa,C,0.9904,100
+UCI HAR,20,mldsta_aa,D,0.9442,100
+UCI HAR,20,mldsta_aa,F,0.8532,100
+UCI HAR,20,mldsta_aa,H-gait-k1,0.6392,100
+UCI HAR,20,mldsta_aa,H-gait-k5,0.8084,100
+UCI HAR,21,mldsta_aa,C,0.9964,100
+UCI HAR,21,mldsta_aa,D,0.9793999999999999,100
+UCI HAR,21,mldsta_aa,F,0.8716000000000002,100
+UCI HAR,21,mldsta_aa,H-gait-k1,0.671,100
+UCI HAR,21,mldsta_aa,H-gait-k5,0.8214,100
+UCI HAR,10,mldsta_aa,C,0.986,100
+UCI HAR,10,mldsta_aa,D,0.9498000000000001,100
+UCI HAR,10,mldsta_aa,F,0.6986,100
+UCI HAR,10,mldsta_aa,H-gait-k1,0.5236,100
+UCI HAR,10,mldsta_aa,H-gait-k5,0.6346,100
+UCI HAR,7,mldsta_aa,C,0.9896,100
+UCI HAR,7,mldsta_aa,D,0.97,100
+UCI HAR,7,mldsta_aa,F,0.6822,100
+UCI HAR,7,mldsta_aa,H-gait-k1,0.5266,100
+UCI HAR,7,mldsta_aa,H-gait-k5,0.6356,100
+UCI HAR,19,mldsta_aa,C,0.9876,100
+UCI HAR,19,mldsta_aa,D,0.9552,100
+UCI HAR,19,mldsta_aa,F,0.7019999999999998,100
+UCI HAR,19,mldsta_aa,H-gait-k1,0.494,100
+UCI HAR,19,mldsta_aa,H-gait-k5,0.643,100
+UCI HAR,4,mldsta_aa,C,0.996,100
+UCI HAR,4,mldsta_aa,D,0.9861999999999999,100
+UCI HAR,4,mldsta_aa,F,0.6862,100
+UCI HAR,4,mldsta_aa,H-gait-k1,0.5382,100
+UCI HAR,4,mldsta_aa,H-gait-k5,0.6553999999999999,100
+UCI HAR,1,mldsta_aa,C,0.9966000000000002,100
+UCI HAR,1,mldsta_aa,D,0.9914000000000001,100
+UCI HAR,1,mldsta_aa,F,0.6897999999999999,100
+UCI HAR,1,mldsta_aa,H-gait-k1,0.5332,100
+UCI HAR,1,mldsta_aa,H-gait-k5,0.6376,100
+UCI HAR,16,mldsta_aa,C,0.9756,100
+UCI HAR,16,mldsta_aa,D,0.8424,100
+UCI HAR,16,mldsta_aa,F,0.6674,100
+UCI HAR,16,mldsta_aa,H-gait-k1,0.4982,100
+UCI HAR,16,mldsta_aa,H-gait-k5,0.6148,100
+UCI HAR,18,mldsta_aa,C,0.987,100
+UCI HAR,18,mldsta_aa,D,0.88,100
+UCI HAR,18,mldsta_aa,F,0.4434,100
+UCI HAR,18,mldsta_aa,H-gait-k1,0.39019999999999994,100
+UCI HAR,18,mldsta_aa,H-gait-k5,0.429,100
+UCI HAR,24,mldsta_aa,C,0.9974,100
+UCI HAR,24,mldsta_aa,D,0.9878,100
+UCI HAR,24,mldsta_aa,F,0.517,100
+UCI HAR,24,mldsta_aa,H-gait-k1,0.4092,100
+UCI HAR,24,mldsta_aa,H-gait-k5,0.491,100
+UCI HAR,13,mldsta_aa,C,0.9768000000000001,100
+UCI HAR,13,mldsta_aa,D,0.851,100
+UCI HAR,13,mldsta_aa,F,0.4722,100
+UCI HAR,13,mldsta_aa,H-gait-k1,0.4132,100
+UCI HAR,13,mldsta_aa,H-gait-k5,0.4852,100
+UCI HAR,12,mldsta_aa,C,0.985,100
+UCI HAR,12,mldsta_aa,D,0.8759999999999999,100
+UCI HAR,12,mldsta_aa,F,0.4574,100
+UCI HAR,12,mldsta_aa,H-gait-k1,0.3884,100
+UCI HAR,12,mldsta_aa,H-gait-k5,0.4414,100
+UCI HAR,15,mldsta_aa,C,0.9915999999999999,100
+UCI HAR,15,mldsta_aa,D,0.9596000000000001,100
+UCI HAR,15,mldsta_aa,F,0.4856,100
+UCI HAR,15,mldsta_aa,H-gait-k1,0.40259999999999996,100
+UCI HAR,15,mldsta_aa,H-gait-k5,0.4864,100
+UCI HAR,29,mldsta_aa,C,0.9976,100
+UCI HAR,29,mldsta_aa,D,0.9983999999999998,100
+UCI HAR,29,mldsta_aa,F,0.48460000000000003,100
+UCI HAR,29,mldsta_aa,H-gait-k1,0.4066,100
+UCI HAR,29,mldsta_aa,H-gait-k5,0.4646,100
+UCI HAR,3,mldsta_aa,C,0.9876,100
+UCI HAR,3,mldsta_aa,D,0.9739999999999999,100
+UCI HAR,3,mldsta_aa,F,0.7358,100
+UCI HAR,3,mldsta_aa,H-gait-k1,0.5102,100
+UCI HAR,3,mldsta_aa,H-gait-k5,0.666,100
+UCI HAR,5,mldsta_aa,C,0.9942,100
+UCI HAR,5,mldsta_aa,D,0.9822,100
+UCI HAR,5,mldsta_aa,F,0.7346,100
+UCI HAR,5,mldsta_aa,H-gait-k1,0.53,100
+UCI HAR,5,mldsta_aa,H-gait-k5,0.6878,100
+UCI HAR,28,mldsta_aa,C,0.9956,100
+UCI HAR,28,mldsta_aa,D,0.9838,100
+UCI HAR,28,mldsta_aa,F,0.7258,100
+UCI HAR,28,mldsta_aa,H-gait-k1,0.5304,100
+UCI HAR,28,mldsta_aa,H-gait-k5,0.6796,100
+UCI HAR,2,mldsta_aa,C,0.986,100
+UCI HAR,2,mldsta_aa,D,0.9384,100
+UCI HAR,2,mldsta_aa,F,0.6919999999999998,100
+UCI HAR,2,mldsta_aa,H-gait-k1,0.4948,100
+UCI HAR,2,mldsta_aa,H-gait-k5,0.6544,100
+UCI HAR,14,mldsta_aa,C,0.9996,100
+UCI HAR,14,mldsta_aa,D,0.9942,100
+UCI HAR,14,mldsta_aa,F,0.7298,100
+UCI HAR,14,mldsta_aa,H-gait-k1,0.529,100
+UCI HAR,14,mldsta_aa,H-gait-k5,0.6618,100
+UCI HAR,9,mldsta_aa,C,0.9858,100
+UCI HAR,9,mldsta_aa,D,0.9323999999999999,100
+UCI HAR,9,mldsta_aa,F,0.715,100
+UCI HAR,9,mldsta_aa,H-gait-k1,0.5174,100
+UCI HAR,9,mldsta_aa,H-gait-k5,0.6698,100
+WISDM,28,mldsta_aa,C,0.98,100
+WISDM,28,mldsta_aa,D,0.9296,100
+WISDM,28,mldsta_aa,F,0.544,100
+WISDM,28,mldsta_aa,H-gait-k1,0.4126000000000001,100
+WISDM,28,mldsta_aa,H-gait-k5,0.4738,100
+WISDM,19,mldsta_aa,C,0.9734,100
+WISDM,19,mldsta_aa,D,0.9012,100
+WISDM,19,mldsta_aa,F,0.5206,100
+WISDM,19,mldsta_aa,H-gait-k1,0.4004,100
+WISDM,19,mldsta_aa,H-gait-k5,0.4668,100
+WISDM,27,mldsta_aa,C,0.9582,100
+WISDM,27,mldsta_aa,D,0.8652,100
+WISDM,27,mldsta_aa,F,0.5008,100
+WISDM,27,mldsta_aa,H-gait-k1,0.393,100
+WISDM,27,mldsta_aa,H-gait-k5,0.45899999999999996,100
+WISDM,6,mldsta_aa,C,0.9704,100
+WISDM,6,mldsta_aa,D,0.8758,100
+WISDM,6,mldsta_aa,F,0.5244,100
+WISDM,6,mldsta_aa,H-gait-k1,0.3990000000000001,100
+WISDM,6,mldsta_aa,H-gait-k5,0.4808,100
+WISDM,5,mldsta_aa,C,0.976,100
+WISDM,5,mldsta_aa,D,0.879,100
+WISDM,5,mldsta_aa,F,0.521,100
+WISDM,5,mldsta_aa,H-gait-k1,0.398,100
+WISDM,5,mldsta_aa,H-gait-k5,0.4604,100
+WISDM,24,mldsta_aa,C,0.9670000000000001,100
+WISDM,24,mldsta_aa,D,0.8554,100
+WISDM,24,mldsta_aa,F,0.5174,100
+WISDM,24,mldsta_aa,H-gait-k1,0.4066,100
+WISDM,24,mldsta_aa,H-gait-k5,0.4298,100
+WISDM,36,mldsta_aa,C,0.9840000000000001,100
+WISDM,36,mldsta_aa,D,0.9378,100
+WISDM,36,mldsta_aa,F,0.5378,100
+WISDM,36,mldsta_aa,H-gait-k1,0.41839999999999994,100
+WISDM,36,mldsta_aa,H-gait-k5,0.5168,100
+WISDM,8,mldsta_aa,C,0.9714,100
+WISDM,8,mldsta_aa,D,0.8366,100
+WISDM,8,mldsta_aa,F,0.5184,100
+WISDM,8,mldsta_aa,H-gait-k1,0.37920000000000004,100
+WISDM,8,mldsta_aa,H-gait-k5,0.4362,100
+WISDM,26,mldsta_aa,C,0.9834,100
+WISDM,26,mldsta_aa,D,0.9688,100
+WISDM,26,mldsta_aa,F,0.576,100
+WISDM,26,mldsta_aa,H-gait-k1,0.463,100
+WISDM,26,mldsta_aa,H-gait-k5,0.5516,100
+WISDM,33,mldsta_aa,C,0.9756,100
+WISDM,33,mldsta_aa,D,0.9162,100
+WISDM,33,mldsta_aa,F,0.5262,100
+WISDM,33,mldsta_aa,H-gait-k1,0.4066,100
+WISDM,33,mldsta_aa,H-gait-k5,0.5284,100
+WISDM,11,mldsta_aa,C,0.9693999999999999,100
+WISDM,11,mldsta_aa,D,0.8578,100
+WISDM,11,mldsta_aa,F,0.5392,100
+WISDM,11,mldsta_aa,H-gait-k1,0.3934,100
+WISDM,11,mldsta_aa,H-gait-k5,0.48460000000000003,100
+WISDM,23,mldsta_aa,C,0.9886,100
+WISDM,23,mldsta_aa,D,0.9594,100
+WISDM,23,mldsta_aa,F,0.5618,100
+WISDM,23,mldsta_aa,H-gait-k1,0.42219999999999996,100
+WISDM,23,mldsta_aa,H-gait-k5,0.5494,100
+WISDM,21,mldsta_aa,C,0.9878,100
+WISDM,21,mldsta_aa,D,0.9616,100
+WISDM,21,mldsta_aa,F,0.551,100
+WISDM,21,mldsta_aa,H-gait-k1,0.4156,100
+WISDM,21,mldsta_aa,H-gait-k5,0.496,100
+WISDM,34,mldsta_aa,C,0.9890000000000001,100
+WISDM,34,mldsta_aa,D,0.9204000000000001,100
+WISDM,34,mldsta_aa,F,0.5258,100
+WISDM,34,mldsta_aa,H-gait-k1,0.40739999999999993,100
+WISDM,34,mldsta_aa,H-gait-k5,0.5148,100
+WISDM,17,mldsta_aa,C,0.9678,100
+WISDM,17,mldsta_aa,D,0.9108000000000002,100
+WISDM,17,mldsta_aa,F,0.5142,100
+WISDM,17,mldsta_aa,H-gait-k1,0.43,100
+WISDM,17,mldsta_aa,H-gait-k5,0.5236,100
+WISDM,7,mldsta_aa,C,0.9626,100
+WISDM,7,mldsta_aa,D,0.9286,100
+WISDM,7,mldsta_aa,F,0.583,100
+WISDM,7,mldsta_aa,H-gait-k1,0.4228,100
+WISDM,7,mldsta_aa,H-gait-k5,0.5336,100
+WISDM,25,mldsta_aa,C,0.9884,100
+WISDM,25,mldsta_aa,D,0.8498,100
+WISDM,25,mldsta_aa,F,0.553,100
+WISDM,25,mldsta_aa,H-gait-k1,0.4436,100
+WISDM,25,mldsta_aa,H-gait-k5,0.5352,100
+WISDM,30,mldsta_aa,C,0.9814,100
+WISDM,30,mldsta_aa,D,0.8676,100
+WISDM,30,mldsta_aa,F,0.5542,100
+WISDM,30,mldsta_aa,H-gait-k1,0.4366,100
+WISDM,30,mldsta_aa,H-gait-k5,0.5274,100
+WISDM,29,mldsta_aa,C,0.9674,100
+WISDM,29,mldsta_aa,D,0.9064,100
+WISDM,29,mldsta_aa,F,0.5694,100
+WISDM,29,mldsta_aa,H-gait-k1,0.40739999999999993,100
+WISDM,29,mldsta_aa,H-gait-k5,0.5346,100
+WISDM,10,mldsta_aa,C,0.9846,100
+WISDM,10,mldsta_aa,D,0.8957999999999999,100
+WISDM,10,mldsta_aa,F,0.5648,100
+WISDM,10,mldsta_aa,H-gait-k1,0.4412,100
+WISDM,10,mldsta_aa,H-gait-k5,0.5354,100
+WISDM,31,mldsta_aa,C,0.9758,100
+WISDM,31,mldsta_aa,D,0.9012,100
+WISDM,31,mldsta_aa,F,0.565,100
+WISDM,31,mldsta_aa,H-gait-k1,0.43560000000000004,100
+WISDM,31,mldsta_aa,H-gait-k5,0.5346,100
+WISDM,20,mldsta_aa,C,0.9667999999999999,100
+WISDM,20,mldsta_aa,D,0.8759999999999999,100
+WISDM,20,mldsta_aa,F,0.5412,100
+WISDM,20,mldsta_aa,H-gait-k1,0.4092,100
+WISDM,20,mldsta_aa,H-gait-k5,0.5058,100
+WISDM,4,mldsta_aa,C,0.9734,100
+WISDM,4,mldsta_aa,D,0.8596,100
+WISDM,4,mldsta_aa,F,0.6138,100
+WISDM,4,mldsta_aa,H-gait-k1,0.4118,100
+WISDM,4,mldsta_aa,H-gait-k5,0.5714,100
+WISDM,1,mldsta_aa,C,0.9768000000000001,100
+WISDM,1,mldsta_aa,D,0.9336,100
+WISDM,1,mldsta_aa,F,0.6454,100
+WISDM,1,mldsta_aa,H-gait-k1,0.4086,100
+WISDM,1,mldsta_aa,H-gait-k5,0.5566,100
+WISDM,16,mldsta_aa,C,0.9748,100
+WISDM,16,mldsta_aa,D,0.9462,100
+WISDM,16,mldsta_aa,F,0.6612,100
+WISDM,16,mldsta_aa,H-gait-k1,0.4305999999999999,100
+WISDM,16,mldsta_aa,H-gait-k5,0.5946,100
+WISDM,18,mldsta_aa,C,0.9762,100
+WISDM,18,mldsta_aa,D,0.9578,100
+WISDM,18,mldsta_aa,F,0.6516,100
+WISDM,18,mldsta_aa,H-gait-k1,0.4018,100
+WISDM,18,mldsta_aa,H-gait-k5,0.5702,100
+WISDM,32,mldsta_aa,C,0.9842,100
+WISDM,32,mldsta_aa,D,0.9548000000000001,100
+WISDM,32,mldsta_aa,F,0.6557999999999999,100
+WISDM,32,mldsta_aa,H-gait-k1,0.4202,100
+WISDM,32,mldsta_aa,H-gait-k5,0.5838,100
+WISDM,13,mldsta_aa,C,0.9836,100
+WISDM,13,mldsta_aa,D,0.9552,100
+WISDM,13,mldsta_aa,F,0.6648,100
+WISDM,13,mldsta_aa,H-gait-k1,0.4214,100
+WISDM,13,mldsta_aa,H-gait-k5,0.59,100
+WISDM,22,mldsta_aa,C,0.9896,100
+WISDM,22,mldsta_aa,D,0.9038,100
+WISDM,22,mldsta_aa,F,0.655,100
+WISDM,22,mldsta_aa,H-gait-k1,0.4558,100
+WISDM,22,mldsta_aa,H-gait-k5,0.5832,100
+WISDM,12,mldsta_aa,C,0.965,100
+WISDM,12,mldsta_aa,D,0.9092,100
+WISDM,12,mldsta_aa,F,0.5024,100
+WISDM,12,mldsta_aa,H-gait-k1,0.3014,100
+WISDM,12,mldsta_aa,H-gait-k5,0.4208,100
+WISDM,15,mldsta_aa,C,0.9634,100
+WISDM,15,mldsta_aa,D,0.8783999999999998,100
+WISDM,15,mldsta_aa,F,0.4836,100
+WISDM,15,mldsta_aa,H-gait-k1,0.2176,100
+WISDM,15,mldsta_aa,H-gait-k5,0.3516,100
+WISDM,35,mldsta_aa,C,0.9689999999999999,100
+WISDM,35,mldsta_aa,D,0.8835999999999999,100
+WISDM,35,mldsta_aa,F,0.5112,100
+WISDM,35,mldsta_aa,H-gait-k1,0.2656,100
+WISDM,35,mldsta_aa,H-gait-k5,0.42340000000000005,100
+WISDM,3,mldsta_aa,C,0.9606,100
+WISDM,3,mldsta_aa,D,0.867,100
+WISDM,3,mldsta_aa,F,0.47839999999999994,100
+WISDM,3,mldsta_aa,H-gait-k1,0.282,100
+WISDM,3,mldsta_aa,H-gait-k5,0.3826,100
+WISDM,2,mldsta_aa,C,0.954,100
+WISDM,2,mldsta_aa,D,0.7622,100
+WISDM,2,mldsta_aa,F,0.4682,100
+WISDM,2,mldsta_aa,H-gait-k1,0.2664,100
+WISDM,2,mldsta_aa,H-gait-k5,0.3668,100
+WISDM,14,mldsta_aa,C,0.9656,100
+WISDM,14,mldsta_aa,D,0.8558,100
+WISDM,14,mldsta_aa,F,0.48100000000000004,100
+WISDM,14,mldsta_aa,H-gait-k1,0.2828,100
+WISDM,14,mldsta_aa,H-gait-k5,0.4042,100
+WISDM,9,mldsta_aa,C,0.9620000000000001,100
+WISDM,9,mldsta_aa,D,0.7753999999999999,100
+WISDM,9,mldsta_aa,F,0.43799999999999994,100
+WISDM,9,mldsta_aa,H-gait-k1,0.252,100
+WISDM,9,mldsta_aa,H-gait-k5,0.35960000000000003,100
