@@ -1,0 +1,1627 @@
+dataset,subject,model,condition,acc,episodes
+UCI HAR,30,mccnngru,B,1.0,100
+UCI HAR,30,mccnngru,C,0.997,100
+UCI HAR,30,mccnngru,E,0.9712,100
+UCI HAR,30,mccnngru,D-strat,0.9814,100
+UCI HAR,30,mccnngru,F-strat,0.6464,100
+UCI HAR,17,mccnngru,B,0.975,100
+UCI HAR,17,mccnngru,C,0.9932,100
+UCI HAR,17,mccnngru,E,0.9664,100
+UCI HAR,17,mccnngru,D-strat,0.8394,100
+UCI HAR,17,mccnngru,F-strat,0.6366,100
+UCI HAR,8,mccnngru,B,0.84317,100
+UCI HAR,8,mccnngru,C,0.9948,100
+UCI HAR,8,mccnngru,E,0.968,100
+UCI HAR,8,mccnngru,D-strat,0.884,100
+UCI HAR,8,mccnngru,F-strat,0.6326,100
+UCI HAR,26,mccnngru,B,0.99811,100
+UCI HAR,26,mccnngru,C,0.998,100
+UCI HAR,26,mccnngru,E,0.9696,100
+UCI HAR,26,mccnngru,D-strat,0.9822,100
+UCI HAR,26,mccnngru,F-strat,0.6584,100
+UCI HAR,25,mccnngru,B,0.73933,100
+UCI HAR,25,mccnngru,C,0.999,100
+UCI HAR,25,mccnngru,E,0.9708,100
+UCI HAR,25,mccnngru,D-strat,0.9466,100
+UCI HAR,25,mccnngru,F-strat,0.6224,100
+UCI HAR,23,mccnngru,B,0.90822,100
+UCI HAR,23,mccnngru,C,0.9978,100
+UCI HAR,23,mccnngru,E,0.9684,100
+UCI HAR,23,mccnngru,D-strat,0.987,100
+UCI HAR,23,mccnngru,F-strat,0.6454,100
+UCI HAR,30,mccnngru,C-static,0.343,100
+UCI HAR,30,mccnngru,C-walk,0.7694,100
+UCI HAR,30,mccnngru,C-walk-other,0.7002,100
+UCI HAR,30,mccnngru,C-gal3,0.76033,100
+UCI HAR,30,mccnngru,C-gal6,0.60083,100
+UCI HAR,30,mccnngru,F-noise,0.6376,100
+UCI HAR,30,mccnngru,F-drop,0.4616,100
+UCI HAR,30,mccnngru,C-static-strat,0.3456,100
+UCI HAR,30,mccnngru,C-gal3-strat,0.77367,100
+UCI HAR,30,mccnngru,C-gal6-strat,0.5865,100
+UCI HAR,30,mccnngru,F-noise-strat,0.6394,100
+UCI HAR,30,mccnngru,F-drop-strat,0.4692,100
+UCI HAR,30,mccnngru,C-walk-p,0.7854,100
+UCI HAR,30,mccnngru,C-walk-other-p,0.718,100
+UCI HAR,30,mccnngru,C-walk-q1-p,0.7014,100
+UCI HAR,30,mccnngru,C-walk-q2-p,0.7482,100
+UCI HAR,17,mccnngru,C-static,0.3288,100
+UCI HAR,17,mccnngru,C-walk,0.7696,100
+UCI HAR,17,mccnngru,C-walk-other,0.7022,100
+UCI HAR,17,mccnngru,C-gal3,0.744,100
+UCI HAR,17,mccnngru,C-gal6,0.597,100
+UCI HAR,17,mccnngru,F-noise,0.622,100
+UCI HAR,17,mccnngru,F-drop,0.4626,100
+UCI HAR,17,mccnngru,C-static-strat,0.3264,100
+UCI HAR,17,mccnngru,C-gal3-strat,0.74167,100
+UCI HAR,17,mccnngru,C-gal6-strat,0.59417,100
+UCI HAR,17,mccnngru,F-noise-strat,0.6248,100
+UCI HAR,17,mccnngru,F-drop-strat,0.4746,100
+UCI HAR,17,mccnngru,C-walk-p,0.7858,100
+UCI HAR,17,mccnngru,C-walk-other-p,0.7188,100
+UCI HAR,17,mccnngru,C-walk-q1-p,0.706,100
+UCI HAR,17,mccnngru,C-walk-q2-p,0.7678,100
+UCI HAR,8,mccnngru,C-static,0.3232,100
+UCI HAR,8,mccnngru,C-walk-other,0.6924,100
+UCI HAR,8,mccnngru,C-gal3,0.70367,100
+UCI HAR,8,mccnngru,C-gal6,0.6025,100
+UCI HAR,8,mccnngru,F-noise,0.6124,100
+UCI HAR,8,mccnngru,F-drop,0.4416,100
+UCI HAR,8,mccnngru,C-static-strat,0.3252,100
+UCI HAR,8,mccnngru,C-gal3-strat,0.70467,100
+UCI HAR,8,mccnngru,C-gal6-strat,0.59883,100
+UCI HAR,8,mccnngru,F-noise-strat,0.6272,100
+UCI HAR,8,mccnngru,F-drop-strat,0.467,100
+UCI HAR,26,mccnngru,C-static,0.362,100
+UCI HAR,26,mccnngru,C-walk,0.7912,100
+UCI HAR,26,mccnngru,C-walk-other,0.688,100
+UCI HAR,26,mccnngru,C-gal3,0.765,100
+UCI HAR,26,mccnngru,C-gal6,0.6,100
+UCI HAR,26,mccnngru,F-noise,0.6444,100
+UCI HAR,26,mccnngru,F-drop,0.478,100
+UCI HAR,26,mccnngru,C-static-strat,0.3548,100
+UCI HAR,26,mccnngru,C-gal3-strat,0.77867,100
+UCI HAR,26,mccnngru,C-gal6-strat,0.60817,100
+UCI HAR,26,mccnngru,F-noise-strat,0.6546,100
+UCI HAR,26,mccnngru,F-drop-strat,0.4858,100
+UCI HAR,26,mccnngru,C-walk-p,0.8078,100
+UCI HAR,26,mccnngru,C-walk-other-p,0.7258,100
+UCI HAR,26,mccnngru,C-walk-q1-p,0.7018,100
+UCI HAR,26,mccnngru,C-walk-q2-p,0.7674,100
+UCI HAR,25,mccnngru,C-static,0.3292,100
+UCI HAR,25,mccnngru,C-walk,0.7776,100
+UCI HAR,25,mccnngru,C-walk-other,0.684,100
+UCI HAR,25,mccnngru,C-gal3,0.75033,100
+UCI HAR,25,mccnngru,C-gal6,0.5985,100
+UCI HAR,25,mccnngru,F-noise,0.6018,100
+UCI HAR,25,mccnngru,F-drop,0.4592,100
+UCI HAR,25,mccnngru,C-static-strat,0.33,100
+UCI HAR,25,mccnngru,C-gal3-strat,0.73433,100
+UCI HAR,25,mccnngru,C-gal6-strat,0.5915,100
+UCI HAR,25,mccnngru,F-noise-strat,0.611,100
+UCI HAR,25,mccnngru,F-drop-strat,0.4574,100
+UCI HAR,25,mccnngru,C-walk-p,0.781,100
+UCI HAR,25,mccnngru,C-walk-other-p,0.727,100
+UCI HAR,25,mccnngru,C-walk-q1-p,0.6882,100
+UCI HAR,25,mccnngru,C-walk-q2-p,0.7758,100
+UCI HAR,23,mccnngru,C-static,0.3496,100
+UCI HAR,23,mccnngru,C-walk,0.7946,100
+UCI HAR,23,mccnngru,C-walk-other,0.6894,100
+UCI HAR,23,mccnngru,C-gal3,0.81167,100
+UCI HAR,23,mccnngru,C-gal6,0.6015,100
+UCI HAR,23,mccnngru,F-noise,0.6342,100
+UCI HAR,23,mccnngru,F-drop,0.4688,100
+UCI HAR,23,mccnngru,C-static-strat,0.3388,100
+UCI HAR,23,mccnngru,C-gal3-strat,0.814,100
+UCI HAR,23,mccnngru,C-gal6-strat,0.59533,100
+UCI HAR,23,mccnngru,F-noise-strat,0.6316,100
+UCI HAR,23,mccnngru,F-drop-strat,0.47,100
+UCI HAR,23,mccnngru,C-walk-p,0.7648,100
+UCI HAR,23,mccnngru,C-walk-other-p,0.7368,100
+UCI HAR,23,mccnngru,C-walk-q1-p,0.6988,100
+UCI HAR,23,mccnngru,C-walk-q2-p,0.766,100
+UCI HAR,30,mccnngru,V-eer,0.04769,20
+UCI HAR,30,mccnngru,V-tar1,0.75105,20
+UCI HAR,17,mccnngru,V-eer,0.32392,20
+UCI HAR,17,mccnngru,V-tar1,0.01299,20
+UCI HAR,8,mccnngru,V-eer,0.35532,20
+UCI HAR,8,mccnngru,V-tar1,0.00873,20
+UCI HAR,26,mccnngru,V-eer,0.02781,20
+UCI HAR,26,mccnngru,V-tar1,0.89753,20
+UCI HAR,25,mccnngru,V-eer,0.16812,20
+UCI HAR,25,mccnngru,V-tar1,0.59184,20
+UCI HAR,23,mccnngru,V-eer,0.06562,20
+UCI HAR,23,mccnngru,V-tar1,0.83272,20
+UCI HAR,30,mccnngru,V-eer-strat,0.0514,20
+UCI HAR,30,mccnngru,V-tar1-strat,0.72021,20
+UCI HAR,17,mccnngru,V-eer-strat,0.32543,20
+UCI HAR,17,mccnngru,V-tar1-strat,0.01133,20
+UCI HAR,8,mccnngru,V-eer-strat,0.36362,20
+UCI HAR,8,mccnngru,V-tar1-strat,0.00328,20
+UCI HAR,26,mccnngru,V-eer-strat,0.02857,20
+UCI HAR,26,mccnngru,V-tar1-strat,0.88313,20
+UCI HAR,25,mccnngru,V-eer-strat,0.17128,20
+UCI HAR,25,mccnngru,V-tar1-strat,0.57865,20
+UCI HAR,23,mccnngru,V-eer-strat,0.05566,20
+UCI HAR,23,mccnngru,V-tar1-strat,0.855,20
+UCI HAR,30,mccnngru,_done,0.0,1
+UCI HAR,17,mccnngru,_done,0.0,1
+UCI HAR,8,mccnngru,_done,0.0,1
+UCI HAR,26,mccnngru,_done,0.0,1
+UCI HAR,25,mccnngru,_done,0.0,1
+UCI HAR,23,mccnngru,_done,0.0,1
+UCI HAR,6,mccnngru,B,0.987,100
+UCI HAR,6,mccnngru,C,0.9932,100
+UCI HAR,6,mccnngru,E,0.9704,100
+UCI HAR,6,mccnngru,D-strat,0.9196,100
+UCI HAR,6,mccnngru,F-strat,0.8428,100
+UCI HAR,22,mccnngru,B,0.9996,100
+UCI HAR,22,mccnngru,C,0.9974,100
+UCI HAR,22,mccnngru,E,0.9698,100
+UCI HAR,22,mccnngru,D-strat,0.9588,100
+UCI HAR,22,mccnngru,F-strat,0.842,100
+UCI HAR,27,mccnngru,B,1.0,100
+UCI HAR,27,mccnngru,C,0.9906,100
+UCI HAR,27,mccnngru,E,0.9688,100
+UCI HAR,27,mccnngru,D-strat,0.888,100
+UCI HAR,27,mccnngru,F-strat,0.8582,100
+UCI HAR,11,mccnngru,B,0.99567,100
+UCI HAR,11,mccnngru,C,0.9966,100
+UCI HAR,11,mccnngru,E,0.9726,100
+UCI HAR,11,mccnngru,D-strat,0.9706,100
+UCI HAR,11,mccnngru,F-strat,0.8574,100
+UCI HAR,20,mccnngru,B,0.98678,100
+UCI HAR,20,mccnngru,C,0.9938,100
+UCI HAR,20,mccnngru,E,0.975,100
+UCI HAR,20,mccnngru,D-strat,0.9526,100
+UCI HAR,20,mccnngru,F-strat,0.854,100
+UCI HAR,21,mccnngru,B,0.99289,100
+UCI HAR,21,mccnngru,C,0.9962,100
+UCI HAR,21,mccnngru,E,0.9682,100
+UCI HAR,21,mccnngru,D-strat,0.9736,100
+UCI HAR,21,mccnngru,F-strat,0.8484,100
+UCI HAR,6,mccnngru,C-static,0.4632,100
+UCI HAR,6,mccnngru,C-walk-other,0.635,100
+UCI HAR,6,mccnngru,C-gal3,0.88767,100
+UCI HAR,6,mccnngru,C-gal6,0.83917,100
+UCI HAR,6,mccnngru,F-noise,0.8508,100
+UCI HAR,6,mccnngru,F-drop,0.466,100
+UCI HAR,6,mccnngru,C-static-strat,0.459,100
+UCI HAR,6,mccnngru,C-gal3-strat,0.90467,100
+UCI HAR,6,mccnngru,C-gal6-strat,0.82383,100
+UCI HAR,6,mccnngru,F-noise-strat,0.8324,100
+UCI HAR,6,mccnngru,F-drop-strat,0.4602,100
+UCI HAR,22,mccnngru,C-static,0.4336,100
+UCI HAR,22,mccnngru,C-walk-other,0.6738,100
+UCI HAR,22,mccnngru,C-gal3,0.88033,100
+UCI HAR,22,mccnngru,C-gal6,0.83433,100
+UCI HAR,22,mccnngru,F-noise,0.8468,100
+UCI HAR,22,mccnngru,F-drop,0.4538,100
+UCI HAR,22,mccnngru,C-static-strat,0.4388,100
+UCI HAR,22,mccnngru,C-gal3-strat,0.866,100
+UCI HAR,22,mccnngru,C-gal6-strat,0.81783,100
+UCI HAR,22,mccnngru,F-noise-strat,0.8302,100
+UCI HAR,22,mccnngru,F-drop-strat,0.4658,100
+UCI HAR,27,mccnngru,C-static,0.4684,100
+UCI HAR,27,mccnngru,C-walk-other,0.6332,100
+UCI HAR,27,mccnngru,C-gal3,0.87933,100
+UCI HAR,27,mccnngru,C-gal6,0.841,100
+UCI HAR,27,mccnngru,F-noise,0.8578,100
+UCI HAR,27,mccnngru,F-drop,0.478,100
+UCI HAR,27,mccnngru,C-static-strat,0.4704,100
+UCI HAR,27,mccnngru,C-gal3-strat,0.883,100
+UCI HAR,27,mccnngru,C-gal6-strat,0.828,100
+UCI HAR,27,mccnngru,F-noise-strat,0.8418,100
+UCI HAR,27,mccnngru,F-drop-strat,0.468,100
+UCI HAR,11,mccnngru,C-static,0.4434,100
+UCI HAR,11,mccnngru,C-walk-other,0.6316,100
+UCI HAR,11,mccnngru,C-gal3,0.91533,100
+UCI HAR,11,mccnngru,C-gal6,0.84333,100
+UCI HAR,11,mccnngru,F-noise,0.8584,100
+UCI HAR,11,mccnngru,F-drop,0.4728,100
+UCI HAR,11,mccnngru,C-static-strat,0.437,100
+UCI HAR,11,mccnngru,C-gal3-strat,0.933,100
+UCI HAR,11,mccnngru,C-gal6-strat,0.83867,100
+UCI HAR,11,mccnngru,F-noise-strat,0.8462,100
+UCI HAR,11,mccnngru,F-drop-strat,0.4564,100
+UCI HAR,20,mccnngru,C-static,0.417,100
+UCI HAR,20,mccnngru,C-walk-other,0.6462,100
+UCI HAR,20,mccnngru,C-gal3,0.898,100
+UCI HAR,20,mccnngru,C-gal6,0.84033,100
+UCI HAR,20,mccnngru,F-noise,0.8458,100
+UCI HAR,20,mccnngru,F-drop,0.459,100
+UCI HAR,20,mccnngru,C-static-strat,0.4382,100
+UCI HAR,20,mccnngru,C-gal3-strat,0.90633,100
+UCI HAR,20,mccnngru,C-gal6-strat,0.83267,100
+UCI HAR,20,mccnngru,F-noise-strat,0.8428,100
+UCI HAR,20,mccnngru,F-drop-strat,0.461,100
+UCI HAR,21,mccnngru,C-static,0.455,100
+UCI HAR,21,mccnngru,C-walk-other,0.645,100
+UCI HAR,21,mccnngru,C-gal3,0.906,100
+UCI HAR,21,mccnngru,C-gal6,0.84483,100
+UCI HAR,21,mccnngru,F-noise,0.8402,100
+UCI HAR,21,mccnngru,F-drop,0.4728,100
+UCI HAR,21,mccnngru,C-static-strat,0.4538,100
+UCI HAR,21,mccnngru,C-gal3-strat,0.91467,100
+UCI HAR,21,mccnngru,C-gal6-strat,0.82283,100
+UCI HAR,21,mccnngru,F-noise-strat,0.8352,100
+UCI HAR,21,mccnngru,F-drop-strat,0.4658,100
+UCI HAR,6,mccnngru,V-eer,0.11782,20
+UCI HAR,6,mccnngru,V-tar1,0.66753,20
+UCI HAR,22,mccnngru,V-eer,0.08895,20
+UCI HAR,22,mccnngru,V-tar1,0.56885,20
+UCI HAR,27,mccnngru,V-eer,0.29142,20
+UCI HAR,27,mccnngru,V-tar1,0.39867,20
+UCI HAR,11,mccnngru,V-eer,0.00655,20
+UCI HAR,11,mccnngru,V-tar1,0.9962,20
+UCI HAR,20,mccnngru,V-eer,0.11737,20
+UCI HAR,20,mccnngru,V-tar1,0.5637,20
+UCI HAR,21,mccnngru,V-eer,0.02843,20
+UCI HAR,21,mccnngru,V-tar1,0.94296,20
+UCI HAR,6,mccnngru,V-eer-strat,0.10371,20
+UCI HAR,6,mccnngru,V-tar1-strat,0.64671,20
+UCI HAR,22,mccnngru,V-eer-strat,0.08115,20
+UCI HAR,22,mccnngru,V-tar1-strat,0.57881,20
+UCI HAR,27,mccnngru,V-eer-strat,0.29157,20
+UCI HAR,27,mccnngru,V-tar1-strat,0.38851,20
+UCI HAR,11,mccnngru,V-eer-strat,0.006,20
+UCI HAR,11,mccnngru,V-tar1-strat,0.99286,20
+UCI HAR,20,mccnngru,V-eer-strat,0.10392,20
+UCI HAR,20,mccnngru,V-tar1-strat,0.58958,20
+UCI HAR,21,mccnngru,V-eer-strat,0.03349,20
+UCI HAR,21,mccnngru,V-tar1-strat,0.92214,20
+UCI HAR,6,mccnngru,_done,0.0,1
+UCI HAR,22,mccnngru,_done,0.0,1
+UCI HAR,27,mccnngru,_done,0.0,1
+UCI HAR,11,mccnngru,_done,0.0,1
+UCI HAR,20,mccnngru,_done,0.0,1
+UCI HAR,21,mccnngru,_done,0.0,1
+UCI HAR,10,mccnngru,B,0.60453,100
+UCI HAR,10,mccnngru,C,0.9936,100
+UCI HAR,10,mccnngru,E,0.951,100
+UCI HAR,10,mccnngru,D-strat,0.8502,100
+UCI HAR,10,mccnngru,F-strat,0.5698,100
+UCI HAR,7,mccnngru,B,0.97689,100
+UCI HAR,7,mccnngru,C,0.9954,100
+UCI HAR,7,mccnngru,E,0.954,100
+UCI HAR,7,mccnngru,D-strat,0.9344,100
+UCI HAR,7,mccnngru,F-strat,0.561,100
+UCI HAR,19,mccnngru,B,0.91667,100
+UCI HAR,19,mccnngru,C,0.9924,100
+UCI HAR,19,mccnngru,E,0.956,100
+UCI HAR,19,mccnngru,D-strat,0.9394,100
+UCI HAR,19,mccnngru,F-strat,0.6042,100
+UCI HAR,4,mccnngru,B,0.957,100
+UCI HAR,4,mccnngru,C,0.9986,100
+UCI HAR,4,mccnngru,E,0.9598,100
+UCI HAR,4,mccnngru,D-strat,0.9896,100
+UCI HAR,4,mccnngru,F-strat,0.5934,100
+UCI HAR,1,mccnngru,B,1.0,100
+UCI HAR,1,mccnngru,C,0.9992,100
+UCI HAR,1,mccnngru,E,0.9568,100
+UCI HAR,1,mccnngru,D-strat,0.9906,100
+UCI HAR,1,mccnngru,F-strat,0.5808,100
+UCI HAR,16,mccnngru,B,0.76956,100
+UCI HAR,16,mccnngru,C,0.995,100
+UCI HAR,16,mccnngru,E,0.9532,100
+UCI HAR,16,mccnngru,D-strat,0.828,100
+UCI HAR,16,mccnngru,F-strat,0.555,100
+UCI HAR,10,mccnngru,C-static,0.3498,100
+UCI HAR,10,mccnngru,C-walk,0.7742,100
+UCI HAR,10,mccnngru,C-walk-other,0.599,100
+UCI HAR,10,mccnngru,C-gal3,0.61667,100
+UCI HAR,10,mccnngru,C-gal6,0.5335,100
+UCI HAR,10,mccnngru,F-noise,0.5724,100
+UCI HAR,10,mccnngru,F-drop,0.3932,100
+UCI HAR,10,mccnngru,C-static-strat,0.3554,100
+UCI HAR,10,mccnngru,C-gal3-strat,0.60233,100
+UCI HAR,10,mccnngru,C-gal6-strat,0.52767,100
+UCI HAR,10,mccnngru,F-noise-strat,0.5696,100
+UCI HAR,10,mccnngru,F-drop-strat,0.393,100
+UCI HAR,10,mccnngru,C-walk-p,0.7666,100
+UCI HAR,10,mccnngru,C-walk-other-p,0.6272,100
+UCI HAR,10,mccnngru,C-walk-q1-p,0.5878,100
+UCI HAR,10,mccnngru,C-walk-q2-p,0.6764,100
+UCI HAR,7,mccnngru,C-static,0.326,100
+UCI HAR,7,mccnngru,C-walk,0.7672,100
+UCI HAR,7,mccnngru,C-walk-other,0.5858,100
+UCI HAR,7,mccnngru,C-gal3,0.658,100
+UCI HAR,7,mccnngru,C-gal6,0.52917,100
+UCI HAR,7,mccnngru,F-noise,0.546,100
+UCI HAR,7,mccnngru,F-drop,0.3784,100
+UCI HAR,7,mccnngru,C-static-strat,0.3376,100
+UCI HAR,7,mccnngru,C-gal3-strat,0.65367,100
+UCI HAR,7,mccnngru,C-gal6-strat,0.52083,100
+UCI HAR,7,mccnngru,F-noise-strat,0.5562,100
+UCI HAR,7,mccnngru,F-drop-strat,0.366,100
+UCI HAR,7,mccnngru,C-walk-p,0.7698,100
+UCI HAR,7,mccnngru,C-walk-other-p,0.6274,100
+UCI HAR,7,mccnngru,C-walk-q1-p,0.5904,100
+UCI HAR,7,mccnngru,C-walk-q2-p,0.6538,100
+UCI HAR,19,mccnngru,C-static,0.3446,100
+UCI HAR,19,mccnngru,C-walk,0.7622,100
+UCI HAR,19,mccnngru,C-walk-other,0.6082,100
+UCI HAR,19,mccnngru,C-gal3,0.69733,100
+UCI HAR,19,mccnngru,C-gal6,0.53833,100
+UCI HAR,19,mccnngru,F-noise,0.6066,100
+UCI HAR,19,mccnngru,F-drop,0.406,100
+UCI HAR,19,mccnngru,C-static-strat,0.354,100
+UCI HAR,19,mccnngru,C-gal3-strat,0.706,100
+UCI HAR,19,mccnngru,C-gal6-strat,0.51933,100
+UCI HAR,19,mccnngru,F-noise-strat,0.6002,100
+UCI HAR,19,mccnngru,F-drop-strat,0.408,100
+UCI HAR,19,mccnngru,C-walk-p,0.7612,100
+UCI HAR,19,mccnngru,C-walk-other-p,0.6206,100
+UCI HAR,19,mccnngru,C-walk-q1-p,0.578,100
+UCI HAR,19,mccnngru,C-walk-q2-p,0.6632,100
+UCI HAR,4,mccnngru,C-static,0.343,100
+UCI HAR,4,mccnngru,C-walk,0.768,100
+UCI HAR,4,mccnngru,C-walk-other,0.6022,100
+UCI HAR,4,mccnngru,C-gal3,0.76067,100
+UCI HAR,4,mccnngru,C-gal6,0.53283,100
+UCI HAR,4,mccnngru,F-noise,0.6038,100
+UCI HAR,4,mccnngru,F-drop,0.4,100
+UCI HAR,4,mccnngru,C-static-strat,0.355,100
+UCI HAR,4,mccnngru,C-gal3-strat,0.75667,100
+UCI HAR,4,mccnngru,C-gal6-strat,0.52133,100
+UCI HAR,4,mccnngru,F-noise-strat,0.594,100
+UCI HAR,4,mccnngru,F-drop-strat,0.4002,100
+UCI HAR,4,mccnngru,C-walk-p,0.7664,100
+UCI HAR,4,mccnngru,C-walk-other-p,0.6214,100
+UCI HAR,4,mccnngru,C-walk-q1-p,0.5928,100
+UCI HAR,4,mccnngru,C-walk-q2-p,0.6626,100
+UCI HAR,1,mccnngru,C-static,0.347,100
+UCI HAR,1,mccnngru,C-walk,0.7612,100
+UCI HAR,1,mccnngru,C-walk-other,0.6318,100
+UCI HAR,1,mccnngru,C-gal3,0.75067,100
+UCI HAR,1,mccnngru,C-gal6,0.532,100
+UCI HAR,1,mccnngru,F-noise,0.583,100
+UCI HAR,1,mccnngru,F-drop,0.3854,100
+UCI HAR,1,mccnngru,C-static-strat,0.3666,100
+UCI HAR,1,mccnngru,C-gal3-strat,0.74967,100
+UCI HAR,1,mccnngru,C-gal6-strat,0.52183,100
+UCI HAR,1,mccnngru,F-noise-strat,0.5746,100
+UCI HAR,1,mccnngru,F-drop-strat,0.3828,100
+UCI HAR,1,mccnngru,C-walk-p,0.772,100
+UCI HAR,1,mccnngru,C-walk-other-p,0.6172,100
+UCI HAR,1,mccnngru,C-walk-q1-p,0.5918,100
+UCI HAR,1,mccnngru,C-walk-q2-p,0.6566,100
+UCI HAR,16,mccnngru,C-static,0.343,100
+UCI HAR,16,mccnngru,C-walk-other,0.608,100
+UCI HAR,16,mccnngru,C-gal3,0.65933,100
+UCI HAR,16,mccnngru,C-gal6,0.5355,100
+UCI HAR,16,mccnngru,F-noise,0.546,100
+UCI HAR,16,mccnngru,F-drop,0.381,100
+UCI HAR,16,mccnngru,C-static-strat,0.3566,100
+UCI HAR,16,mccnngru,C-gal3-strat,0.639,100
+UCI HAR,16,mccnngru,C-gal6-strat,0.52633,100
+UCI HAR,16,mccnngru,F-noise-strat,0.5506,100
+UCI HAR,16,mccnngru,F-drop-strat,0.3764,100
+UCI HAR,10,mccnngru,V-eer,0.55662,20
+UCI HAR,10,mccnngru,V-tar1,0.0,20
+UCI HAR,7,mccnngru,V-eer,0.17646,20
+UCI HAR,7,mccnngru,V-tar1,0.23571,20
+UCI HAR,19,mccnngru,V-eer,0.22493,20
+UCI HAR,19,mccnngru,V-tar1,0.09385,20
+UCI HAR,4,mccnngru,V-eer,0.08297,20
+UCI HAR,4,mccnngru,V-tar1,0.65128,20
+UCI HAR,1,mccnngru,V-eer,0.04039,20
+UCI HAR,1,mccnngru,V-tar1,0.89184,20
+UCI HAR,16,mccnngru,V-eer,0.33439,20
+UCI HAR,16,mccnngru,V-tar1,0.02703,20
+UCI HAR,10,mccnngru,V-eer-strat,0.54186,20
+UCI HAR,10,mccnngru,V-tar1-strat,0.0,20
+UCI HAR,7,mccnngru,V-eer-strat,0.19915,20
+UCI HAR,7,mccnngru,V-tar1-strat,0.19737,20
+UCI HAR,19,mccnngru,V-eer-strat,0.20718,20
+UCI HAR,19,mccnngru,V-tar1-strat,0.08571,20
+UCI HAR,4,mccnngru,V-eer-strat,0.07565,20
+UCI HAR,4,mccnngru,V-tar1-strat,0.70066,20
+UCI HAR,1,mccnngru,V-eer-strat,0.04384,20
+UCI HAR,1,mccnngru,V-tar1-strat,0.88608,20
+UCI HAR,16,mccnngru,V-eer-strat,0.3398,20
+UCI HAR,16,mccnngru,V-tar1-strat,0.0137,20
+UCI HAR,10,mccnngru,_done,0.0,1
+UCI HAR,7,mccnngru,_done,0.0,1
+UCI HAR,19,mccnngru,_done,0.0,1
+UCI HAR,4,mccnngru,_done,0.0,1
+UCI HAR,1,mccnngru,_done,0.0,1
+UCI HAR,16,mccnngru,_done,0.0,1
+UCI HAR,18,mccnngru,B,0.998,100
+UCI HAR,18,mccnngru,C,0.9964,100
+UCI HAR,18,mccnngru,E,0.9484,100
+UCI HAR,18,mccnngru,D-strat,0.8532,100
+UCI HAR,18,mccnngru,F-strat,0.451,100
+UCI HAR,24,mccnngru,B,0.99922,100
+UCI HAR,24,mccnngru,C,0.9994,100
+UCI HAR,24,mccnngru,E,0.9498,100
+UCI HAR,24,mccnngru,D-strat,0.9792,100
+UCI HAR,24,mccnngru,F-strat,0.4804,100
+UCI HAR,13,mccnngru,B,0.996,100
+UCI HAR,13,mccnngru,C,0.9894,100
+UCI HAR,13,mccnngru,E,0.9458,100
+UCI HAR,13,mccnngru,D-strat,0.846,100
+UCI HAR,13,mccnngru,F-strat,0.4548,100
+UCI HAR,12,mccnngru,B,0.99433,100
+UCI HAR,12,mccnngru,C,0.9946,100
+UCI HAR,12,mccnngru,E,0.9342,100
+UCI HAR,12,mccnngru,D-strat,0.862,100
+UCI HAR,12,mccnngru,F-strat,0.438,100
+UCI HAR,15,mccnngru,B,0.97833,100
+UCI HAR,15,mccnngru,C,0.9948,100
+UCI HAR,15,mccnngru,E,0.9464,100
+UCI HAR,15,mccnngru,D-strat,0.9234,100
+UCI HAR,15,mccnngru,F-strat,0.4492,100
+UCI HAR,29,mccnngru,B,1.0,100
+UCI HAR,29,mccnngru,C,0.9978,100
+UCI HAR,29,mccnngru,E,0.9482,100
+UCI HAR,29,mccnngru,D-strat,0.9868,100
+UCI HAR,29,mccnngru,F-strat,0.4728,100
+UCI HAR,18,mccnngru,C-static,0.2476,100
+UCI HAR,18,mccnngru,C-walk,0.5288,100
+UCI HAR,18,mccnngru,C-walk-other,0.563,100
+UCI HAR,18,mccnngru,C-gal3,0.43933,100
+UCI HAR,18,mccnngru,C-gal6,0.4545,100
+UCI HAR,18,mccnngru,F-noise,0.4658,100
+UCI HAR,18,mccnngru,F-drop,0.2866,100
+UCI HAR,18,mccnngru,C-static-strat,0.2492,100
+UCI HAR,18,mccnngru,C-gal3-strat,0.43567,100
+UCI HAR,18,mccnngru,C-gal6-strat,0.44317,100
+UCI HAR,18,mccnngru,F-noise-strat,0.4438,100
+UCI HAR,18,mccnngru,F-drop-strat,0.2814,100
+UCI HAR,18,mccnngru,C-walk-p,0.5166,100
+UCI HAR,18,mccnngru,C-walk-other-p,0.5704,100
+UCI HAR,18,mccnngru,C-walk-q1-p,0.579,100
+UCI HAR,18,mccnngru,C-walk-q2-p,0.5804,100
+UCI HAR,24,mccnngru,C-static,0.2608,100
+UCI HAR,24,mccnngru,C-walk,0.5004,100
+UCI HAR,24,mccnngru,C-walk-other,0.575,100
+UCI HAR,24,mccnngru,C-gal3,0.65767,100
+UCI HAR,24,mccnngru,C-gal6,0.44667,100
+UCI HAR,24,mccnngru,F-noise,0.476,100
+UCI HAR,24,mccnngru,F-drop,0.295,100
+UCI HAR,24,mccnngru,C-static-strat,0.2644,100
+UCI HAR,24,mccnngru,C-gal3-strat,0.66367,100
+UCI HAR,24,mccnngru,C-gal6-strat,0.43233,100
+UCI HAR,24,mccnngru,F-noise-strat,0.4702,100
+UCI HAR,24,mccnngru,F-drop-strat,0.3028,100
+UCI HAR,24,mccnngru,C-walk-p,0.5146,100
+UCI HAR,24,mccnngru,C-walk-other-p,0.5718,100
+UCI HAR,24,mccnngru,C-walk-q1-p,0.5744,100
+UCI HAR,24,mccnngru,C-walk-q2-p,0.5676,100
+UCI HAR,13,mccnngru,C-static,0.2388,100
+UCI HAR,13,mccnngru,C-walk,0.5256,100
+UCI HAR,13,mccnngru,C-walk-other,0.5792,100
+UCI HAR,13,mccnngru,C-gal3,0.491,100
+UCI HAR,13,mccnngru,C-gal6,0.45317,100
+UCI HAR,13,mccnngru,F-noise,0.4532,100
+UCI HAR,13,mccnngru,F-drop,0.2914,100
+UCI HAR,13,mccnngru,C-static-strat,0.2606,100
+UCI HAR,13,mccnngru,C-gal3-strat,0.487,100
+UCI HAR,13,mccnngru,C-gal6-strat,0.44333,100
+UCI HAR,13,mccnngru,F-noise-strat,0.4454,100
+UCI HAR,13,mccnngru,F-drop-strat,0.3008,100
+UCI HAR,13,mccnngru,C-walk-p,0.5178,100
+UCI HAR,13,mccnngru,C-walk-other-p,0.5784,100
+UCI HAR,13,mccnngru,C-walk-q1-p,0.5688,100
+UCI HAR,13,mccnngru,C-walk-q2-p,0.567,100
+UCI HAR,12,mccnngru,C-static,0.2316,100
+UCI HAR,12,mccnngru,C-walk-other,0.5554,100
+UCI HAR,12,mccnngru,C-gal3,0.51967,100
+UCI HAR,12,mccnngru,C-gal6,0.45317,100
+UCI HAR,12,mccnngru,F-noise,0.4456,100
+UCI HAR,12,mccnngru,F-drop,0.2932,100
+UCI HAR,12,mccnngru,C-static-strat,0.2586,100
+UCI HAR,12,mccnngru,C-gal3-strat,0.50633,100
+UCI HAR,12,mccnngru,C-gal6-strat,0.42967,100
+UCI HAR,12,mccnngru,F-noise-strat,0.4298,100
+UCI HAR,12,mccnngru,F-drop-strat,0.2884,100
+UCI HAR,15,mccnngru,C-static,0.2522,100
+UCI HAR,15,mccnngru,C-walk,0.5276,100
+UCI HAR,15,mccnngru,C-walk-other,0.5398,100
+UCI HAR,15,mccnngru,C-gal3,0.53167,100
+UCI HAR,15,mccnngru,C-gal6,0.44617,100
+UCI HAR,15,mccnngru,F-noise,0.4458,100
+UCI HAR,15,mccnngru,F-drop,0.3004,100
+UCI HAR,15,mccnngru,C-static-strat,0.2736,100
+UCI HAR,15,mccnngru,C-gal3-strat,0.523,100
+UCI HAR,15,mccnngru,C-gal6-strat,0.4325,100
+UCI HAR,15,mccnngru,F-noise-strat,0.444,100
+UCI HAR,15,mccnngru,F-drop-strat,0.287,100
+UCI HAR,15,mccnngru,C-walk-p,0.5238,100
+UCI HAR,15,mccnngru,C-walk-other-p,0.5716,100
+UCI HAR,15,mccnngru,C-walk-q1-p,0.5662,100
+UCI HAR,15,mccnngru,C-walk-q2-p,0.5708,100
+UCI HAR,29,mccnngru,C-static,0.254,100
+UCI HAR,29,mccnngru,C-walk,0.521,100
+UCI HAR,29,mccnngru,C-walk-other,0.592,100
+UCI HAR,29,mccnngru,C-gal3,0.614,100
+UCI HAR,29,mccnngru,C-gal6,0.444,100
+UCI HAR,29,mccnngru,F-noise,0.463,100
+UCI HAR,29,mccnngru,F-drop,0.3116,100
+UCI HAR,29,mccnngru,C-static-strat,0.2552,100
+UCI HAR,29,mccnngru,C-gal3-strat,0.60367,100
+UCI HAR,29,mccnngru,C-gal6-strat,0.4365,100
+UCI HAR,29,mccnngru,F-noise-strat,0.4672,100
+UCI HAR,29,mccnngru,F-drop-strat,0.3106,100
+UCI HAR,29,mccnngru,C-walk-p,0.5278,100
+UCI HAR,29,mccnngru,C-walk-other-p,0.5758,100
+UCI HAR,29,mccnngru,C-walk-q1-p,0.5742,100
+UCI HAR,29,mccnngru,C-walk-q2-p,0.5742,100
+UCI HAR,18,mccnngru,V-eer,0.45504,20
+UCI HAR,18,mccnngru,V-tar1,0.0119,20
+UCI HAR,24,mccnngru,V-eer,0.03834,20
+UCI HAR,24,mccnngru,V-tar1,0.78529,20
+UCI HAR,13,mccnngru,V-eer,0.48554,20
+UCI HAR,13,mccnngru,V-tar1,0.07848,20
+UCI HAR,12,mccnngru,V-eer,0.39389,20
+UCI HAR,12,mccnngru,V-tar1,0.05479,20
+UCI HAR,15,mccnngru,V-eer,0.25196,20
+UCI HAR,15,mccnngru,V-tar1,0.04718,20
+UCI HAR,29,mccnngru,V-eer,0.04378,20
+UCI HAR,29,mccnngru,V-tar1,0.61689,20
+UCI HAR,18,mccnngru,V-eer-strat,0.46585,20
+UCI HAR,18,mccnngru,V-tar1-strat,0.0,20
+UCI HAR,24,mccnngru,V-eer-strat,0.03726,20
+UCI HAR,24,mccnngru,V-tar1-strat,0.79643,20
+UCI HAR,13,mccnngru,V-eer-strat,0.49568,20
+UCI HAR,13,mccnngru,V-tar1-strat,0.08974,20
+UCI HAR,12,mccnngru,V-eer-strat,0.40149,20
+UCI HAR,12,mccnngru,V-tar1-strat,0.02817,20
+UCI HAR,15,mccnngru,V-eer-strat,0.28383,20
+UCI HAR,15,mccnngru,V-tar1-strat,0.02826,20
+UCI HAR,29,mccnngru,V-eer-strat,0.0458,20
+UCI HAR,29,mccnngru,V-tar1-strat,0.60274,20
+UCI HAR,18,mccnngru,_done,0.0,1
+UCI HAR,24,mccnngru,_done,0.0,1
+UCI HAR,13,mccnngru,_done,0.0,1
+UCI HAR,12,mccnngru,_done,0.0,1
+UCI HAR,15,mccnngru,_done,0.0,1
+UCI HAR,29,mccnngru,_done,0.0,1
+UCI HAR,3,mccnngru,B,0.99422,100
+UCI HAR,3,mccnngru,C,0.9976,100
+UCI HAR,3,mccnngru,E,0.9726,100
+UCI HAR,3,mccnngru,D-strat,0.9462,100
+UCI HAR,3,mccnngru,F-strat,0.8918,100
+UCI HAR,5,mccnngru,B,0.87322,100
+UCI HAR,5,mccnngru,C,0.9972,100
+UCI HAR,5,mccnngru,E,0.9788,100
+UCI HAR,5,mccnngru,D-strat,0.9614,100
+UCI HAR,5,mccnngru,F-strat,0.8896,100
+UCI HAR,28,mccnngru,B,0.90378,100
+UCI HAR,28,mccnngru,C,0.996,100
+UCI HAR,28,mccnngru,E,0.9738,100
+UCI HAR,28,mccnngru,D-strat,0.974,100
+UCI HAR,28,mccnngru,F-strat,0.8972,100
+UCI HAR,2,mccnngru,B,0.92044,100
+UCI HAR,2,mccnngru,C,0.9966,100
+UCI HAR,2,mccnngru,E,0.972,100
+UCI HAR,2,mccnngru,D-strat,0.9742,100
+UCI HAR,2,mccnngru,F-strat,0.8804,100
+UCI HAR,14,mccnngru,B,0.87544,100
+UCI HAR,14,mccnngru,C,0.999,100
+UCI HAR,14,mccnngru,E,0.9756,100
+UCI HAR,14,mccnngru,D-strat,0.9748,100
+UCI HAR,14,mccnngru,F-strat,0.8888,100
+UCI HAR,9,mccnngru,B,0.781,100
+UCI HAR,9,mccnngru,C,0.993,100
+UCI HAR,9,mccnngru,E,0.9762,100
+UCI HAR,9,mccnngru,D-strat,0.888,100
+UCI HAR,9,mccnngru,F-strat,0.867,100
+UCI HAR,3,mccnngru,C-static,0.5358,100
+UCI HAR,3,mccnngru,C-walk,0.8884,100
+UCI HAR,3,mccnngru,C-walk-other,0.702,100
+UCI HAR,3,mccnngru,C-gal3,0.91467,100
+UCI HAR,3,mccnngru,C-gal6,0.87483,100
+UCI HAR,3,mccnngru,F-noise,0.8914,100
+UCI HAR,3,mccnngru,F-drop,0.5096,100
+UCI HAR,3,mccnngru,C-static-strat,0.5702,100
+UCI HAR,3,mccnngru,C-gal3-strat,0.93433,100
+UCI HAR,3,mccnngru,C-gal6-strat,0.86517,100
+UCI HAR,3,mccnngru,F-noise-strat,0.8882,100
+UCI HAR,3,mccnngru,F-drop-strat,0.5114,100
+UCI HAR,3,mccnngru,C-walk-p,0.883,100
+UCI HAR,3,mccnngru,C-walk-other-p,0.6652,100
+UCI HAR,3,mccnngru,C-walk-q1-p,0.6822,100
+UCI HAR,3,mccnngru,C-walk-q2-p,0.6422,100
+UCI HAR,5,mccnngru,C-static,0.562,100
+UCI HAR,5,mccnngru,C-walk,0.8714,100
+UCI HAR,5,mccnngru,C-walk-other,0.716,100
+UCI HAR,5,mccnngru,C-gal3,0.91833,100
+UCI HAR,5,mccnngru,C-gal6,0.87383,100
+UCI HAR,5,mccnngru,F-noise,0.87,100
+UCI HAR,5,mccnngru,F-drop,0.493,100
+UCI HAR,5,mccnngru,C-static-strat,0.5892,100
+UCI HAR,5,mccnngru,C-gal3-strat,0.92267,100
+UCI HAR,5,mccnngru,C-gal6-strat,0.8765,100
+UCI HAR,5,mccnngru,F-noise-strat,0.8808,100
+UCI HAR,5,mccnngru,F-drop-strat,0.5002,100
+UCI HAR,5,mccnngru,C-walk-p,0.8752,100
+UCI HAR,5,mccnngru,C-walk-other-p,0.6582,100
+UCI HAR,5,mccnngru,C-walk-q1-p,0.6804,100
+UCI HAR,5,mccnngru,C-walk-q2-p,0.658,100
+UCI HAR,28,mccnngru,C-static,0.5464,100
+UCI HAR,28,mccnngru,C-walk,0.8858,100
+UCI HAR,28,mccnngru,C-walk-other,0.724,100
+UCI HAR,28,mccnngru,C-gal3,0.91067,100
+UCI HAR,28,mccnngru,C-gal6,0.88167,100
+UCI HAR,28,mccnngru,F-noise,0.8852,100
+UCI HAR,28,mccnngru,F-drop,0.4914,100
+UCI HAR,28,mccnngru,C-static-strat,0.5772,100
+UCI HAR,28,mccnngru,C-gal3-strat,0.91633,100
+UCI HAR,28,mccnngru,C-gal6-strat,0.87267,100
+UCI HAR,28,mccnngru,F-noise-strat,0.8924,100
+UCI HAR,28,mccnngru,F-drop-strat,0.5092,100
+UCI HAR,28,mccnngru,C-walk-p,0.896,100
+UCI HAR,28,mccnngru,C-walk-other-p,0.6752,100
+UCI HAR,28,mccnngru,C-walk-q1-p,0.686,100
+UCI HAR,28,mccnngru,C-walk-q2-p,0.6574,100
+UCI HAR,2,mccnngru,C-static,0.556,100
+UCI HAR,2,mccnngru,C-walk,0.869,100
+UCI HAR,2,mccnngru,C-walk-other,0.6994,100
+UCI HAR,2,mccnngru,C-gal3,0.91833,100
+UCI HAR,2,mccnngru,C-gal6,0.875,100
+UCI HAR,2,mccnngru,F-noise,0.8742,100
+UCI HAR,2,mccnngru,F-drop,0.4882,100
+UCI HAR,2,mccnngru,C-static-strat,0.5908,100
+UCI HAR,2,mccnngru,C-gal3-strat,0.935,100
+UCI HAR,2,mccnngru,C-gal6-strat,0.87417,100
+UCI HAR,2,mccnngru,F-noise-strat,0.8738,100
+UCI HAR,2,mccnngru,F-drop-strat,0.4784,100
+UCI HAR,2,mccnngru,C-walk-p,0.8664,100
+UCI HAR,2,mccnngru,C-walk-other-p,0.6578,100
+UCI HAR,2,mccnngru,C-walk-q1-p,0.677,100
+UCI HAR,2,mccnngru,C-walk-q2-p,0.6284,100
+UCI HAR,14,mccnngru,C-static,0.5366,100
+UCI HAR,14,mccnngru,C-walk,0.8712,100
+UCI HAR,14,mccnngru,C-walk-other,0.7028,100
+UCI HAR,14,mccnngru,C-gal3,0.931,100
+UCI HAR,14,mccnngru,C-gal6,0.8785,100
+UCI HAR,14,mccnngru,F-noise,0.8888,100
+UCI HAR,14,mccnngru,F-drop,0.5088,100
+UCI HAR,14,mccnngru,C-static-strat,0.557,100
+UCI HAR,14,mccnngru,C-gal3-strat,0.93633,100
+UCI HAR,14,mccnngru,C-gal6-strat,0.8725,100
+UCI HAR,14,mccnngru,F-noise-strat,0.8844,100
+UCI HAR,14,mccnngru,F-drop-strat,0.5042,100
+UCI HAR,14,mccnngru,C-walk-p,0.8774,100
+UCI HAR,14,mccnngru,C-walk-other-p,0.6656,100
+UCI HAR,14,mccnngru,C-walk-q1-p,0.6936,100
+UCI HAR,14,mccnngru,C-walk-q2-p,0.6136,100
+UCI HAR,9,mccnngru,C-static,0.5268,100
+UCI HAR,9,mccnngru,C-walk,0.8348,100
+UCI HAR,9,mccnngru,C-walk-other,0.6998,100
+UCI HAR,9,mccnngru,C-gal3,0.851,100
+UCI HAR,9,mccnngru,C-gal6,0.88083,100
+UCI HAR,9,mccnngru,F-noise,0.8798,100
+UCI HAR,9,mccnngru,F-drop,0.494,100
+UCI HAR,9,mccnngru,C-static-strat,0.565,100
+UCI HAR,9,mccnngru,C-gal3-strat,0.84367,100
+UCI HAR,9,mccnngru,C-gal6-strat,0.87,100
+UCI HAR,9,mccnngru,F-noise-strat,0.8594,100
+UCI HAR,9,mccnngru,F-drop-strat,0.4966,100
+UCI HAR,9,mccnngru,C-walk-p,0.8434,100
+UCI HAR,9,mccnngru,C-walk-other-p,0.6406,100
+UCI HAR,9,mccnngru,C-walk-q1-p,0.658,100
+UCI HAR,9,mccnngru,C-walk-q2-p,0.6342,100
+UCI HAR,3,mccnngru,V-eer,0.0744,20
+UCI HAR,3,mccnngru,V-tar1,0.66098,20
+UCI HAR,5,mccnngru,V-eer,0.11346,20
+UCI HAR,5,mccnngru,V-tar1,0.33514,20
+UCI HAR,28,mccnngru,V-eer,0.1377,20
+UCI HAR,28,mccnngru,V-tar1,0.45467,20
+UCI HAR,2,mccnngru,V-eer,0.15635,20
+UCI HAR,2,mccnngru,V-tar1,0.14408,20
+UCI HAR,14,mccnngru,V-eer,0.02182,20
+UCI HAR,14,mccnngru,V-tar1,0.92949,20
+UCI HAR,9,mccnngru,V-eer,0.19792,20
+UCI HAR,9,mccnngru,V-tar1,0.36056,20
+UCI HAR,3,mccnngru,V-eer-strat,0.06798,20
+UCI HAR,3,mccnngru,V-tar1-strat,0.68395,20
+UCI HAR,5,mccnngru,V-eer-strat,0.09966,20
+UCI HAR,5,mccnngru,V-tar1-strat,0.39315,20
+UCI HAR,28,mccnngru,V-eer-strat,0.13454,20
+UCI HAR,28,mccnngru,V-tar1-strat,0.45137,20
+UCI HAR,2,mccnngru,V-eer-strat,0.16627,20
+UCI HAR,2,mccnngru,V-tar1-strat,0.14,20
+UCI HAR,14,mccnngru,V-eer-strat,0.02917,20
+UCI HAR,14,mccnngru,V-tar1-strat,0.88701,20
+UCI HAR,9,mccnngru,V-eer-strat,0.20682,20
+UCI HAR,9,mccnngru,V-tar1-strat,0.36304,20
+UCI HAR,3,mccnngru,_done,0.0,1
+UCI HAR,5,mccnngru,_done,0.0,1
+UCI HAR,28,mccnngru,_done,0.0,1
+UCI HAR,2,mccnngru,_done,0.0,1
+UCI HAR,14,mccnngru,_done,0.0,1
+UCI HAR,9,mccnngru,_done,0.0,1
+WISDM,28,mccnngru,B,0.99444,100
+WISDM,28,mccnngru,C,0.9952,100
+WISDM,28,mccnngru,E,0.9046,100
+WISDM,28,mccnngru,D-strat,0.9958,100
+WISDM,28,mccnngru,F-strat,0.8146,100
+WISDM,19,mccnngru,B,0.73111,100
+WISDM,19,mccnngru,C,0.9862,100
+WISDM,19,mccnngru,E,0.8936,100
+WISDM,19,mccnngru,D-strat,0.9832,100
+WISDM,19,mccnngru,F-strat,0.806,100
+WISDM,27,mccnngru,B,0.83133,100
+WISDM,27,mccnngru,C,0.978,100
+WISDM,27,mccnngru,E,0.8926,100
+WISDM,27,mccnngru,D-strat,0.9726,100
+WISDM,27,mccnngru,F-strat,0.785,100
+WISDM,6,mccnngru,B,0.99967,100
+WISDM,6,mccnngru,C,0.982,100
+WISDM,6,mccnngru,E,0.8864,100
+WISDM,6,mccnngru,D-strat,0.9496,100
+WISDM,6,mccnngru,F-strat,0.7808,100
+WISDM,5,mccnngru,B,0.98933,100
+WISDM,5,mccnngru,C,0.995,100
+WISDM,5,mccnngru,E,0.904,100
+WISDM,5,mccnngru,D-strat,0.9898,100
+WISDM,5,mccnngru,F-strat,0.8286,100
+WISDM,24,mccnngru,B,0.7765,100
+WISDM,24,mccnngru,C,0.9852,100
+WISDM,24,mccnngru,E,0.8976,100
+WISDM,24,mccnngru,D-strat,0.9836,100
+WISDM,24,mccnngru,F-strat,0.7996,100
+WISDM,36,mccnngru,B,0.9415,100
+WISDM,36,mccnngru,C,0.9924,100
+WISDM,36,mccnngru,E,0.913,100
+WISDM,36,mccnngru,D-strat,0.995,100
+WISDM,36,mccnngru,F-strat,0.8334,100
+WISDM,8,mccnngru,B,1.0,100
+WISDM,8,mccnngru,C,0.9874,100
+WISDM,8,mccnngru,E,0.9012,100
+WISDM,8,mccnngru,D-strat,0.9646,100
+WISDM,8,mccnngru,F-strat,0.7876,100
+WISDM,28,mccnngru,C-walk,0.8612,100
+WISDM,28,mccnngru,C-walk-other,0.4614,100
+WISDM,28,mccnngru,C-gal3,0.72833,100
+WISDM,28,mccnngru,C-gal6,0.5035,100
+WISDM,28,mccnngru,F-noise,0.5764,100
+WISDM,28,mccnngru,F-drop,0.3006,100
+WISDM,28,mccnngru,C-gal3-strat,0.90833,100
+WISDM,28,mccnngru,C-gal6-strat,0.802,100
+WISDM,28,mccnngru,F-noise-strat,0.8006,100
+WISDM,28,mccnngru,F-drop-strat,0.3588,100
+WISDM,28,mccnngru,C-walk-p,0.8814,100
+WISDM,28,mccnngru,C-walk-other-p,0.44,100
+WISDM,28,mccnngru,C-walk-q2-p,0.5364,100
+WISDM,28,mccnngru,C-walk-q3-p,0.3972,100
+WISDM,19,mccnngru,C-walk,0.8642,100
+WISDM,19,mccnngru,C-walk-other,0.4318,100
+WISDM,19,mccnngru,C-gal3,0.66667,100
+WISDM,19,mccnngru,C-gal6,0.50033,100
+WISDM,19,mccnngru,F-noise,0.5458,100
+WISDM,19,mccnngru,F-drop,0.2962,100
+WISDM,19,mccnngru,C-static-strat,0.9566,100
+WISDM,19,mccnngru,C-gal3-strat,0.83867,100
+WISDM,19,mccnngru,C-gal6-strat,0.79217,100
+WISDM,19,mccnngru,F-noise-strat,0.8008,100
+WISDM,19,mccnngru,F-drop-strat,0.3558,100
+WISDM,19,mccnngru,C-walk-p,0.842,100
+WISDM,19,mccnngru,C-walk-other-p,0.357,100
+WISDM,19,mccnngru,C-walk-q1-p,0.2618,100
+WISDM,19,mccnngru,C-walk-q2-p,0.5364,100
+WISDM,19,mccnngru,C-walk-q3-p,0.3614,100
+WISDM,27,mccnngru,C-walk,0.8058,100
+WISDM,27,mccnngru,C-walk-other,0.4472,100
+WISDM,27,mccnngru,C-gal3,0.66533,100
+WISDM,27,mccnngru,C-gal6,0.5165,100
+WISDM,27,mccnngru,F-noise,0.5354,100
+WISDM,27,mccnngru,F-drop,0.275,100
+WISDM,27,mccnngru,C-static-strat,0.965,100
+WISDM,27,mccnngru,C-gal3-strat,0.82367,100
+WISDM,27,mccnngru,C-gal6-strat,0.7795,100
+WISDM,27,mccnngru,F-noise-strat,0.7712,100
+WISDM,27,mccnngru,F-drop-strat,0.3498,100
+WISDM,27,mccnngru,C-walk-p,0.7868,100
+WISDM,27,mccnngru,C-walk-other-p,0.337,100
+WISDM,27,mccnngru,C-walk-q1-p,0.2674,100
+WISDM,27,mccnngru,C-walk-q2-p,0.4742,100
+WISDM,27,mccnngru,C-walk-q3-p,0.3338,100
+WISDM,6,mccnngru,C-walk,0.8614,100
+WISDM,6,mccnngru,C-walk-other,0.4568,100
+WISDM,6,mccnngru,C-gal3,0.63467,100
+WISDM,6,mccnngru,C-gal6,0.50267,100
+WISDM,6,mccnngru,F-noise,0.5386,100
+WISDM,6,mccnngru,F-drop,0.2706,100
+WISDM,6,mccnngru,C-static-strat,0.9514,100
+WISDM,6,mccnngru,C-gal3-strat,0.78967,100
+WISDM,6,mccnngru,C-gal6-strat,0.777,100
+WISDM,6,mccnngru,F-noise-strat,0.7722,100
+WISDM,6,mccnngru,F-drop-strat,0.3396,100
+WISDM,6,mccnngru,C-walk-p,0.8606,100
+WISDM,6,mccnngru,C-walk-other-p,0.337,100
+WISDM,6,mccnngru,C-walk-q1-p,0.2748,100
+WISDM,6,mccnngru,C-walk-q2-p,0.4816,100
+WISDM,6,mccnngru,C-walk-q3-p,0.3526,100
+WISDM,5,mccnngru,C-walk,0.8786,100
+WISDM,5,mccnngru,C-walk-other,0.438,100
+WISDM,5,mccnngru,C-gal3,0.69,100
+WISDM,5,mccnngru,C-gal6,0.51217,100
+WISDM,5,mccnngru,F-noise,0.548,100
+WISDM,5,mccnngru,F-drop,0.291,100
+WISDM,5,mccnngru,C-static-strat,0.958,100
+WISDM,5,mccnngru,C-gal3-strat,0.91033,100
+WISDM,5,mccnngru,C-gal6-strat,0.80733,100
+WISDM,5,mccnngru,F-noise-strat,0.8164,100
+WISDM,5,mccnngru,F-drop-strat,0.3512,100
+WISDM,5,mccnngru,C-walk-p,0.8386,100
+WISDM,5,mccnngru,C-walk-other-p,0.3622,100
+WISDM,5,mccnngru,C-walk-q1-p,0.2864,100
+WISDM,5,mccnngru,C-walk-q2-p,0.5132,100
+WISDM,5,mccnngru,C-walk-q3-p,0.3614,100
+WISDM,24,mccnngru,C-walk,0.87,100
+WISDM,24,mccnngru,C-walk-other,0.4312,100
+WISDM,24,mccnngru,C-gal3,0.65367,100
+WISDM,24,mccnngru,C-gal6,0.483,100
+WISDM,24,mccnngru,F-noise,0.568,100
+WISDM,24,mccnngru,F-drop,0.286,100
+WISDM,24,mccnngru,C-gal3-strat,0.84067,100
+WISDM,24,mccnngru,C-gal6-strat,0.79633,100
+WISDM,24,mccnngru,F-noise-strat,0.7862,100
+WISDM,24,mccnngru,F-drop-strat,0.3524,100
+WISDM,24,mccnngru,C-walk-p,0.8602,100
+WISDM,24,mccnngru,C-walk-other-p,0.3384,100
+WISDM,24,mccnngru,C-walk-q1-p,0.2588,100
+WISDM,24,mccnngru,C-walk-q2-p,0.4904,100
+WISDM,24,mccnngru,C-walk-q3-p,0.3424,100
+WISDM,36,mccnngru,C-walk,0.8776,100
+WISDM,36,mccnngru,C-walk-other,0.431,100
+WISDM,36,mccnngru,C-gal3,0.69667,100
+WISDM,36,mccnngru,C-gal6,0.4845,100
+WISDM,36,mccnngru,F-noise,0.5516,100
+WISDM,36,mccnngru,F-drop,0.3026,100
+WISDM,36,mccnngru,C-static-strat,0.959,100
+WISDM,36,mccnngru,C-gal3-strat,0.898,100
+WISDM,36,mccnngru,C-gal6-strat,0.78917,100
+WISDM,36,mccnngru,F-noise-strat,0.8236,100
+WISDM,36,mccnngru,F-drop-strat,0.3592,100
+WISDM,36,mccnngru,C-walk-p,0.841,100
+WISDM,36,mccnngru,C-walk-other-p,0.342,100
+WISDM,36,mccnngru,C-walk-q1-p,0.2738,100
+WISDM,36,mccnngru,C-walk-q2-p,0.493,100
+WISDM,36,mccnngru,C-walk-q3-p,0.3336,100
+WISDM,8,mccnngru,C-walk,0.854,100
+WISDM,8,mccnngru,C-walk-other,0.4406,100
+WISDM,8,mccnngru,C-gal3,0.646,100
+WISDM,8,mccnngru,C-gal6,0.49217,100
+WISDM,8,mccnngru,F-noise,0.531,100
+WISDM,8,mccnngru,F-drop,0.2928,100
+WISDM,8,mccnngru,C-static-strat,0.9574,100
+WISDM,8,mccnngru,C-gal3-strat,0.818,100
+WISDM,8,mccnngru,C-gal6-strat,0.779,100
+WISDM,8,mccnngru,F-noise-strat,0.7772,100
+WISDM,8,mccnngru,F-drop-strat,0.3412,100
+WISDM,8,mccnngru,C-walk-p,0.829,100
+WISDM,8,mccnngru,C-walk-other-p,0.346,100
+WISDM,8,mccnngru,C-walk-q1-p,0.2586,100
+WISDM,8,mccnngru,C-walk-q2-p,0.518,100
+WISDM,8,mccnngru,C-walk-q3-p,0.3256,100
+WISDM,28,mccnngru,V-eer,0.0809,20
+WISDM,28,mccnngru,V-tar1,0.71721,20
+WISDM,19,mccnngru,V-eer,0.21948,20
+WISDM,19,mccnngru,V-tar1,0.10287,20
+WISDM,27,mccnngru,V-eer,0.56564,20
+WISDM,27,mccnngru,V-tar1,0.0,20
+WISDM,6,mccnngru,V-eer,0.40682,20
+WISDM,6,mccnngru,V-tar1,0.00786,20
+WISDM,5,mccnngru,V-eer,0.43691,20
+WISDM,5,mccnngru,V-tar1,0.0,20
+WISDM,24,mccnngru,V-eer,0.30026,20
+WISDM,24,mccnngru,V-tar1,0.3262,20
+WISDM,36,mccnngru,V-eer,0.14367,20
+WISDM,36,mccnngru,V-tar1,0.18084,20
+WISDM,8,mccnngru,V-eer,0.36189,20
+WISDM,8,mccnngru,V-tar1,0.02849,20
+WISDM,28,mccnngru,V-eer-strat,0.03619,20
+WISDM,28,mccnngru,V-tar1-strat,0.88882,20
+WISDM,19,mccnngru,V-eer-strat,0.11328,20
+WISDM,19,mccnngru,V-tar1-strat,0.29776,20
+WISDM,27,mccnngru,V-eer-strat,0.28403,20
+WISDM,27,mccnngru,V-tar1-strat,0.13661,20
+WISDM,6,mccnngru,V-eer-strat,0.29765,20
+WISDM,6,mccnngru,V-tar1-strat,0.27861,20
+WISDM,5,mccnngru,V-eer-strat,0.17735,20
+WISDM,5,mccnngru,V-tar1-strat,0.24479,20
+WISDM,24,mccnngru,V-eer-strat,0.17231,20
+WISDM,24,mccnngru,V-tar1-strat,0.38179,20
+WISDM,36,mccnngru,V-eer-strat,0.15448,20
+WISDM,36,mccnngru,V-tar1-strat,0.45425,20
+WISDM,8,mccnngru,V-eer-strat,0.26374,20
+WISDM,8,mccnngru,V-tar1-strat,0.42026,20
+WISDM,28,mccnngru,_done,0.0,1
+WISDM,19,mccnngru,_done,0.0,1
+WISDM,27,mccnngru,_done,0.0,1
+WISDM,6,mccnngru,_done,0.0,1
+WISDM,5,mccnngru,_done,0.0,1
+WISDM,24,mccnngru,_done,0.0,1
+WISDM,36,mccnngru,_done,0.0,1
+WISDM,8,mccnngru,_done,0.0,1
+WISDM,26,mccnngru,B,0.977,100
+WISDM,26,mccnngru,C,0.9946,100
+WISDM,26,mccnngru,E,0.9402,100
+WISDM,26,mccnngru,D-strat,0.9952,100
+WISDM,26,mccnngru,F-strat,0.8102,100
+WISDM,33,mccnngru,B,0.9455,100
+WISDM,33,mccnngru,C,0.9898,100
+WISDM,33,mccnngru,E,0.9364,100
+WISDM,33,mccnngru,D-strat,0.9822,100
+WISDM,33,mccnngru,F-strat,0.8068,100
+WISDM,11,mccnngru,B,0.87911,100
+WISDM,11,mccnngru,C,0.9844,100
+WISDM,11,mccnngru,E,0.9374,100
+WISDM,11,mccnngru,D-strat,0.9578,100
+WISDM,11,mccnngru,F-strat,0.8332,100
+WISDM,23,mccnngru,B,0.994,100
+WISDM,23,mccnngru,C,0.9966,100
+WISDM,23,mccnngru,E,0.9504,100
+WISDM,23,mccnngru,D-strat,0.9974,100
+WISDM,23,mccnngru,F-strat,0.8156,100
+WISDM,21,mccnngru,B,0.98427,100
+WISDM,21,mccnngru,C,0.9958,100
+WISDM,21,mccnngru,E,0.9394,100
+WISDM,21,mccnngru,D-strat,0.994,100
+WISDM,21,mccnngru,F-strat,0.8166,100
+WISDM,34,mccnngru,B,0.99133,100
+WISDM,34,mccnngru,C,0.994,100
+WISDM,34,mccnngru,E,0.9436,100
+WISDM,34,mccnngru,D-strat,0.9584,100
+WISDM,34,mccnngru,F-strat,0.773,100
+WISDM,17,mccnngru,B,0.84333,100
+WISDM,17,mccnngru,C,0.9926,100
+WISDM,17,mccnngru,E,0.9356,100
+WISDM,17,mccnngru,D-strat,0.9882,100
+WISDM,17,mccnngru,F-strat,0.8188,100
+WISDM,26,mccnngru,C-walk,0.7366,100
+WISDM,26,mccnngru,C-walk-other,0.5004,100
+WISDM,26,mccnngru,C-gal3,0.73233,100
+WISDM,26,mccnngru,C-gal6,0.55183,100
+WISDM,26,mccnngru,F-noise,0.5734,100
+WISDM,26,mccnngru,F-drop,0.3578,100
+WISDM,26,mccnngru,C-gal3-strat,0.87567,100
+WISDM,26,mccnngru,C-gal6-strat,0.795,100
+WISDM,26,mccnngru,F-noise-strat,0.7948,100
+WISDM,26,mccnngru,F-drop-strat,0.3772,100
+WISDM,26,mccnngru,C-walk-p,0.751,100
+WISDM,26,mccnngru,C-walk-other-p,0.47,100
+WISDM,26,mccnngru,C-walk-q1-p,0.3614,100
+WISDM,26,mccnngru,C-walk-q2-p,0.5324,100
+WISDM,26,mccnngru,C-walk-q3-p,0.443,100
+WISDM,33,mccnngru,C-walk,0.7286,100
+WISDM,33,mccnngru,C-walk-other,0.4816,100
+WISDM,33,mccnngru,C-gal3,0.68133,100
+WISDM,33,mccnngru,C-gal6,0.53767,100
+WISDM,33,mccnngru,F-noise,0.5616,100
+WISDM,33,mccnngru,F-drop,0.3488,100
+WISDM,33,mccnngru,C-gal3-strat,0.86533,100
+WISDM,33,mccnngru,C-gal6-strat,0.78917,100
+WISDM,33,mccnngru,F-noise-strat,0.7952,100
+WISDM,33,mccnngru,F-drop-strat,0.3542,100
+WISDM,33,mccnngru,C-walk-p,0.7366,100
+WISDM,33,mccnngru,C-walk-other-p,0.459,100
+WISDM,33,mccnngru,C-walk-q1-p,0.3808,100
+WISDM,33,mccnngru,C-walk-q2-p,0.4666,100
+WISDM,33,mccnngru,C-walk-q3-p,0.4552,100
+WISDM,11,mccnngru,C-walk,0.707,100
+WISDM,11,mccnngru,C-walk-other,0.4962,100
+WISDM,11,mccnngru,C-gal3,0.63,100
+WISDM,11,mccnngru,C-gal6,0.54383,100
+WISDM,11,mccnngru,F-noise,0.5546,100
+WISDM,11,mccnngru,F-drop,0.35,100
+WISDM,11,mccnngru,C-gal3-strat,0.88567,100
+WISDM,11,mccnngru,C-gal6-strat,0.79217,100
+WISDM,11,mccnngru,F-noise-strat,0.8226,100
+WISDM,11,mccnngru,F-drop-strat,0.368,100
+WISDM,11,mccnngru,C-walk-p,0.7038,100
+WISDM,11,mccnngru,C-walk-other-p,0.4856,100
+WISDM,11,mccnngru,C-walk-q1-p,0.414,100
+WISDM,11,mccnngru,C-walk-q2-p,0.506,100
+WISDM,11,mccnngru,C-walk-q3-p,0.433,100
+WISDM,23,mccnngru,C-walk,0.769,100
+WISDM,23,mccnngru,C-walk-other,0.502,100
+WISDM,23,mccnngru,C-gal3,0.68933,100
+WISDM,23,mccnngru,C-gal6,0.54,100
+WISDM,23,mccnngru,F-noise,0.5586,100
+WISDM,23,mccnngru,F-drop,0.3512,100
+WISDM,23,mccnngru,C-gal3-strat,0.87567,100
+WISDM,23,mccnngru,C-gal6-strat,0.8005,100
+WISDM,23,mccnngru,F-noise-strat,0.806,100
+WISDM,23,mccnngru,F-drop-strat,0.3668,100
+WISDM,23,mccnngru,C-walk-p,0.7654,100
+WISDM,23,mccnngru,C-walk-other-p,0.5248,100
+WISDM,23,mccnngru,C-walk-q1-p,0.4564,100
+WISDM,23,mccnngru,C-walk-q2-p,0.5028,100
+WISDM,23,mccnngru,C-walk-q3-p,0.4856,100
+WISDM,21,mccnngru,C-walk,0.741,100
+WISDM,21,mccnngru,C-walk-other,0.489,100
+WISDM,21,mccnngru,C-gal3,0.74167,100
+WISDM,21,mccnngru,C-gal6,0.53,100
+WISDM,21,mccnngru,F-noise,0.5906,100
+WISDM,21,mccnngru,F-drop,0.3558,100
+WISDM,21,mccnngru,C-gal3-strat,0.90033,100
+WISDM,21,mccnngru,C-gal6-strat,0.7875,100
+WISDM,21,mccnngru,F-noise-strat,0.808,100
+WISDM,21,mccnngru,F-drop-strat,0.3612,100
+WISDM,21,mccnngru,C-walk-p,0.7014,100
+WISDM,21,mccnngru,C-walk-other-p,0.5048,100
+WISDM,21,mccnngru,C-walk-q1-p,0.4584,100
+WISDM,21,mccnngru,C-walk-q2-p,0.5028,100
+WISDM,21,mccnngru,C-walk-q3-p,0.4582,100
+WISDM,34,mccnngru,C-walk,0.6766,100
+WISDM,34,mccnngru,C-walk-other,0.4934,100
+WISDM,34,mccnngru,C-gal3,0.65467,100
+WISDM,34,mccnngru,C-gal6,0.51883,100
+WISDM,34,mccnngru,F-noise,0.5582,100
+WISDM,34,mccnngru,F-drop,0.3346,100
+WISDM,34,mccnngru,C-gal3-strat,0.78933,100
+WISDM,34,mccnngru,C-gal6-strat,0.78533,100
+WISDM,34,mccnngru,F-noise-strat,0.764,100
+WISDM,34,mccnngru,F-drop-strat,0.3666,100
+WISDM,34,mccnngru,C-walk-p,0.6678,100
+WISDM,34,mccnngru,C-walk-other-p,0.5084,100
+WISDM,34,mccnngru,C-walk-q1-p,0.4504,100
+WISDM,34,mccnngru,C-walk-q2-p,0.4828,100
+WISDM,34,mccnngru,C-walk-q3-p,0.4496,100
+WISDM,17,mccnngru,C-walk,0.7162,100
+WISDM,17,mccnngru,C-walk-other,0.5216,100
+WISDM,17,mccnngru,C-gal3,0.73567,100
+WISDM,17,mccnngru,C-gal6,0.55217,100
+WISDM,17,mccnngru,F-noise,0.5804,100
+WISDM,17,mccnngru,F-drop,0.3512,100
+WISDM,17,mccnngru,C-gal3-strat,0.86467,100
+WISDM,17,mccnngru,C-gal6-strat,0.786,100
+WISDM,17,mccnngru,F-noise-strat,0.8048,100
+WISDM,17,mccnngru,F-drop-strat,0.3616,100
+WISDM,17,mccnngru,C-walk-p,0.7268,100
+WISDM,17,mccnngru,C-walk-other-p,0.5242,100
+WISDM,17,mccnngru,C-walk-q1-p,0.4252,100
+WISDM,17,mccnngru,C-walk-q2-p,0.5358,100
+WISDM,17,mccnngru,C-walk-q3-p,0.4954,100
+WISDM,26,mccnngru,V-eer,0.24091,20
+WISDM,26,mccnngru,V-tar1,0.19124,20
+WISDM,33,mccnngru,V-eer,0.35149,20
+WISDM,33,mccnngru,V-tar1,0.40186,20
+WISDM,11,mccnngru,V-eer,0.43625,20
+WISDM,11,mccnngru,V-tar1,0.02202,20
+WISDM,23,mccnngru,V-eer,0.25748,20
+WISDM,23,mccnngru,V-tar1,0.40305,20
+WISDM,21,mccnngru,V-eer,0.09417,20
+WISDM,21,mccnngru,V-tar1,0.05462,20
+WISDM,34,mccnngru,V-eer,0.33237,20
+WISDM,34,mccnngru,V-tar1,0.12941,20
+WISDM,17,mccnngru,V-eer,0.15413,20
+WISDM,17,mccnngru,V-tar1,0.52798,20
+WISDM,26,mccnngru,V-eer-strat,0.12261,20
+WISDM,26,mccnngru,V-tar1-strat,0.62952,20
+WISDM,33,mccnngru,V-eer-strat,0.2768,20
+WISDM,33,mccnngru,V-tar1-strat,0.51176,20
+WISDM,11,mccnngru,V-eer-strat,0.23356,20
+WISDM,11,mccnngru,V-tar1-strat,0.54689,20
+WISDM,23,mccnngru,V-eer-strat,0.15961,20
+WISDM,23,mccnngru,V-tar1-strat,0.79026,20
+WISDM,21,mccnngru,V-eer-strat,0.06837,20
+WISDM,21,mccnngru,V-tar1-strat,0.73149,20
+WISDM,34,mccnngru,V-eer-strat,0.29219,20
+WISDM,34,mccnngru,V-tar1-strat,0.00774,20
+WISDM,17,mccnngru,V-eer-strat,0.12676,20
+WISDM,17,mccnngru,V-tar1-strat,0.59247,20
+WISDM,26,mccnngru,_done,0.0,1
+WISDM,33,mccnngru,_done,0.0,1
+WISDM,11,mccnngru,_done,0.0,1
+WISDM,23,mccnngru,_done,0.0,1
+WISDM,21,mccnngru,_done,0.0,1
+WISDM,34,mccnngru,_done,0.0,1
+WISDM,17,mccnngru,_done,0.0,1
+WISDM,7,mccnngru,B,0.96356,100
+WISDM,7,mccnngru,C,0.9852,100
+WISDM,7,mccnngru,E,0.9138,100
+WISDM,7,mccnngru,D-strat,0.9888,100
+WISDM,7,mccnngru,F-strat,0.8166,100
+WISDM,25,mccnngru,B,0.96467,100
+WISDM,25,mccnngru,C,0.9978,100
+WISDM,25,mccnngru,E,0.9274,100
+WISDM,25,mccnngru,D-strat,0.9964,100
+WISDM,25,mccnngru,F-strat,0.8332,100
+WISDM,30,mccnngru,B,0.72917,100
+WISDM,30,mccnngru,C,0.9936,100
+WISDM,30,mccnngru,E,0.9256,100
+WISDM,30,mccnngru,D-strat,0.9964,100
+WISDM,30,mccnngru,F-strat,0.8404,100
+WISDM,29,mccnngru,B,0.97167,100
+WISDM,29,mccnngru,C,0.9916,100
+WISDM,29,mccnngru,E,0.9242,100
+WISDM,29,mccnngru,D-strat,0.9972,100
+WISDM,29,mccnngru,F-strat,0.8608,100
+WISDM,10,mccnngru,B,0.99983,100
+WISDM,10,mccnngru,C,0.996,100
+WISDM,10,mccnngru,E,0.9318,100
+WISDM,10,mccnngru,D-strat,0.9974,100
+WISDM,10,mccnngru,F-strat,0.8342,100
+WISDM,31,mccnngru,B,0.9205,100
+WISDM,31,mccnngru,C,0.9944,100
+WISDM,31,mccnngru,E,0.915,100
+WISDM,31,mccnngru,D-strat,0.9856,100
+WISDM,31,mccnngru,F-strat,0.8132,100
+WISDM,20,mccnngru,B,0.99789,100
+WISDM,20,mccnngru,C,0.9874,100
+WISDM,20,mccnngru,E,0.9212,100
+WISDM,20,mccnngru,D-strat,0.993,100
+WISDM,20,mccnngru,F-strat,0.8334,100
+WISDM,7,mccnngru,C-static,0.6618,100
+WISDM,7,mccnngru,C-walk,0.8968,100
+WISDM,7,mccnngru,C-walk-other,0.377,100
+WISDM,7,mccnngru,C-gal3,0.693,100
+WISDM,7,mccnngru,C-gal6,0.534,100
+WISDM,7,mccnngru,F-noise,0.5764,100
+WISDM,7,mccnngru,F-drop,0.318,100
+WISDM,7,mccnngru,C-static-strat,0.9934,100
+WISDM,7,mccnngru,C-gal3-strat,0.88333,100
+WISDM,7,mccnngru,C-gal6-strat,0.80767,100
+WISDM,7,mccnngru,F-noise-strat,0.8004,100
+WISDM,7,mccnngru,F-drop-strat,0.3918,100
+WISDM,7,mccnngru,C-walk-p,0.7934,100
+WISDM,7,mccnngru,C-walk-other-p,0.467,100
+WISDM,7,mccnngru,C-walk-q1-p,0.4004,100
+WISDM,7,mccnngru,C-walk-q2-p,0.6108,100
+WISDM,7,mccnngru,C-walk-q3-p,0.557,100
+WISDM,25,mccnngru,C-walk,0.908,100
+WISDM,25,mccnngru,C-walk-other,0.392,100
+WISDM,25,mccnngru,C-gal3,0.58933,100
+WISDM,25,mccnngru,C-gal6,0.53633,100
+WISDM,25,mccnngru,F-noise,0.5502,100
+WISDM,25,mccnngru,F-drop,0.3198,100
+WISDM,25,mccnngru,C-gal3-strat,0.923,100
+WISDM,25,mccnngru,C-gal6-strat,0.81683,100
+WISDM,25,mccnngru,F-noise-strat,0.8226,100
+WISDM,25,mccnngru,F-drop-strat,0.4134,100
+WISDM,25,mccnngru,C-walk-p,0.8826,100
+WISDM,25,mccnngru,C-walk-other-p,0.4076,100
+WISDM,25,mccnngru,C-walk-q1-p,0.346,100
+WISDM,30,mccnngru,C-static,0.6676,100
+WISDM,30,mccnngru,C-walk,0.9016,100
+WISDM,30,mccnngru,C-walk-other,0.4122,100
+WISDM,30,mccnngru,C-gal3,0.71133,100
+WISDM,30,mccnngru,C-gal6,0.54217,100
+WISDM,30,mccnngru,F-noise,0.5734,100
+WISDM,30,mccnngru,F-drop,0.3286,100
+WISDM,30,mccnngru,C-static-strat,0.9938,100
+WISDM,30,mccnngru,C-gal3-strat,0.92833,100
+WISDM,30,mccnngru,C-gal6-strat,0.82083,100
+WISDM,30,mccnngru,F-noise-strat,0.8282,100
+WISDM,30,mccnngru,F-drop-strat,0.4252,100
+WISDM,30,mccnngru,C-walk-p,0.8608,100
+WISDM,30,mccnngru,C-walk-other-p,0.493,100
+WISDM,30,mccnngru,C-walk-q2-p,0.643,100
+WISDM,30,mccnngru,C-walk-q3-p,0.5516,100
+WISDM,29,mccnngru,C-static,0.6516,100
+WISDM,29,mccnngru,C-walk,0.9156,100
+WISDM,29,mccnngru,C-walk-other,0.4016,100
+WISDM,29,mccnngru,C-gal3,0.73733,100
+WISDM,29,mccnngru,C-gal6,0.55517,100
+WISDM,29,mccnngru,F-noise,0.5878,100
+WISDM,29,mccnngru,F-drop,0.31,100
+WISDM,29,mccnngru,C-static-strat,0.9926,100
+WISDM,29,mccnngru,C-gal3-strat,0.924,100
+WISDM,29,mccnngru,C-gal6-strat,0.826,100
+WISDM,29,mccnngru,F-noise-strat,0.8436,100
+WISDM,29,mccnngru,F-drop-strat,0.4116,100
+WISDM,29,mccnngru,C-walk-p,0.7966,100
+WISDM,29,mccnngru,C-walk-other-p,0.4726,100
+WISDM,29,mccnngru,C-walk-q1-p,0.4064,100
+WISDM,29,mccnngru,C-walk-q2-p,0.6196,100
+WISDM,29,mccnngru,C-walk-q3-p,0.5676,100
+WISDM,10,mccnngru,C-walk,0.9062,100
+WISDM,10,mccnngru,C-walk-other,0.4216,100
+WISDM,10,mccnngru,C-gal3,0.73533,100
+WISDM,10,mccnngru,C-gal6,0.54883,100
+WISDM,10,mccnngru,F-noise,0.578,100
+WISDM,10,mccnngru,F-drop,0.3158,100
+WISDM,10,mccnngru,C-gal3-strat,0.88633,100
+WISDM,10,mccnngru,C-gal6-strat,0.81967,100
+WISDM,10,mccnngru,F-noise-strat,0.8204,100
+WISDM,10,mccnngru,F-drop-strat,0.3934,100
+WISDM,10,mccnngru,C-walk-p,0.7966,100
+WISDM,10,mccnngru,C-walk-other-p,0.4904,100
+WISDM,10,mccnngru,C-walk-q1-p,0.41,100
+WISDM,10,mccnngru,C-walk-q2-p,0.6194,100
+WISDM,10,mccnngru,C-walk-q3-p,0.5492,100
+WISDM,31,mccnngru,C-static,0.6758,100
+WISDM,31,mccnngru,C-walk,0.8944,100
+WISDM,31,mccnngru,C-walk-other,0.381,100
+WISDM,31,mccnngru,C-gal3,0.68667,100
+WISDM,31,mccnngru,C-gal6,0.54633,100
+WISDM,31,mccnngru,F-noise,0.5546,100
+WISDM,31,mccnngru,F-drop,0.309,100
+WISDM,31,mccnngru,C-static-strat,0.9956,100
+WISDM,31,mccnngru,C-gal3-strat,0.85433,100
+WISDM,31,mccnngru,C-gal6-strat,0.80283,100
+WISDM,31,mccnngru,F-noise-strat,0.7938,100
+WISDM,31,mccnngru,F-drop-strat,0.404,100
+WISDM,31,mccnngru,C-walk-p,0.8094,100
+WISDM,31,mccnngru,C-walk-other-p,0.4804,100
+WISDM,31,mccnngru,C-walk-q1-p,0.4046,100
+WISDM,31,mccnngru,C-walk-q2-p,0.6172,100
+WISDM,31,mccnngru,C-walk-q3-p,0.5718,100
+WISDM,20,mccnngru,C-static,0.6628,100
+WISDM,20,mccnngru,C-walk,0.8622,100
+WISDM,20,mccnngru,C-walk-other,0.3906,100
+WISDM,20,mccnngru,C-gal3,0.668,100
+WISDM,20,mccnngru,C-gal6,0.55117,100
+WISDM,20,mccnngru,F-noise,0.565,100
+WISDM,20,mccnngru,F-drop,0.309,100
+WISDM,20,mccnngru,C-static-strat,0.9956,100
+WISDM,20,mccnngru,C-gal3-strat,0.872,100
+WISDM,20,mccnngru,C-gal6-strat,0.81233,100
+WISDM,20,mccnngru,F-noise-strat,0.8162,100
+WISDM,20,mccnngru,F-drop-strat,0.4118,100
+WISDM,20,mccnngru,C-walk-p,0.8084,100
+WISDM,20,mccnngru,C-walk-other-p,0.4694,100
+WISDM,20,mccnngru,C-walk-q1-p,0.3998,100
+WISDM,20,mccnngru,C-walk-q2-p,0.619,100
+WISDM,20,mccnngru,C-walk-q3-p,0.5398,100
+WISDM,7,mccnngru,V-eer,0.26735,20
+WISDM,7,mccnngru,V-tar1,0.126,20
+WISDM,25,mccnngru,V-eer,0.16145,20
+WISDM,25,mccnngru,V-tar1,0.17476,20
+WISDM,30,mccnngru,V-eer,0.20708,20
+WISDM,30,mccnngru,V-tar1,0.54811,20
+WISDM,29,mccnngru,V-eer,0.16903,20
+WISDM,29,mccnngru,V-tar1,0.34867,20
+WISDM,10,mccnngru,V-eer,0.14403,20
+WISDM,10,mccnngru,V-tar1,0.37031,20
+WISDM,31,mccnngru,V-eer,0.35873,20
+WISDM,31,mccnngru,V-tar1,0.00393,20
+WISDM,20,mccnngru,V-eer,0.34736,20
+WISDM,20,mccnngru,V-tar1,0.06345,20
+WISDM,7,mccnngru,V-eer-strat,0.20056,20
+WISDM,7,mccnngru,V-tar1-strat,0.36288,20
+WISDM,25,mccnngru,V-eer-strat,0.02987,20
+WISDM,25,mccnngru,V-tar1-strat,0.92353,20
+WISDM,30,mccnngru,V-eer-strat,0.05703,20
+WISDM,30,mccnngru,V-tar1-strat,0.90316,20
+WISDM,29,mccnngru,V-eer-strat,0.07052,20
+WISDM,29,mccnngru,V-tar1-strat,0.73779,20
+WISDM,10,mccnngru,V-eer-strat,0.09492,20
+WISDM,10,mccnngru,V-tar1-strat,0.69427,20
+WISDM,31,mccnngru,V-eer-strat,0.2036,20
+WISDM,31,mccnngru,V-tar1-strat,0.2452,20
+WISDM,20,mccnngru,V-eer-strat,0.23963,20
+WISDM,20,mccnngru,V-tar1-strat,0.39669,20
+WISDM,7,mccnngru,_done,0.0,1
+WISDM,25,mccnngru,_done,0.0,1
+WISDM,30,mccnngru,_done,0.0,1
+WISDM,29,mccnngru,_done,0.0,1
+WISDM,10,mccnngru,_done,0.0,1
+WISDM,31,mccnngru,_done,0.0,1
+WISDM,20,mccnngru,_done,0.0,1
+WISDM,4,mccnngru,C,0.99,100
+WISDM,4,mccnngru,E,0.9336,100
+WISDM,4,mccnngru,D-strat,0.994,100
+WISDM,4,mccnngru,F-strat,0.9314,100
+WISDM,1,mccnngru,B,0.91333,100
+WISDM,1,mccnngru,C,0.9904,100
+WISDM,1,mccnngru,E,0.9366,100
+WISDM,1,mccnngru,D-strat,0.9868,100
+WISDM,1,mccnngru,F-strat,0.9222,100
+WISDM,16,mccnngru,B,1.0,100
+WISDM,16,mccnngru,C,0.9936,100
+WISDM,16,mccnngru,E,0.9478,100
+WISDM,16,mccnngru,D-strat,0.9966,100
+WISDM,16,mccnngru,F-strat,0.9376,100
+WISDM,18,mccnngru,B,0.99233,100
+WISDM,18,mccnngru,C,0.9884,100
+WISDM,18,mccnngru,E,0.9402,100
+WISDM,18,mccnngru,D-strat,0.9966,100
+WISDM,18,mccnngru,F-strat,0.923,100
+WISDM,32,mccnngru,B,0.9995,100
+WISDM,32,mccnngru,C,0.9872,100
+WISDM,32,mccnngru,E,0.9366,100
+WISDM,32,mccnngru,D-strat,0.996,100
+WISDM,32,mccnngru,F-strat,0.9308,100
+WISDM,13,mccnngru,B,1.0,100
+WISDM,13,mccnngru,C,0.9922,100
+WISDM,13,mccnngru,E,0.9484,100
+WISDM,13,mccnngru,D-strat,0.995,100
+WISDM,13,mccnngru,F-strat,0.9424,100
+WISDM,22,mccnngru,B,0.9405,100
+WISDM,22,mccnngru,C,0.9942,100
+WISDM,22,mccnngru,E,0.943,100
+WISDM,22,mccnngru,D-strat,0.9968,100
+WISDM,22,mccnngru,F-strat,0.932,100
+WISDM,4,mccnngru,C-walk,0.9208,100
+WISDM,4,mccnngru,C-walk-other,0.438,100
+WISDM,4,mccnngru,C-gal3,0.64567,100
+WISDM,4,mccnngru,C-gal6,0.59083,100
+WISDM,4,mccnngru,F-noise,0.5924,100
+WISDM,4,mccnngru,F-drop,0.3382,100
+WISDM,4,mccnngru,C-gal3-strat,0.958,100
+WISDM,4,mccnngru,C-gal6-strat,0.92717,100
+WISDM,4,mccnngru,F-noise-strat,0.9172,100
+WISDM,4,mccnngru,F-drop-strat,0.4402,100
+WISDM,4,mccnngru,C-walk-p,0.938,100
+WISDM,4,mccnngru,C-walk-other-p,0.4126,100
+WISDM,4,mccnngru,C-walk-q1-p,0.3986,100
+WISDM,4,mccnngru,C-walk-q2-p,0.2884,100
+WISDM,4,mccnngru,C-walk-q3-p,0.3838,100
+WISDM,1,mccnngru,C-walk,0.8982,100
+WISDM,1,mccnngru,C-walk-other,0.4452,100
+WISDM,1,mccnngru,C-gal3,0.68467,100
+WISDM,1,mccnngru,C-gal6,0.594,100
+WISDM,1,mccnngru,F-noise,0.621,100
+WISDM,1,mccnngru,F-drop,0.3246,100
+WISDM,1,mccnngru,C-gal3-strat,0.939,100
+WISDM,1,mccnngru,C-gal6-strat,0.92533,100
+WISDM,1,mccnngru,F-noise-strat,0.9122,100
+WISDM,1,mccnngru,F-drop-strat,0.4244,100
+WISDM,1,mccnngru,C-walk-p,0.9192,100
+WISDM,1,mccnngru,C-walk-other-p,0.3834,100
+WISDM,1,mccnngru,C-walk-q1-p,0.3924,100
+WISDM,1,mccnngru,C-walk-q2-p,0.278,100
+WISDM,1,mccnngru,C-walk-q3-p,0.3594,100
+WISDM,16,mccnngru,C-walk,0.9266,100
+WISDM,16,mccnngru,C-walk-other,0.4872,100
+WISDM,16,mccnngru,C-gal3,0.72567,100
+WISDM,16,mccnngru,C-gal6,0.59067,100
+WISDM,16,mccnngru,F-noise,0.6492,100
+WISDM,16,mccnngru,F-drop,0.355,100
+WISDM,16,mccnngru,C-gal3-strat,0.96733,100
+WISDM,16,mccnngru,C-gal6-strat,0.92533,100
+WISDM,16,mccnngru,F-noise-strat,0.9304,100
+WISDM,16,mccnngru,F-drop-strat,0.4226,100
+WISDM,16,mccnngru,C-walk-p,0.9204,100
+WISDM,16,mccnngru,C-walk-other-p,0.484,100
+WISDM,16,mccnngru,C-walk-q2-p,0.3614,100
+WISDM,16,mccnngru,C-walk-q3-p,0.376,100
+WISDM,18,mccnngru,C-walk,0.9154,100
+WISDM,18,mccnngru,C-walk-other,0.4502,100
+WISDM,18,mccnngru,C-gal3,0.699,100
+WISDM,18,mccnngru,C-gal6,0.5995,100
+WISDM,18,mccnngru,F-noise,0.5972,100
+WISDM,18,mccnngru,F-drop,0.3324,100
+WISDM,18,mccnngru,C-gal3-strat,0.94567,100
+WISDM,18,mccnngru,C-gal6-strat,0.93267,100
+WISDM,18,mccnngru,F-noise-strat,0.9134,100
+WISDM,18,mccnngru,F-drop-strat,0.4196,100
+WISDM,18,mccnngru,C-walk-p,0.9204,100
+WISDM,18,mccnngru,C-walk-other-p,0.4146,100
+WISDM,18,mccnngru,C-walk-q1-p,0.4154,100
+WISDM,18,mccnngru,C-walk-q2-p,0.2954,100
+WISDM,18,mccnngru,C-walk-q3-p,0.3662,100
+WISDM,32,mccnngru,C-walk,0.9408,100
+WISDM,32,mccnngru,C-walk-other,0.502,100
+WISDM,32,mccnngru,C-gal3,0.7,100
+WISDM,32,mccnngru,C-gal6,0.58883,100
+WISDM,32,mccnngru,F-noise,0.6212,100
+WISDM,32,mccnngru,F-drop,0.3358,100
+WISDM,32,mccnngru,C-gal3-strat,0.94,100
+WISDM,32,mccnngru,C-gal6-strat,0.9275,100
+WISDM,32,mccnngru,F-noise-strat,0.9244,100
+WISDM,32,mccnngru,F-drop-strat,0.4148,100
+WISDM,32,mccnngru,C-walk-p,0.9532,100
+WISDM,32,mccnngru,C-walk-other-p,0.43,100
+WISDM,32,mccnngru,C-walk-q1-p,0.4148,100
+WISDM,32,mccnngru,C-walk-q2-p,0.3102,100
+WISDM,32,mccnngru,C-walk-q3-p,0.39,100
+WISDM,13,mccnngru,C-walk,0.9406,100
+WISDM,13,mccnngru,C-walk-other,0.5064,100
+WISDM,13,mccnngru,C-gal3,0.76267,100
+WISDM,13,mccnngru,C-gal6,0.59983,100
+WISDM,13,mccnngru,F-noise,0.6456,100
+WISDM,13,mccnngru,F-drop,0.3514,100
+WISDM,13,mccnngru,C-gal3-strat,0.96833,100
+WISDM,13,mccnngru,C-gal6-strat,0.93067,100
+WISDM,13,mccnngru,F-noise-strat,0.9348,100
+WISDM,13,mccnngru,F-drop-strat,0.417,100
+WISDM,13,mccnngru,C-walk-p,0.9444,100
+WISDM,13,mccnngru,C-walk-other-p,0.429,100
+WISDM,13,mccnngru,C-walk-q1-p,0.4336,100
+WISDM,13,mccnngru,C-walk-q2-p,0.304,100
+WISDM,13,mccnngru,C-walk-q3-p,0.3634,100
+WISDM,22,mccnngru,C-walk,0.9404,100
+WISDM,22,mccnngru,C-walk-other,0.4736,100
+WISDM,22,mccnngru,C-gal3,0.61667,100
+WISDM,22,mccnngru,C-gal6,0.576,100
+WISDM,22,mccnngru,F-noise,0.5818,100
+WISDM,22,mccnngru,F-drop,0.3334,100
+WISDM,22,mccnngru,C-gal3-strat,0.96633,100
+WISDM,22,mccnngru,C-gal6-strat,0.9295,100
+WISDM,22,mccnngru,F-noise-strat,0.918,100
+WISDM,22,mccnngru,F-drop-strat,0.41,100
+WISDM,22,mccnngru,C-walk-p,0.9468,100
+WISDM,22,mccnngru,C-walk-other-p,0.4086,100
+WISDM,22,mccnngru,C-walk-q1-p,0.4146,100
+WISDM,22,mccnngru,C-walk-q2-p,0.274,100
+WISDM,22,mccnngru,C-walk-q3-p,0.3302,100
+WISDM,4,mccnngru,V-eer,0.47797,20
+WISDM,4,mccnngru,V-tar1,0.22667,20
+WISDM,1,mccnngru,V-eer,0.43677,20
+WISDM,1,mccnngru,V-tar1,0.02087,20
+WISDM,16,mccnngru,V-eer,0.1524,20
+WISDM,16,mccnngru,V-tar1,0.79025,20
+WISDM,18,mccnngru,V-eer,0.2329,20
+WISDM,18,mccnngru,V-tar1,0.32699,20
+WISDM,32,mccnngru,V-eer,0.23784,20
+WISDM,32,mccnngru,V-tar1,0.1884,20
+WISDM,13,mccnngru,V-eer,0.12301,20
+WISDM,13,mccnngru,V-tar1,0.52386,20
+WISDM,22,mccnngru,V-eer,0.56757,20
+WISDM,22,mccnngru,V-tar1,0.17941,20
+WISDM,4,mccnngru,V-eer-strat,0.12195,20
+WISDM,4,mccnngru,V-tar1-strat,0.66181,20
+WISDM,1,mccnngru,V-eer-strat,0.27031,20
+WISDM,1,mccnngru,V-tar1-strat,0.04386,20
+WISDM,16,mccnngru,V-eer-strat,0.06747,20
+WISDM,16,mccnngru,V-tar1-strat,0.90769,20
+WISDM,18,mccnngru,V-eer-strat,0.07145,20
+WISDM,18,mccnngru,V-tar1-strat,0.74395,20
+WISDM,32,mccnngru,V-eer-strat,0.12321,20
+WISDM,32,mccnngru,V-tar1-strat,0.76432,20
+WISDM,13,mccnngru,V-eer-strat,0.04593,20
+WISDM,13,mccnngru,V-tar1-strat,0.85935,20
+WISDM,22,mccnngru,V-eer-strat,0.07285,20
+WISDM,22,mccnngru,V-tar1-strat,0.71786,20
+WISDM,4,mccnngru,_done,0.0,1
+WISDM,1,mccnngru,_done,0.0,1
+WISDM,16,mccnngru,_done,0.0,1
+WISDM,18,mccnngru,_done,0.0,1
+WISDM,32,mccnngru,_done,0.0,1
+WISDM,13,mccnngru,_done,0.0,1
+WISDM,22,mccnngru,_done,0.0,1
+WISDM,12,mccnngru,B,0.96844,100
+WISDM,12,mccnngru,C,0.9926,100
+WISDM,12,mccnngru,E,0.927,100
+WISDM,12,mccnngru,D-strat,0.9892,100
+WISDM,12,mccnngru,F-strat,0.6858,100
+WISDM,15,mccnngru,B,1.0,100
+WISDM,15,mccnngru,C,0.984,100
+WISDM,15,mccnngru,E,0.9332,100
+WISDM,15,mccnngru,D-strat,0.994,100
+WISDM,15,mccnngru,F-strat,0.6888,100
+WISDM,35,mccnngru,B,1.0,100
+WISDM,35,mccnngru,C,0.992,100
+WISDM,35,mccnngru,E,0.9408,100
+WISDM,35,mccnngru,D-strat,0.9846,100
+WISDM,35,mccnngru,F-strat,0.708,100
+WISDM,3,mccnngru,B,0.98573,100
+WISDM,3,mccnngru,C,0.9914,100
+WISDM,3,mccnngru,E,0.9356,100
+WISDM,3,mccnngru,D-strat,0.9772,100
+WISDM,3,mccnngru,F-strat,0.6684,100
+WISDM,2,mccnngru,B,0.92367,100
+WISDM,2,mccnngru,C,0.9942,100
+WISDM,2,mccnngru,E,0.9456,100
+WISDM,2,mccnngru,D-strat,0.9658,100
+WISDM,2,mccnngru,F-strat,0.6846,100
+WISDM,14,mccnngru,B,0.98533,100
+WISDM,14,mccnngru,C,0.9946,100
+WISDM,14,mccnngru,E,0.9442,100
+WISDM,14,mccnngru,D-strat,0.981,100
+WISDM,14,mccnngru,F-strat,0.6784,100
+WISDM,9,mccnngru,C,0.9922,100
+WISDM,9,mccnngru,E,0.941,100
+WISDM,9,mccnngru,D-strat,0.9396,100
+WISDM,9,mccnngru,F-strat,0.6584,100
+WISDM,12,mccnngru,C-walk,0.753,100
+WISDM,12,mccnngru,C-walk-other,0.3324,100
+WISDM,12,mccnngru,C-gal3,0.69267,100
+WISDM,12,mccnngru,C-gal6,0.59833,100
+WISDM,12,mccnngru,F-noise,0.6028,100
+WISDM,12,mccnngru,F-drop,0.338,100
+WISDM,12,mccnngru,C-gal3-strat,0.77567,100
+WISDM,12,mccnngru,C-gal6-strat,0.6565,100
+WISDM,12,mccnngru,F-noise-strat,0.6706,100
+WISDM,12,mccnngru,F-drop-strat,0.393,100
+WISDM,12,mccnngru,C-walk-p,0.797,100
+WISDM,12,mccnngru,C-walk-other-p,0.3032,100
+WISDM,12,mccnngru,C-walk-q1-p,0.283,100
+WISDM,15,mccnngru,C-walk,0.7578,100
+WISDM,15,mccnngru,C-walk-other,0.3562,100
+WISDM,15,mccnngru,C-gal3,0.63833,100
+WISDM,15,mccnngru,C-gal6,0.58633,100
+WISDM,15,mccnngru,F-noise,0.6028,100
+WISDM,15,mccnngru,F-drop,0.3274,100
+WISDM,15,mccnngru,C-gal3-strat,0.79633,100
+WISDM,15,mccnngru,C-gal6-strat,0.6655,100
+WISDM,15,mccnngru,F-noise-strat,0.6706,100
+WISDM,15,mccnngru,F-drop-strat,0.3884,100
+WISDM,15,mccnngru,C-walk-p,0.8256,100
+WISDM,15,mccnngru,C-walk-other-p,0.3462,100
+WISDM,15,mccnngru,C-walk-q1-p,0.3388,100
+WISDM,35,mccnngru,C-walk,0.7524,100
+WISDM,35,mccnngru,C-walk-other,0.3508,100
+WISDM,35,mccnngru,C-gal3,0.713,100
+WISDM,35,mccnngru,C-gal6,0.58083,100
+WISDM,35,mccnngru,F-noise,0.6218,100
+WISDM,35,mccnngru,F-drop,0.3532,100
+WISDM,35,mccnngru,C-gal3-strat,0.81767,100
+WISDM,35,mccnngru,C-gal6-strat,0.67,100
+WISDM,35,mccnngru,F-noise-strat,0.686,100
+WISDM,35,mccnngru,F-drop-strat,0.393,100
+WISDM,35,mccnngru,C-walk-p,0.7956,100
+WISDM,35,mccnngru,C-walk-other-p,0.3104,100
+WISDM,35,mccnngru,C-walk-q1-p,0.3036,100
+WISDM,3,mccnngru,C-walk,0.6958,100
+WISDM,3,mccnngru,C-walk-other,0.3,100
+WISDM,3,mccnngru,C-gal3,0.68667,100
+WISDM,3,mccnngru,C-gal6,0.56033,100
+WISDM,3,mccnngru,F-noise,0.5778,100
+WISDM,3,mccnngru,F-drop,0.3268,100
+WISDM,3,mccnngru,C-gal3-strat,0.76833,100
+WISDM,3,mccnngru,C-gal6-strat,0.65617,100
+WISDM,3,mccnngru,F-noise-strat,0.6482,100
+WISDM,3,mccnngru,F-drop-strat,0.39,100
+WISDM,3,mccnngru,C-walk-p,0.773,100
+WISDM,3,mccnngru,C-walk-other-p,0.2936,100
+WISDM,3,mccnngru,C-walk-q1-p,0.283,100
+WISDM,2,mccnngru,C-walk,0.7494,100
+WISDM,2,mccnngru,C-walk-other,0.3344,100
+WISDM,2,mccnngru,C-gal3,0.55433,100
+WISDM,2,mccnngru,C-gal6,0.58467,100
+WISDM,2,mccnngru,F-noise,0.5678,100
+WISDM,2,mccnngru,F-drop,0.3362,100
+WISDM,2,mccnngru,C-gal3-strat,0.73033,100
+WISDM,2,mccnngru,C-gal6-strat,0.6575,100
+WISDM,2,mccnngru,F-noise-strat,0.6674,100
+WISDM,2,mccnngru,F-drop-strat,0.394,100
+WISDM,2,mccnngru,C-walk-p,0.814,100
+WISDM,2,mccnngru,C-walk-other-p,0.3104,100
+WISDM,2,mccnngru,C-walk-q1-p,0.3052,100
+WISDM,14,mccnngru,C-walk,0.7076,100
+WISDM,14,mccnngru,C-walk-other,0.353,100
+WISDM,14,mccnngru,C-gal3,0.747,100
+WISDM,14,mccnngru,C-gal6,0.59867,100
+WISDM,14,mccnngru,F-noise,0.6082,100
+WISDM,14,mccnngru,F-drop,0.3434,100
+WISDM,14,mccnngru,C-gal3-strat,0.80033,100
+WISDM,14,mccnngru,C-gal6-strat,0.6695,100
+WISDM,14,mccnngru,F-noise-strat,0.6642,100
+WISDM,14,mccnngru,F-drop-strat,0.398,100
+WISDM,14,mccnngru,C-walk-p,0.8278,100
+WISDM,14,mccnngru,C-walk-other-p,0.3284,100
+WISDM,14,mccnngru,C-walk-q1-p,0.2974,100
+WISDM,9,mccnngru,C-walk,0.6776,100
+WISDM,9,mccnngru,C-gal3,0.646,100
+WISDM,9,mccnngru,C-gal6,0.555,100
+WISDM,9,mccnngru,F-noise,0.5772,100
+WISDM,9,mccnngru,F-drop,0.3384,100
+WISDM,9,mccnngru,C-gal3-strat,0.67367,100
+WISDM,9,mccnngru,C-gal6-strat,0.6505,100
+WISDM,9,mccnngru,F-noise-strat,0.6354,100
+WISDM,9,mccnngru,F-drop-strat,0.3978,100
+WISDM,12,mccnngru,V-eer,0.21524,20
+WISDM,12,mccnngru,V-tar1,0.285,20
+WISDM,15,mccnngru,V-eer,0.2435,20
+WISDM,15,mccnngru,V-tar1,0.13981,20
+WISDM,35,mccnngru,V-eer,0.28936,20
+WISDM,35,mccnngru,V-tar1,0.19934,20
+WISDM,3,mccnngru,V-eer,0.34657,20
+WISDM,3,mccnngru,V-tar1,0.00042,20
+WISDM,2,mccnngru,V-eer,0.68299,20
+WISDM,2,mccnngru,V-tar1,0.0,20
+WISDM,14,mccnngru,V-eer,0.19175,20
+WISDM,14,mccnngru,V-tar1,0.47381,20
+WISDM,9,mccnngru,V-eer,0.10023,20
+WISDM,9,mccnngru,V-tar1,0.33788,20
+WISDM,12,mccnngru,V-eer-strat,0.14982,20
+WISDM,12,mccnngru,V-tar1-strat,0.41743,20
+WISDM,15,mccnngru,V-eer-strat,0.1225,20
+WISDM,15,mccnngru,V-tar1-strat,0.61869,20
+WISDM,35,mccnngru,V-eer-strat,0.13145,20
+WISDM,35,mccnngru,V-tar1-strat,0.48742,20
+WISDM,3,mccnngru,V-eer-strat,0.28765,20
+WISDM,3,mccnngru,V-tar1-strat,0.15577,20
+WISDM,2,mccnngru,V-eer-strat,0.33129,20
+WISDM,2,mccnngru,V-tar1-strat,0.03425,20
+WISDM,14,mccnngru,V-eer-strat,0.19415,20
+WISDM,14,mccnngru,V-tar1-strat,0.36387,20
+WISDM,9,mccnngru,V-eer-strat,0.10023,20
+WISDM,9,mccnngru,V-tar1-strat,0.33788,20
+WISDM,12,mccnngru,_done,0.0,1
+WISDM,15,mccnngru,_done,0.0,1
+WISDM,35,mccnngru,_done,0.0,1
+WISDM,3,mccnngru,_done,0.0,1
+WISDM,2,mccnngru,_done,0.0,1
+WISDM,14,mccnngru,_done,0.0,1
+WISDM,9,mccnngru,_done,0.0,1

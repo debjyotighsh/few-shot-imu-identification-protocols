@@ -1,0 +1,859 @@
+dataset,subject,model,condition,acc,episodes
+UCI HAR,30,protonet,C,0.8832,100
+UCI HAR,30,protonet,E,0.7728,100
+UCI HAR,30,protonet,D-strat,0.8268,100
+UCI HAR,30,protonet,F-strat,0.552,100
+UCI HAR,17,protonet,C,0.866,100
+UCI HAR,17,protonet,E,0.7844,100
+UCI HAR,17,protonet,D-strat,0.7126,100
+UCI HAR,17,protonet,F-strat,0.5462,100
+UCI HAR,8,protonet,C,0.8546,100
+UCI HAR,8,protonet,E,0.756,100
+UCI HAR,8,protonet,D-strat,0.716,100
+UCI HAR,8,protonet,F-strat,0.534,100
+UCI HAR,26,protonet,C,0.9074,100
+UCI HAR,26,protonet,E,0.768,100
+UCI HAR,26,protonet,D-strat,0.8584,100
+UCI HAR,26,protonet,F-strat,0.5514,100
+UCI HAR,25,protonet,C,0.9252,100
+UCI HAR,25,protonet,E,0.7854,100
+UCI HAR,25,protonet,D-strat,0.832,100
+UCI HAR,25,protonet,F-strat,0.555,100
+UCI HAR,23,protonet,C,0.8924,100
+UCI HAR,23,protonet,E,0.7742,100
+UCI HAR,23,protonet,D-strat,0.8272,100
+UCI HAR,23,protonet,F-strat,0.5582,100
+UCI HAR,30,protonet,C-tr,0.91,100
+UCI HAR,30,protonet,D-tr-strat,0.9014,100
+UCI HAR,30,protonet,C-ho,0.8848,100
+UCI HAR,30,protonet,D-ho-strat,0.8888,100
+UCI HAR,30,protonet,E-ho,0.8432,100
+UCI HAR,30,protonet,F-ho-strat,0.845,100
+UCI HAR,30,protonet,CS-ho,0.9302,100
+UCI HAR,30,protonet,CS-ho-strat,0.9208,100
+UCI HAR,17,protonet,C-tr,0.909,100
+UCI HAR,17,protonet,D-tr-strat,0.902,100
+UCI HAR,17,protonet,C-ho,0.8962,100
+UCI HAR,17,protonet,D-ho-strat,0.9112,100
+UCI HAR,17,protonet,E-ho,0.8422,100
+UCI HAR,17,protonet,F-ho-strat,0.8312,100
+UCI HAR,17,protonet,CS-ho,0.9334,100
+UCI HAR,17,protonet,CS-ho-strat,0.951,100
+UCI HAR,8,protonet,C-tr,0.9028,100
+UCI HAR,8,protonet,D-tr-strat,0.8794,100
+UCI HAR,8,protonet,C-ho,0.874,100
+UCI HAR,8,protonet,D-ho-strat,0.874,100
+UCI HAR,8,protonet,E-ho,0.8308,100
+UCI HAR,8,protonet,F-ho-strat,0.8174,100
+UCI HAR,8,protonet,CS-ho,0.8846,100
+UCI HAR,8,protonet,CS-ho-strat,0.9074,100
+UCI HAR,26,protonet,C-tr,0.9276,100
+UCI HAR,26,protonet,D-tr-strat,0.8982,100
+UCI HAR,26,protonet,C-ho,0.9066,100
+UCI HAR,26,protonet,D-ho-strat,0.8966,100
+UCI HAR,26,protonet,E-ho,0.8278,100
+UCI HAR,26,protonet,F-ho-strat,0.8202,100
+UCI HAR,26,protonet,CS-ho,0.9192,100
+UCI HAR,26,protonet,CS-ho-strat,0.9248,100
+UCI HAR,25,protonet,C-tr,0.9522,100
+UCI HAR,25,protonet,D-tr-strat,0.9486,100
+UCI HAR,25,protonet,C-ho,0.9388,100
+UCI HAR,25,protonet,D-ho-strat,0.9492,100
+UCI HAR,25,protonet,E-ho,0.8462,100
+UCI HAR,25,protonet,F-ho-strat,0.8512,100
+UCI HAR,25,protonet,CS-ho,0.9178,100
+UCI HAR,25,protonet,CS-ho-strat,0.93,100
+UCI HAR,23,protonet,C-tr,0.9062,100
+UCI HAR,23,protonet,D-tr-strat,0.8766,100
+UCI HAR,23,protonet,C-ho,0.8762,100
+UCI HAR,23,protonet,D-ho-strat,0.8724,100
+UCI HAR,23,protonet,E-ho,0.8274,100
+UCI HAR,23,protonet,F-ho-strat,0.8268,100
+UCI HAR,23,protonet,CS-ho,0.9178,100
+UCI HAR,23,protonet,CS-ho-strat,0.9076,100
+UCI HAR,30,protonet,_done,0.0,1
+UCI HAR,17,protonet,_done,0.0,1
+UCI HAR,8,protonet,_done,0.0,1
+UCI HAR,26,protonet,_done,0.0,1
+UCI HAR,25,protonet,_done,0.0,1
+UCI HAR,23,protonet,_done,0.0,1
+UCI HAR,6,protonet,C,0.9152,100
+UCI HAR,6,protonet,E,0.8322,100
+UCI HAR,6,protonet,D-strat,0.8468,100
+UCI HAR,6,protonet,F-strat,0.6744,100
+UCI HAR,22,protonet,C,0.927,100
+UCI HAR,22,protonet,E,0.8528,100
+UCI HAR,22,protonet,D-strat,0.8568,100
+UCI HAR,22,protonet,F-strat,0.679,100
+UCI HAR,27,protonet,C,0.8996,100
+UCI HAR,27,protonet,E,0.8576,100
+UCI HAR,27,protonet,D-strat,0.7776,100
+UCI HAR,27,protonet,F-strat,0.6766,100
+UCI HAR,11,protonet,C,0.9504,100
+UCI HAR,11,protonet,E,0.8706,100
+UCI HAR,11,protonet,D-strat,0.8874,100
+UCI HAR,11,protonet,F-strat,0.6968,100
+UCI HAR,20,protonet,C,0.9324,100
+UCI HAR,20,protonet,E,0.853,100
+UCI HAR,20,protonet,D-strat,0.8516,100
+UCI HAR,20,protonet,F-strat,0.6966,100
+UCI HAR,21,protonet,C,0.9278,100
+UCI HAR,21,protonet,E,0.8484,100
+UCI HAR,21,protonet,D-strat,0.882,100
+UCI HAR,21,protonet,F-strat,0.6982,100
+UCI HAR,6,protonet,C-tr,0.9554,100
+UCI HAR,6,protonet,D-tr-strat,0.9314,100
+UCI HAR,6,protonet,C-ho,0.917,100
+UCI HAR,6,protonet,D-ho-strat,0.8778,100
+UCI HAR,6,protonet,E-ho,0.8774,100
+UCI HAR,6,protonet,F-ho-strat,0.8846,100
+UCI HAR,6,protonet,CS-ho,0.9298,100
+UCI HAR,6,protonet,CS-ho-strat,0.9332,100
+UCI HAR,22,protonet,C-tr,0.957,100
+UCI HAR,22,protonet,D-tr-strat,0.9426,100
+UCI HAR,22,protonet,C-ho,0.9182,100
+UCI HAR,22,protonet,D-ho-strat,0.9092,100
+UCI HAR,22,protonet,E-ho,0.8854,100
+UCI HAR,22,protonet,F-ho-strat,0.8796,100
+UCI HAR,22,protonet,CS-ho,0.9562,100
+UCI HAR,22,protonet,CS-ho-strat,0.9476,100
+UCI HAR,27,protonet,C-tr,0.9614,100
+UCI HAR,27,protonet,D-tr-strat,0.9204,100
+UCI HAR,27,protonet,C-ho,0.9192,100
+UCI HAR,27,protonet,D-ho-strat,0.9108,100
+UCI HAR,27,protonet,E-ho,0.879,100
+UCI HAR,27,protonet,F-ho-strat,0.8806,100
+UCI HAR,27,protonet,CS-ho,0.9612,100
+UCI HAR,27,protonet,CS-ho-strat,0.9416,100
+UCI HAR,11,protonet,C-tr,0.964,100
+UCI HAR,11,protonet,D-tr-strat,0.9588,100
+UCI HAR,11,protonet,C-ho,0.9418,100
+UCI HAR,11,protonet,D-ho-strat,0.9254,100
+UCI HAR,11,protonet,E-ho,0.898,100
+UCI HAR,11,protonet,F-ho-strat,0.8956,100
+UCI HAR,11,protonet,CS-ho,0.9542,100
+UCI HAR,11,protonet,CS-ho-strat,0.9398,100
+UCI HAR,20,protonet,C-tr,0.9664,100
+UCI HAR,20,protonet,D-tr-strat,0.966,100
+UCI HAR,20,protonet,C-ho,0.9306,100
+UCI HAR,20,protonet,D-ho-strat,0.9412,100
+UCI HAR,20,protonet,E-ho,0.8868,100
+UCI HAR,20,protonet,F-ho-strat,0.899,100
+UCI HAR,20,protonet,CS-ho,0.955,100
+UCI HAR,20,protonet,CS-ho-strat,0.9336,100
+UCI HAR,21,protonet,C-tr,0.9486,100
+UCI HAR,21,protonet,D-tr-strat,0.958,100
+UCI HAR,21,protonet,C-ho,0.9132,100
+UCI HAR,21,protonet,D-ho-strat,0.9066,100
+UCI HAR,21,protonet,E-ho,0.8744,100
+UCI HAR,21,protonet,F-ho-strat,0.8936,100
+UCI HAR,21,protonet,CS-ho,0.9382,100
+UCI HAR,21,protonet,CS-ho-strat,0.9364,100
+UCI HAR,6,protonet,_done,0.0,1
+UCI HAR,22,protonet,_done,0.0,1
+UCI HAR,27,protonet,_done,0.0,1
+UCI HAR,11,protonet,_done,0.0,1
+UCI HAR,20,protonet,_done,0.0,1
+UCI HAR,21,protonet,_done,0.0,1
+UCI HAR,10,protonet,C,0.889,100
+UCI HAR,10,protonet,E,0.7434,100
+UCI HAR,10,protonet,D-strat,0.751,100
+UCI HAR,10,protonet,F-strat,0.5274,100
+UCI HAR,7,protonet,C,0.9026,100
+UCI HAR,7,protonet,E,0.7346,100
+UCI HAR,7,protonet,D-strat,0.7684,100
+UCI HAR,7,protonet,F-strat,0.545,100
+UCI HAR,19,protonet,C,0.9022,100
+UCI HAR,19,protonet,E,0.756,100
+UCI HAR,19,protonet,D-strat,0.7894,100
+UCI HAR,19,protonet,F-strat,0.5684,100
+UCI HAR,4,protonet,C,0.9428,100
+UCI HAR,4,protonet,E,0.7482,100
+UCI HAR,4,protonet,D-strat,0.892,100
+UCI HAR,4,protonet,F-strat,0.5224,100
+UCI HAR,1,protonet,C,0.9542,100
+UCI HAR,1,protonet,E,0.7456,100
+UCI HAR,1,protonet,D-strat,0.9036,100
+UCI HAR,1,protonet,F-strat,0.569,100
+UCI HAR,16,protonet,C,0.8788,100
+UCI HAR,16,protonet,E,0.729,100
+UCI HAR,16,protonet,D-strat,0.7062,100
+UCI HAR,16,protonet,F-strat,0.5334,100
+UCI HAR,10,protonet,C-tr,0.985,100
+UCI HAR,10,protonet,D-tr-strat,0.9858,100
+UCI HAR,10,protonet,C-ho,0.9592,100
+UCI HAR,10,protonet,D-ho-strat,0.9638,100
+UCI HAR,10,protonet,E-ho,0.9508,100
+UCI HAR,10,protonet,F-ho-strat,0.9586,100
+UCI HAR,10,protonet,CS-ho,0.9508,100
+UCI HAR,10,protonet,CS-ho-strat,0.9434,100
+UCI HAR,7,protonet,C-tr,0.917,100
+UCI HAR,7,protonet,D-tr-strat,0.899,100
+UCI HAR,7,protonet,C-ho,0.867,100
+UCI HAR,7,protonet,D-ho-strat,0.836,100
+UCI HAR,7,protonet,E-ho,0.9534,100
+UCI HAR,7,protonet,F-ho-strat,0.9594,100
+UCI HAR,7,protonet,CS-ho,0.9482,100
+UCI HAR,7,protonet,CS-ho-strat,0.9492,100
+UCI HAR,19,protonet,C-tr,0.9542,100
+UCI HAR,19,protonet,D-tr-strat,0.9424,100
+UCI HAR,19,protonet,C-ho,0.9286,100
+UCI HAR,19,protonet,D-ho-strat,0.9136,100
+UCI HAR,19,protonet,E-ho,0.9488,100
+UCI HAR,19,protonet,F-ho-strat,0.948,100
+UCI HAR,19,protonet,CS-ho,0.9324,100
+UCI HAR,19,protonet,CS-ho-strat,0.9234,100
+UCI HAR,4,protonet,C-tr,0.9692,100
+UCI HAR,4,protonet,D-tr-strat,0.9656,100
+UCI HAR,4,protonet,C-ho,0.9462,100
+UCI HAR,4,protonet,D-ho-strat,0.9448,100
+UCI HAR,4,protonet,E-ho,0.9536,100
+UCI HAR,4,protonet,F-ho-strat,0.9628,100
+UCI HAR,4,protonet,CS-ho,0.939,100
+UCI HAR,4,protonet,CS-ho-strat,0.9206,100
+UCI HAR,1,protonet,C-tr,0.9722,100
+UCI HAR,1,protonet,D-tr-strat,0.9648,100
+UCI HAR,1,protonet,C-ho,0.9446,100
+UCI HAR,1,protonet,D-ho-strat,0.937,100
+UCI HAR,1,protonet,E-ho,0.9478,100
+UCI HAR,1,protonet,F-ho-strat,0.9546,100
+UCI HAR,1,protonet,CS-ho,0.9508,100
+UCI HAR,1,protonet,CS-ho-strat,0.9508,100
+UCI HAR,16,protonet,C-tr,0.9592,100
+UCI HAR,16,protonet,D-tr-strat,0.9482,100
+UCI HAR,16,protonet,C-ho,0.931,100
+UCI HAR,16,protonet,D-ho-strat,0.9226,100
+UCI HAR,16,protonet,E-ho,0.958,100
+UCI HAR,16,protonet,F-ho-strat,0.9634,100
+UCI HAR,16,protonet,CS-ho,0.9432,100
+UCI HAR,16,protonet,CS-ho-strat,0.937,100
+UCI HAR,10,protonet,_done,0.0,1
+UCI HAR,7,protonet,_done,0.0,1
+UCI HAR,19,protonet,_done,0.0,1
+UCI HAR,4,protonet,_done,0.0,1
+UCI HAR,1,protonet,_done,0.0,1
+UCI HAR,16,protonet,_done,0.0,1
+UCI HAR,18,protonet,C,0.897,100
+UCI HAR,18,protonet,E,0.646,100
+UCI HAR,18,protonet,D-strat,0.7504,100
+UCI HAR,18,protonet,F-strat,0.3386,100
+UCI HAR,24,protonet,C,0.9672,100
+UCI HAR,24,protonet,E,0.6528,100
+UCI HAR,24,protonet,D-strat,0.8926,100
+UCI HAR,24,protonet,F-strat,0.3656,100
+UCI HAR,13,protonet,C,0.8884,100
+UCI HAR,13,protonet,E,0.6544,100
+UCI HAR,13,protonet,D-strat,0.74,100
+UCI HAR,13,protonet,F-strat,0.328,100
+UCI HAR,12,protonet,C,0.8974,100
+UCI HAR,12,protonet,E,0.6292,100
+UCI HAR,12,protonet,D-strat,0.7556,100
+UCI HAR,12,protonet,F-strat,0.3122,100
+UCI HAR,15,protonet,C,0.9104,100
+UCI HAR,15,protonet,E,0.635,100
+UCI HAR,15,protonet,D-strat,0.8148,100
+UCI HAR,15,protonet,F-strat,0.3282,100
+UCI HAR,29,protonet,C,0.966,100
+UCI HAR,29,protonet,E,0.6726,100
+UCI HAR,29,protonet,D-strat,0.931,100
+UCI HAR,29,protonet,F-strat,0.3458,100
+UCI HAR,18,protonet,C-tr,0.9624,100
+UCI HAR,18,protonet,D-tr-strat,0.949,100
+UCI HAR,18,protonet,C-ho,0.9666,100
+UCI HAR,18,protonet,D-ho-strat,0.9632,100
+UCI HAR,18,protonet,E-ho,0.8716,100
+UCI HAR,18,protonet,F-ho-strat,0.909,100
+UCI HAR,18,protonet,CS-ho,0.9652,100
+UCI HAR,18,protonet,CS-ho-strat,0.9632,100
+UCI HAR,24,protonet,C-tr,0.9812,100
+UCI HAR,24,protonet,D-tr-strat,0.9414,100
+UCI HAR,24,protonet,C-ho,0.967,100
+UCI HAR,24,protonet,D-ho-strat,0.965,100
+UCI HAR,24,protonet,E-ho,0.8842,100
+UCI HAR,24,protonet,F-ho-strat,0.8972,100
+UCI HAR,24,protonet,CS-ho,0.978,100
+UCI HAR,24,protonet,CS-ho-strat,0.982,100
+UCI HAR,13,protonet,C-tr,0.9716,100
+UCI HAR,13,protonet,D-tr-strat,0.978,100
+UCI HAR,13,protonet,C-ho,0.9606,100
+UCI HAR,13,protonet,D-ho-strat,0.9722,100
+UCI HAR,13,protonet,E-ho,0.8766,100
+UCI HAR,13,protonet,F-ho-strat,0.8908,100
+UCI HAR,13,protonet,CS-ho,0.976,100
+UCI HAR,13,protonet,CS-ho-strat,0.9702,100
+UCI HAR,12,protonet,C-tr,0.9552,100
+UCI HAR,12,protonet,D-tr-strat,0.929,100
+UCI HAR,12,protonet,C-ho,0.9342,100
+UCI HAR,12,protonet,D-ho-strat,0.9282,100
+UCI HAR,12,protonet,E-ho,0.8658,100
+UCI HAR,12,protonet,F-ho-strat,0.8962,100
+UCI HAR,12,protonet,CS-ho,0.9762,100
+UCI HAR,12,protonet,CS-ho-strat,0.984,100
+UCI HAR,15,protonet,C-tr,0.9496,100
+UCI HAR,15,protonet,D-tr-strat,0.9466,100
+UCI HAR,15,protonet,C-ho,0.9418,100
+UCI HAR,15,protonet,D-ho-strat,0.9402,100
+UCI HAR,15,protonet,E-ho,0.863,100
+UCI HAR,15,protonet,F-ho-strat,0.8862,100
+UCI HAR,15,protonet,CS-ho,0.9738,100
+UCI HAR,15,protonet,CS-ho-strat,0.9676,100
+UCI HAR,29,protonet,C-tr,0.9746,100
+UCI HAR,29,protonet,D-tr-strat,0.9704,100
+UCI HAR,29,protonet,C-ho,0.968,100
+UCI HAR,29,protonet,D-ho-strat,0.968,100
+UCI HAR,29,protonet,E-ho,0.8676,100
+UCI HAR,29,protonet,F-ho-strat,0.9012,100
+UCI HAR,29,protonet,CS-ho,0.9834,100
+UCI HAR,29,protonet,CS-ho-strat,0.9776,100
+UCI HAR,18,protonet,_done,0.0,1
+UCI HAR,24,protonet,_done,0.0,1
+UCI HAR,13,protonet,_done,0.0,1
+UCI HAR,12,protonet,_done,0.0,1
+UCI HAR,15,protonet,_done,0.0,1
+UCI HAR,29,protonet,_done,0.0,1
+UCI HAR,3,protonet,C,0.7914,100
+UCI HAR,3,protonet,E,0.6264,100
+UCI HAR,3,protonet,D-strat,0.6622,100
+UCI HAR,3,protonet,F-strat,0.5374,100
+UCI HAR,5,protonet,C,0.7636,100
+UCI HAR,5,protonet,E,0.6204,100
+UCI HAR,5,protonet,D-strat,0.65,100
+UCI HAR,5,protonet,F-strat,0.4842,100
+UCI HAR,28,protonet,C,0.7942,100
+UCI HAR,28,protonet,E,0.6076,100
+UCI HAR,28,protonet,D-strat,0.6954,100
+UCI HAR,28,protonet,F-strat,0.4996,100
+UCI HAR,2,protonet,C,0.8142,100
+UCI HAR,2,protonet,E,0.6298,100
+UCI HAR,2,protonet,D-strat,0.7096,100
+UCI HAR,2,protonet,F-strat,0.527,100
+UCI HAR,14,protonet,C,0.8062,100
+UCI HAR,14,protonet,E,0.6434,100
+UCI HAR,14,protonet,D-strat,0.7462,100
+UCI HAR,14,protonet,F-strat,0.5402,100
+UCI HAR,9,protonet,C,0.7912,100
+UCI HAR,9,protonet,E,0.627,100
+UCI HAR,9,protonet,D-strat,0.6692,100
+UCI HAR,9,protonet,F-strat,0.5074,100
+UCI HAR,3,protonet,C-tr,0.8358,100
+UCI HAR,3,protonet,D-tr-strat,0.783,100
+UCI HAR,3,protonet,C-ho,0.8418,100
+UCI HAR,3,protonet,D-ho-strat,0.8336,100
+UCI HAR,3,protonet,E-ho,0.762,100
+UCI HAR,3,protonet,F-ho-strat,0.7244,100
+UCI HAR,3,protonet,CS-ho,0.8602,100
+UCI HAR,3,protonet,CS-ho-strat,0.8322,100
+UCI HAR,5,protonet,C-tr,0.8026,100
+UCI HAR,5,protonet,D-tr-strat,0.723,100
+UCI HAR,5,protonet,C-ho,0.77,100
+UCI HAR,5,protonet,D-ho-strat,0.7558,100
+UCI HAR,5,protonet,E-ho,0.7372,100
+UCI HAR,5,protonet,F-ho-strat,0.702,100
+UCI HAR,5,protonet,CS-ho,0.8442,100
+UCI HAR,5,protonet,CS-ho-strat,0.8342,100
+UCI HAR,28,protonet,C-tr,0.8604,100
+UCI HAR,28,protonet,D-tr-strat,0.8214,100
+UCI HAR,28,protonet,C-ho,0.8262,100
+UCI HAR,28,protonet,D-ho-strat,0.8156,100
+UCI HAR,28,protonet,E-ho,0.7642,100
+UCI HAR,28,protonet,F-ho-strat,0.7278,100
+UCI HAR,28,protonet,CS-ho,0.879,100
+UCI HAR,28,protonet,CS-ho-strat,0.8692,100
+UCI HAR,2,protonet,C-tr,0.863,100
+UCI HAR,2,protonet,D-tr-strat,0.8208,100
+UCI HAR,2,protonet,C-ho,0.8338,100
+UCI HAR,2,protonet,D-ho-strat,0.7926,100
+UCI HAR,2,protonet,E-ho,0.774,100
+UCI HAR,2,protonet,F-ho-strat,0.742,100
+UCI HAR,2,protonet,CS-ho,0.8644,100
+UCI HAR,2,protonet,CS-ho-strat,0.8616,100
+UCI HAR,14,protonet,C-tr,0.8518,100
+UCI HAR,14,protonet,D-tr-strat,0.8134,100
+UCI HAR,14,protonet,C-ho,0.817,100
+UCI HAR,14,protonet,D-ho-strat,0.8226,100
+UCI HAR,14,protonet,E-ho,0.7702,100
+UCI HAR,14,protonet,F-ho-strat,0.7608,100
+UCI HAR,14,protonet,CS-ho,0.8954,100
+UCI HAR,14,protonet,CS-ho-strat,0.8898,100
+UCI HAR,9,protonet,C-tr,0.8858,100
+UCI HAR,9,protonet,D-tr-strat,0.8558,100
+UCI HAR,9,protonet,C-ho,0.887,100
+UCI HAR,9,protonet,D-ho-strat,0.893,100
+UCI HAR,9,protonet,E-ho,0.7782,100
+UCI HAR,9,protonet,F-ho-strat,0.7544,100
+UCI HAR,9,protonet,CS-ho,0.8774,100
+UCI HAR,9,protonet,CS-ho-strat,0.8752,100
+UCI HAR,3,protonet,_done,0.0,1
+UCI HAR,5,protonet,_done,0.0,1
+UCI HAR,28,protonet,_done,0.0,1
+UCI HAR,2,protonet,_done,0.0,1
+UCI HAR,14,protonet,_done,0.0,1
+UCI HAR,9,protonet,_done,0.0,1
+WISDM,28,protonet,C,0.917,100
+WISDM,28,protonet,E,0.6774,100
+WISDM,28,protonet,D-strat,0.87,100
+WISDM,28,protonet,F-strat,0.5806,100
+WISDM,19,protonet,C,0.8522,100
+WISDM,19,protonet,E,0.6454,100
+WISDM,19,protonet,D-strat,0.7796,100
+WISDM,19,protonet,F-strat,0.5326,100
+WISDM,27,protonet,C,0.8204,100
+WISDM,27,protonet,E,0.6186,100
+WISDM,27,protonet,D-strat,0.7988,100
+WISDM,27,protonet,F-strat,0.5084,100
+WISDM,6,protonet,C,0.8394,100
+WISDM,6,protonet,E,0.6302,100
+WISDM,6,protonet,D-strat,0.7618,100
+WISDM,6,protonet,F-strat,0.53,100
+WISDM,5,protonet,C,0.8888,100
+WISDM,5,protonet,E,0.6814,100
+WISDM,5,protonet,D-strat,0.833,100
+WISDM,5,protonet,F-strat,0.5752,100
+WISDM,24,protonet,C,0.868,100
+WISDM,24,protonet,E,0.6316,100
+WISDM,24,protonet,D-strat,0.7978,100
+WISDM,24,protonet,F-strat,0.536,100
+WISDM,36,protonet,C,0.8882,100
+WISDM,36,protonet,E,0.679,100
+WISDM,36,protonet,D-strat,0.846,100
+WISDM,36,protonet,F-strat,0.5886,100
+WISDM,8,protonet,C,0.8196,100
+WISDM,8,protonet,E,0.616,100
+WISDM,8,protonet,D-strat,0.7496,100
+WISDM,8,protonet,F-strat,0.515,100
+WISDM,28,protonet,C-tr,0.9414,100
+WISDM,28,protonet,D-tr-strat,0.9284,100
+WISDM,28,protonet,C-ho,0.9038,100
+WISDM,28,protonet,D-ho-strat,0.8834,100
+WISDM,28,protonet,E-ho,0.7456,100
+WISDM,28,protonet,F-ho-strat,0.744,100
+WISDM,28,protonet,CS-ho,0.8832,100
+WISDM,28,protonet,CS-ho-strat,0.894,100
+WISDM,19,protonet,C-tr,0.9132,100
+WISDM,19,protonet,D-tr-strat,0.898,100
+WISDM,19,protonet,C-ho,0.871,100
+WISDM,19,protonet,D-ho-strat,0.8492,100
+WISDM,19,protonet,E-ho,0.7268,100
+WISDM,19,protonet,F-ho-strat,0.7466,100
+WISDM,19,protonet,CS-ho,0.914,100
+WISDM,19,protonet,CS-ho-strat,0.858,100
+WISDM,27,protonet,C-tr,0.8684,100
+WISDM,27,protonet,D-tr-strat,0.8524,100
+WISDM,27,protonet,C-ho,0.8246,100
+WISDM,27,protonet,D-ho-strat,0.8444,100
+WISDM,27,protonet,E-ho,0.6904,100
+WISDM,27,protonet,F-ho-strat,0.6976,100
+WISDM,27,protonet,CS-ho,0.8958,100
+WISDM,27,protonet,CS-ho-strat,0.8934,100
+WISDM,6,protonet,C-tr,0.8752,100
+WISDM,6,protonet,D-tr-strat,0.8528,100
+WISDM,6,protonet,C-ho,0.8538,100
+WISDM,6,protonet,D-ho-strat,0.8518,100
+WISDM,6,protonet,E-ho,0.6878,100
+WISDM,6,protonet,F-ho-strat,0.7026,100
+WISDM,6,protonet,CS-ho,0.9124,100
+WISDM,6,protonet,CS-ho-strat,0.8822,100
+WISDM,5,protonet,C-tr,0.9092,100
+WISDM,5,protonet,D-tr-strat,0.8856,100
+WISDM,5,protonet,C-ho,0.8798,100
+WISDM,5,protonet,D-ho-strat,0.8598,100
+WISDM,5,protonet,E-ho,0.7326,100
+WISDM,5,protonet,F-ho-strat,0.7394,100
+WISDM,5,protonet,CS-ho,0.9044,100
+WISDM,5,protonet,CS-ho-strat,0.9072,100
+WISDM,24,protonet,C-tr,0.9026,100
+WISDM,24,protonet,D-tr-strat,0.871,100
+WISDM,24,protonet,C-ho,0.863,100
+WISDM,24,protonet,D-ho-strat,0.8546,100
+WISDM,24,protonet,E-ho,0.7042,100
+WISDM,24,protonet,F-ho-strat,0.724,100
+WISDM,24,protonet,CS-ho,0.8904,100
+WISDM,24,protonet,CS-ho-strat,0.8764,100
+WISDM,36,protonet,C-tr,0.9216,100
+WISDM,36,protonet,D-tr-strat,0.9152,100
+WISDM,36,protonet,C-ho,0.8658,100
+WISDM,36,protonet,D-ho-strat,0.878,100
+WISDM,36,protonet,E-ho,0.7586,100
+WISDM,36,protonet,F-ho-strat,0.7552,100
+WISDM,36,protonet,CS-ho,0.8892,100
+WISDM,36,protonet,CS-ho-strat,0.899,100
+WISDM,8,protonet,C-tr,0.8736,100
+WISDM,8,protonet,D-tr-strat,0.8666,100
+WISDM,8,protonet,C-ho,0.8516,100
+WISDM,8,protonet,D-ho-strat,0.865,100
+WISDM,8,protonet,E-ho,0.6912,100
+WISDM,8,protonet,F-ho-strat,0.7076,100
+WISDM,8,protonet,CS-ho,0.9056,100
+WISDM,8,protonet,CS-ho-strat,0.9158,100
+WISDM,28,protonet,_done,0.0,1
+WISDM,19,protonet,_done,0.0,1
+WISDM,27,protonet,_done,0.0,1
+WISDM,6,protonet,_done,0.0,1
+WISDM,5,protonet,_done,0.0,1
+WISDM,24,protonet,_done,0.0,1
+WISDM,36,protonet,_done,0.0,1
+WISDM,8,protonet,_done,0.0,1
+WISDM,26,protonet,C,0.7452,100
+WISDM,26,protonet,E,0.7048,100
+WISDM,26,protonet,D-strat,0.6982,100
+WISDM,26,protonet,F-strat,0.6022,100
+WISDM,33,protonet,C,0.834,100
+WISDM,33,protonet,E,0.7202,100
+WISDM,33,protonet,D-strat,0.7428,100
+WISDM,33,protonet,F-strat,0.6148,100
+WISDM,11,protonet,C,0.723,100
+WISDM,11,protonet,E,0.7054,100
+WISDM,11,protonet,D-strat,0.6746,100
+WISDM,11,protonet,F-strat,0.6224,100
+WISDM,23,protonet,C,0.8136,100
+WISDM,23,protonet,E,0.7442,100
+WISDM,23,protonet,D-strat,0.758,100
+WISDM,23,protonet,F-strat,0.6418,100
+WISDM,21,protonet,C,0.79,100
+WISDM,21,protonet,E,0.7174,100
+WISDM,21,protonet,D-strat,0.7382,100
+WISDM,21,protonet,F-strat,0.6056,100
+WISDM,34,protonet,C,0.7676,100
+WISDM,34,protonet,E,0.7,100
+WISDM,34,protonet,D-strat,0.665,100
+WISDM,34,protonet,F-strat,0.562,100
+WISDM,17,protonet,C,0.7908,100
+WISDM,17,protonet,E,0.7128,100
+WISDM,17,protonet,D-strat,0.7236,100
+WISDM,17,protonet,F-strat,0.6078,100
+WISDM,26,protonet,C-tr,0.7984,100
+WISDM,26,protonet,D-tr-strat,0.7858,100
+WISDM,26,protonet,C-ho,0.788,100
+WISDM,26,protonet,D-ho-strat,0.7776,100
+WISDM,26,protonet,E-ho,0.6802,100
+WISDM,26,protonet,F-ho-strat,0.659,100
+WISDM,26,protonet,CS-ho,0.796,100
+WISDM,26,protonet,CS-ho-strat,0.7888,100
+WISDM,33,protonet,C-tr,0.8288,100
+WISDM,33,protonet,D-tr-strat,0.7722,100
+WISDM,33,protonet,C-ho,0.8172,100
+WISDM,33,protonet,D-ho-strat,0.7878,100
+WISDM,33,protonet,E-ho,0.6938,100
+WISDM,33,protonet,F-ho-strat,0.6576,100
+WISDM,33,protonet,CS-ho,0.821,100
+WISDM,33,protonet,CS-ho-strat,0.8422,100
+WISDM,11,protonet,C-tr,0.761,100
+WISDM,11,protonet,D-tr-strat,0.7484,100
+WISDM,11,protonet,C-ho,0.7552,100
+WISDM,11,protonet,D-ho-strat,0.7448,100
+WISDM,11,protonet,E-ho,0.6816,100
+WISDM,11,protonet,F-ho-strat,0.6872,100
+WISDM,11,protonet,CS-ho,0.7922,100
+WISDM,11,protonet,CS-ho-strat,0.8028,100
+WISDM,23,protonet,C-tr,0.8346,100
+WISDM,23,protonet,D-tr-strat,0.8078,100
+WISDM,23,protonet,C-ho,0.8242,100
+WISDM,23,protonet,D-ho-strat,0.795,100
+WISDM,23,protonet,E-ho,0.7272,100
+WISDM,23,protonet,F-ho-strat,0.7032,100
+WISDM,23,protonet,CS-ho,0.8754,100
+WISDM,23,protonet,CS-ho-strat,0.85,100
+WISDM,21,protonet,C-tr,0.8066,100
+WISDM,21,protonet,D-tr-strat,0.79,100
+WISDM,21,protonet,C-ho,0.7862,100
+WISDM,21,protonet,D-ho-strat,0.806,100
+WISDM,21,protonet,E-ho,0.6832,100
+WISDM,21,protonet,F-ho-strat,0.6622,100
+WISDM,21,protonet,CS-ho,0.7544,100
+WISDM,21,protonet,CS-ho-strat,0.7662,100
+WISDM,34,protonet,C-tr,0.7766,100
+WISDM,34,protonet,D-tr-strat,0.7542,100
+WISDM,34,protonet,C-ho,0.767,100
+WISDM,34,protonet,D-ho-strat,0.772,100
+WISDM,34,protonet,E-ho,0.655,100
+WISDM,34,protonet,F-ho-strat,0.6328,100
+WISDM,34,protonet,CS-ho,0.8112,100
+WISDM,34,protonet,CS-ho-strat,0.8168,100
+WISDM,17,protonet,C-tr,0.8042,100
+WISDM,17,protonet,D-tr-strat,0.7874,100
+WISDM,17,protonet,C-ho,0.7964,100
+WISDM,17,protonet,D-ho-strat,0.814,100
+WISDM,17,protonet,E-ho,0.6692,100
+WISDM,17,protonet,F-ho-strat,0.659,100
+WISDM,17,protonet,CS-ho,0.7974,100
+WISDM,17,protonet,CS-ho-strat,0.788,100
+WISDM,26,protonet,_done,0.0,1
+WISDM,33,protonet,_done,0.0,1
+WISDM,11,protonet,_done,0.0,1
+WISDM,23,protonet,_done,0.0,1
+WISDM,21,protonet,_done,0.0,1
+WISDM,34,protonet,_done,0.0,1
+WISDM,17,protonet,_done,0.0,1
+WISDM,7,protonet,C,0.8758,100
+WISDM,7,protonet,E,0.696,100
+WISDM,7,protonet,D-strat,0.8632,100
+WISDM,7,protonet,F-strat,0.6998,100
+WISDM,25,protonet,C,0.9352,100
+WISDM,25,protonet,E,0.708,100
+WISDM,25,protonet,D-strat,0.925,100
+WISDM,25,protonet,F-strat,0.7096,100
+WISDM,30,protonet,C,0.9266,100
+WISDM,30,protonet,E,0.7248,100
+WISDM,30,protonet,D-strat,0.9188,100
+WISDM,30,protonet,F-strat,0.7244,100
+WISDM,29,protonet,C,0.9052,100
+WISDM,29,protonet,E,0.7038,100
+WISDM,29,protonet,D-strat,0.896,100
+WISDM,29,protonet,F-strat,0.72,100
+WISDM,10,protonet,C,0.8988,100
+WISDM,10,protonet,E,0.7032,100
+WISDM,10,protonet,D-strat,0.8862,100
+WISDM,10,protonet,F-strat,0.6872,100
+WISDM,31,protonet,C,0.903,100
+WISDM,31,protonet,E,0.7158,100
+WISDM,31,protonet,D-strat,0.857,100
+WISDM,31,protonet,F-strat,0.7028,100
+WISDM,20,protonet,C,0.8606,100
+WISDM,20,protonet,E,0.6996,100
+WISDM,20,protonet,D-strat,0.8126,100
+WISDM,20,protonet,F-strat,0.6872,100
+WISDM,7,protonet,C-tr,0.9056,100
+WISDM,7,protonet,D-tr-strat,0.8902,100
+WISDM,7,protonet,C-ho,0.8712,100
+WISDM,7,protonet,D-ho-strat,0.833,100
+WISDM,7,protonet,E-ho,0.7622,100
+WISDM,7,protonet,F-ho-strat,0.737,100
+WISDM,7,protonet,CS-ho,0.9322,100
+WISDM,7,protonet,CS-ho-strat,0.913,100
+WISDM,25,protonet,C-tr,0.9484,100
+WISDM,25,protonet,D-tr-strat,0.933,100
+WISDM,25,protonet,C-ho,0.9234,100
+WISDM,25,protonet,D-ho-strat,0.8956,100
+WISDM,25,protonet,E-ho,0.7624,100
+WISDM,25,protonet,F-ho-strat,0.7418,100
+WISDM,25,protonet,CS-ho,0.9454,100
+WISDM,25,protonet,CS-ho-strat,0.9266,100
+WISDM,30,protonet,C-tr,0.9622,100
+WISDM,30,protonet,D-tr-strat,0.9644,100
+WISDM,30,protonet,C-ho,0.9324,100
+WISDM,30,protonet,D-ho-strat,0.9204,100
+WISDM,30,protonet,E-ho,0.7838,100
+WISDM,30,protonet,F-ho-strat,0.776,100
+WISDM,30,protonet,CS-ho,0.9026,100
+WISDM,30,protonet,CS-ho-strat,0.8654,100
+WISDM,29,protonet,C-tr,0.9322,100
+WISDM,29,protonet,D-tr-strat,0.9344,100
+WISDM,29,protonet,C-ho,0.8924,100
+WISDM,29,protonet,D-ho-strat,0.8802,100
+WISDM,29,protonet,E-ho,0.7768,100
+WISDM,29,protonet,F-ho-strat,0.751,100
+WISDM,29,protonet,CS-ho,0.9418,100
+WISDM,29,protonet,CS-ho-strat,0.9256,100
+WISDM,10,protonet,C-tr,0.9382,100
+WISDM,10,protonet,D-tr-strat,0.9434,100
+WISDM,10,protonet,C-ho,0.9042,100
+WISDM,10,protonet,D-ho-strat,0.8832,100
+WISDM,10,protonet,E-ho,0.7614,100
+WISDM,10,protonet,F-ho-strat,0.7348,100
+WISDM,10,protonet,CS-ho,0.9278,100
+WISDM,10,protonet,CS-ho-strat,0.9194,100
+WISDM,31,protonet,C-tr,0.923,100
+WISDM,31,protonet,D-tr-strat,0.906,100
+WISDM,31,protonet,C-ho,0.89,100
+WISDM,31,protonet,D-ho-strat,0.862,100
+WISDM,31,protonet,E-ho,0.7896,100
+WISDM,31,protonet,F-ho-strat,0.7346,100
+WISDM,31,protonet,CS-ho,0.9036,100
+WISDM,31,protonet,CS-ho-strat,0.8766,100
+WISDM,20,protonet,C-tr,0.8856,100
+WISDM,20,protonet,D-tr-strat,0.8674,100
+WISDM,20,protonet,C-ho,0.8476,100
+WISDM,20,protonet,D-ho-strat,0.8332,100
+WISDM,20,protonet,E-ho,0.7808,100
+WISDM,20,protonet,F-ho-strat,0.7402,100
+WISDM,20,protonet,CS-ho,0.938,100
+WISDM,20,protonet,CS-ho-strat,0.9268,100
+WISDM,7,protonet,_done,0.0,1
+WISDM,25,protonet,_done,0.0,1
+WISDM,30,protonet,_done,0.0,1
+WISDM,29,protonet,_done,0.0,1
+WISDM,10,protonet,_done,0.0,1
+WISDM,31,protonet,_done,0.0,1
+WISDM,20,protonet,_done,0.0,1
+WISDM,4,protonet,C,0.9148,100
+WISDM,4,protonet,E,0.691,100
+WISDM,4,protonet,D-strat,0.8904,100
+WISDM,4,protonet,F-strat,0.7006,100
+WISDM,1,protonet,C,0.8732,100
+WISDM,1,protonet,E,0.6796,100
+WISDM,1,protonet,D-strat,0.8432,100
+WISDM,1,protonet,F-strat,0.6916,100
+WISDM,16,protonet,C,0.922,100
+WISDM,16,protonet,E,0.714,100
+WISDM,16,protonet,D-strat,0.8982,100
+WISDM,16,protonet,F-strat,0.726,100
+WISDM,18,protonet,C,0.9094,100
+WISDM,18,protonet,E,0.6908,100
+WISDM,18,protonet,D-strat,0.9152,100
+WISDM,18,protonet,F-strat,0.699,100
+WISDM,32,protonet,C,0.9014,100
+WISDM,32,protonet,E,0.6868,100
+WISDM,32,protonet,D-strat,0.8694,100
+WISDM,32,protonet,F-strat,0.6826,100
+WISDM,13,protonet,C,0.9238,100
+WISDM,13,protonet,E,0.7108,100
+WISDM,13,protonet,D-strat,0.9044,100
+WISDM,13,protonet,F-strat,0.731,100
+WISDM,22,protonet,C,0.8206,100
+WISDM,22,protonet,E,0.7104,100
+WISDM,22,protonet,D-strat,0.819,100
+WISDM,22,protonet,F-strat,0.7056,100
+WISDM,4,protonet,C-tr,0.9364,100
+WISDM,4,protonet,D-tr-strat,0.9344,100
+WISDM,4,protonet,C-ho,0.8902,100
+WISDM,4,protonet,D-ho-strat,0.876,100
+WISDM,4,protonet,E-ho,0.7196,100
+WISDM,4,protonet,F-ho-strat,0.7214,100
+WISDM,4,protonet,CS-ho,0.9266,100
+WISDM,4,protonet,CS-ho-strat,0.9096,100
+WISDM,1,protonet,C-tr,0.9104,100
+WISDM,1,protonet,D-tr-strat,0.9098,100
+WISDM,1,protonet,C-ho,0.8728,100
+WISDM,1,protonet,D-ho-strat,0.8474,100
+WISDM,1,protonet,E-ho,0.7272,100
+WISDM,1,protonet,F-ho-strat,0.7204,100
+WISDM,1,protonet,CS-ho,0.9272,100
+WISDM,1,protonet,CS-ho-strat,0.9052,100
+WISDM,16,protonet,C-tr,0.9608,100
+WISDM,16,protonet,D-tr-strat,0.9536,100
+WISDM,16,protonet,C-ho,0.9142,100
+WISDM,16,protonet,D-ho-strat,0.8934,100
+WISDM,16,protonet,E-ho,0.748,100
+WISDM,16,protonet,F-ho-strat,0.7474,100
+WISDM,16,protonet,CS-ho,0.9372,100
+WISDM,16,protonet,CS-ho-strat,0.9208,100
+WISDM,18,protonet,C-tr,0.9536,100
+WISDM,18,protonet,D-tr-strat,0.9344,100
+WISDM,18,protonet,C-ho,0.907,100
+WISDM,18,protonet,D-ho-strat,0.896,100
+WISDM,18,protonet,E-ho,0.7022,100
+WISDM,18,protonet,F-ho-strat,0.6956,100
+WISDM,18,protonet,CS-ho,0.938,100
+WISDM,18,protonet,CS-ho-strat,0.9306,100
+WISDM,32,protonet,C-tr,0.928,100
+WISDM,32,protonet,D-tr-strat,0.9338,100
+WISDM,32,protonet,C-ho,0.8852,100
+WISDM,32,protonet,D-ho-strat,0.8762,100
+WISDM,32,protonet,E-ho,0.7156,100
+WISDM,32,protonet,F-ho-strat,0.7116,100
+WISDM,32,protonet,CS-ho,0.9452,100
+WISDM,32,protonet,CS-ho-strat,0.9212,100
+WISDM,13,protonet,C-tr,0.9628,100
+WISDM,13,protonet,D-tr-strat,0.9434,100
+WISDM,13,protonet,C-ho,0.927,100
+WISDM,13,protonet,D-ho-strat,0.8956,100
+WISDM,13,protonet,E-ho,0.728,100
+WISDM,13,protonet,F-ho-strat,0.7322,100
+WISDM,13,protonet,CS-ho,0.9082,100
+WISDM,13,protonet,CS-ho-strat,0.89,100
+WISDM,22,protonet,C-tr,0.8484,100
+WISDM,22,protonet,D-tr-strat,0.8648,100
+WISDM,22,protonet,C-ho,0.806,100
+WISDM,22,protonet,D-ho-strat,0.8146,100
+WISDM,22,protonet,E-ho,0.7066,100
+WISDM,22,protonet,F-ho-strat,0.7094,100
+WISDM,22,protonet,CS-ho,0.9426,100
+WISDM,22,protonet,CS-ho-strat,0.918,100
+WISDM,4,protonet,_done,0.0,1
+WISDM,1,protonet,_done,0.0,1
+WISDM,16,protonet,_done,0.0,1
+WISDM,18,protonet,_done,0.0,1
+WISDM,32,protonet,_done,0.0,1
+WISDM,13,protonet,_done,0.0,1
+WISDM,22,protonet,_done,0.0,1
+WISDM,12,protonet,C,0.8696,100
+WISDM,12,protonet,E,0.6222,100
+WISDM,12,protonet,D-strat,0.8048,100
+WISDM,12,protonet,F-strat,0.5514,100
+WISDM,15,protonet,C,0.8524,100
+WISDM,15,protonet,E,0.634,100
+WISDM,15,protonet,D-strat,0.846,100
+WISDM,15,protonet,F-strat,0.5728,100
+WISDM,35,protonet,C,0.8624,100
+WISDM,35,protonet,E,0.6658,100
+WISDM,35,protonet,D-strat,0.8398,100
+WISDM,35,protonet,F-strat,0.6268,100
+WISDM,3,protonet,C,0.8764,100
+WISDM,3,protonet,E,0.6202,100
+WISDM,3,protonet,D-strat,0.8482,100
+WISDM,3,protonet,F-strat,0.5832,100
+WISDM,2,protonet,C,0.8648,100
+WISDM,2,protonet,E,0.6298,100
+WISDM,2,protonet,D-strat,0.8038,100
+WISDM,2,protonet,F-strat,0.5728,100
+WISDM,14,protonet,C,0.8682,100
+WISDM,14,protonet,E,0.6476,100
+WISDM,14,protonet,D-strat,0.828,100
+WISDM,14,protonet,F-strat,0.6006,100
+WISDM,9,protonet,C,0.8842,100
+WISDM,9,protonet,E,0.6552,100
+WISDM,9,protonet,D-strat,0.832,100
+WISDM,9,protonet,F-strat,0.5986,100
+WISDM,12,protonet,C-tr,0.9148,100
+WISDM,12,protonet,D-tr-strat,0.926,100
+WISDM,12,protonet,C-ho,0.8642,100
+WISDM,12,protonet,D-ho-strat,0.8688,100
+WISDM,12,protonet,E-ho,0.8392,100
+WISDM,12,protonet,F-ho-strat,0.8962,100
+WISDM,12,protonet,CS-ho,0.8738,100
+WISDM,12,protonet,CS-ho-strat,0.8812,100
+WISDM,15,protonet,C-tr,0.89,100
+WISDM,15,protonet,D-tr-strat,0.9008,100
+WISDM,15,protonet,C-ho,0.8504,100
+WISDM,15,protonet,D-ho-strat,0.854,100
+WISDM,15,protonet,E-ho,0.8306,100
+WISDM,15,protonet,F-ho-strat,0.8716,100
+WISDM,15,protonet,CS-ho,0.8932,100
+WISDM,15,protonet,CS-ho-strat,0.8916,100
+WISDM,35,protonet,C-tr,0.9186,100
+WISDM,35,protonet,D-tr-strat,0.916,100
+WISDM,35,protonet,C-ho,0.8714,100
+WISDM,35,protonet,D-ho-strat,0.8712,100
+WISDM,35,protonet,E-ho,0.8514,100
+WISDM,35,protonet,F-ho-strat,0.906,100
+WISDM,35,protonet,CS-ho,0.8762,100
+WISDM,35,protonet,CS-ho-strat,0.8684,100
+WISDM,3,protonet,C-tr,0.9352,100
+WISDM,3,protonet,D-tr-strat,0.9168,100
+WISDM,3,protonet,C-ho,0.885,100
+WISDM,3,protonet,D-ho-strat,0.8474,100
+WISDM,3,protonet,E-ho,0.8536,100
+WISDM,3,protonet,F-ho-strat,0.9006,100
+WISDM,3,protonet,CS-ho,0.8916,100
+WISDM,3,protonet,CS-ho-strat,0.8892,100
+WISDM,2,protonet,C-tr,0.934,100
+WISDM,2,protonet,D-tr-strat,0.9174,100
+WISDM,2,protonet,C-ho,0.8636,100
+WISDM,2,protonet,D-ho-strat,0.8482,100
+WISDM,2,protonet,E-ho,0.853,100
+WISDM,2,protonet,F-ho-strat,0.906,100
+WISDM,2,protonet,CS-ho,0.902,100
+WISDM,2,protonet,CS-ho-strat,0.8774,100
+WISDM,14,protonet,C-tr,0.8824,100
+WISDM,14,protonet,D-tr-strat,0.8854,100
+WISDM,14,protonet,C-ho,0.8482,100
+WISDM,14,protonet,D-ho-strat,0.8392,100
+WISDM,14,protonet,E-ho,0.8328,100
+WISDM,14,protonet,F-ho-strat,0.8982,100
+WISDM,14,protonet,CS-ho,0.898,100
+WISDM,14,protonet,CS-ho-strat,0.8932,100
+WISDM,9,protonet,C-tr,0.9626,100
+WISDM,9,protonet,D-tr-strat,0.9536,100
+WISDM,9,protonet,C-ho,0.9184,100
+WISDM,9,protonet,D-ho-strat,0.906,100
+WISDM,9,protonet,E-ho,0.8682,100
+WISDM,9,protonet,F-ho-strat,0.9002,100
+WISDM,9,protonet,CS-ho,0.8524,100
+WISDM,9,protonet,CS-ho-strat,0.8078,100
+WISDM,12,protonet,_done,0.0,1
+WISDM,15,protonet,_done,0.0,1
+WISDM,35,protonet,_done,0.0,1
+WISDM,3,protonet,_done,0.0,1
+WISDM,2,protonet,_done,0.0,1
+WISDM,14,protonet,_done,0.0,1
+WISDM,9,protonet,_done,0.0,1

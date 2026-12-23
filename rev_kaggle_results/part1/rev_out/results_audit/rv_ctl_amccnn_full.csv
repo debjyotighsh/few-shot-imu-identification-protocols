@@ -1,0 +1,1627 @@
+dataset,subject,model,condition,acc,episodes
+UCI HAR,30,amccnn_full,B,0.96644,100
+UCI HAR,30,amccnn_full,C,0.9982,100
+UCI HAR,30,amccnn_full,E,0.9774,100
+UCI HAR,30,amccnn_full,D-strat,0.94,100
+UCI HAR,30,amccnn_full,F-strat,0.6034,100
+UCI HAR,17,amccnn_full,B,0.99433,100
+UCI HAR,17,amccnn_full,C,0.9928,100
+UCI HAR,17,amccnn_full,E,0.9818,100
+UCI HAR,17,amccnn_full,D-strat,0.751,100
+UCI HAR,17,amccnn_full,F-strat,0.5674,100
+UCI HAR,8,amccnn_full,B,0.89717,100
+UCI HAR,8,amccnn_full,C,0.9946,100
+UCI HAR,8,amccnn_full,E,0.9818,100
+UCI HAR,8,amccnn_full,D-strat,0.7706,100
+UCI HAR,8,amccnn_full,F-strat,0.5606,100
+UCI HAR,26,amccnn_full,B,0.99778,100
+UCI HAR,26,amccnn_full,C,0.996,100
+UCI HAR,26,amccnn_full,E,0.9814,100
+UCI HAR,26,amccnn_full,D-strat,0.9316,100
+UCI HAR,26,amccnn_full,F-strat,0.6092,100
+UCI HAR,25,amccnn_full,B,0.77422,100
+UCI HAR,25,amccnn_full,C,0.9992,100
+UCI HAR,25,amccnn_full,E,0.9814,100
+UCI HAR,25,amccnn_full,D-strat,0.895,100
+UCI HAR,25,amccnn_full,F-strat,0.576,100
+UCI HAR,23,amccnn_full,B,0.96944,100
+UCI HAR,23,amccnn_full,C,0.9976,100
+UCI HAR,23,amccnn_full,E,0.9796,100
+UCI HAR,23,amccnn_full,D-strat,0.9162,100
+UCI HAR,23,amccnn_full,F-strat,0.5948,100
+UCI HAR,30,amccnn_full,C-static,0.344,100
+UCI HAR,30,amccnn_full,C-walk,0.6972,100
+UCI HAR,30,amccnn_full,C-walk-other,0.8538,100
+UCI HAR,30,amccnn_full,C-gal3,0.679,100
+UCI HAR,30,amccnn_full,C-gal6,0.54933,100
+UCI HAR,30,amccnn_full,F-noise,0.5936,100
+UCI HAR,30,amccnn_full,F-drop,0.4456,100
+UCI HAR,30,amccnn_full,C-static-strat,0.3544,100
+UCI HAR,30,amccnn_full,C-gal3-strat,0.68,100
+UCI HAR,30,amccnn_full,C-gal6-strat,0.556,100
+UCI HAR,30,amccnn_full,F-noise-strat,0.6066,100
+UCI HAR,30,amccnn_full,F-drop-strat,0.4448,100
+UCI HAR,30,amccnn_full,C-walk-p,0.7088,100
+UCI HAR,30,amccnn_full,C-walk-other-p,0.7112,100
+UCI HAR,30,amccnn_full,C-walk-q1-p,0.6332,100
+UCI HAR,30,amccnn_full,C-walk-q2-p,0.7876,100
+UCI HAR,17,amccnn_full,C-static,0.3268,100
+UCI HAR,17,amccnn_full,C-walk,0.7012,100
+UCI HAR,17,amccnn_full,C-walk-other,0.8414,100
+UCI HAR,17,amccnn_full,C-gal3,0.54933,100
+UCI HAR,17,amccnn_full,C-gal6,0.55483,100
+UCI HAR,17,amccnn_full,F-noise,0.5622,100
+UCI HAR,17,amccnn_full,F-drop,0.4338,100
+UCI HAR,17,amccnn_full,C-static-strat,0.3316,100
+UCI HAR,17,amccnn_full,C-gal3-strat,0.55267,100
+UCI HAR,17,amccnn_full,C-gal6-strat,0.55867,100
+UCI HAR,17,amccnn_full,F-noise-strat,0.5678,100
+UCI HAR,17,amccnn_full,F-drop-strat,0.433,100
+UCI HAR,17,amccnn_full,C-walk-p,0.7094,100
+UCI HAR,17,amccnn_full,C-walk-other-p,0.707,100
+UCI HAR,17,amccnn_full,C-walk-q1-p,0.6332,100
+UCI HAR,17,amccnn_full,C-walk-q2-p,0.796,100
+UCI HAR,8,amccnn_full,C-static,0.326,100
+UCI HAR,8,amccnn_full,C-walk-other,0.8538,100
+UCI HAR,8,amccnn_full,C-gal3,0.52,100
+UCI HAR,8,amccnn_full,C-gal6,0.551,100
+UCI HAR,8,amccnn_full,F-noise,0.5458,100
+UCI HAR,8,amccnn_full,F-drop,0.4124,100
+UCI HAR,8,amccnn_full,C-static-strat,0.332,100
+UCI HAR,8,amccnn_full,C-gal3-strat,0.523,100
+UCI HAR,8,amccnn_full,C-gal6-strat,0.55883,100
+UCI HAR,8,amccnn_full,F-noise-strat,0.5568,100
+UCI HAR,8,amccnn_full,F-drop-strat,0.4174,100
+UCI HAR,26,amccnn_full,C-static,0.368,100
+UCI HAR,26,amccnn_full,C-walk,0.6906,100
+UCI HAR,26,amccnn_full,C-walk-other,0.8518,100
+UCI HAR,26,amccnn_full,C-gal3,0.68633,100
+UCI HAR,26,amccnn_full,C-gal6,0.55783,100
+UCI HAR,26,amccnn_full,F-noise,0.5998,100
+UCI HAR,26,amccnn_full,F-drop,0.4388,100
+UCI HAR,26,amccnn_full,C-static-strat,0.3622,100
+UCI HAR,26,amccnn_full,C-gal3-strat,0.69167,100
+UCI HAR,26,amccnn_full,C-gal6-strat,0.55883,100
+UCI HAR,26,amccnn_full,F-noise-strat,0.6048,100
+UCI HAR,26,amccnn_full,F-drop-strat,0.4428,100
+UCI HAR,26,amccnn_full,C-walk-p,0.71,100
+UCI HAR,26,amccnn_full,C-walk-other-p,0.713,100
+UCI HAR,26,amccnn_full,C-walk-q1-p,0.6274,100
+UCI HAR,26,amccnn_full,C-walk-q2-p,0.7922,100
+UCI HAR,25,amccnn_full,C-static,0.335,100
+UCI HAR,25,amccnn_full,C-walk,0.6894,100
+UCI HAR,25,amccnn_full,C-walk-other,0.8642,100
+UCI HAR,25,amccnn_full,C-gal3,0.653,100
+UCI HAR,25,amccnn_full,C-gal6,0.555,100
+UCI HAR,25,amccnn_full,F-noise,0.5694,100
+UCI HAR,25,amccnn_full,F-drop,0.4236,100
+UCI HAR,25,amccnn_full,C-static-strat,0.3442,100
+UCI HAR,25,amccnn_full,C-gal3-strat,0.66867,100
+UCI HAR,25,amccnn_full,C-gal6-strat,0.55767,100
+UCI HAR,25,amccnn_full,F-noise-strat,0.5726,100
+UCI HAR,25,amccnn_full,F-drop-strat,0.4266,100
+UCI HAR,25,amccnn_full,C-walk-p,0.7158,100
+UCI HAR,25,amccnn_full,C-walk-other-p,0.7108,100
+UCI HAR,25,amccnn_full,C-walk-q1-p,0.6304,100
+UCI HAR,25,amccnn_full,C-walk-q2-p,0.7948,100
+UCI HAR,23,amccnn_full,C-static,0.3442,100
+UCI HAR,23,amccnn_full,C-walk,0.7028,100
+UCI HAR,23,amccnn_full,C-walk-other,0.8446,100
+UCI HAR,23,amccnn_full,C-gal3,0.745,100
+UCI HAR,23,amccnn_full,C-gal6,0.549,100
+UCI HAR,23,amccnn_full,F-noise,0.5924,100
+UCI HAR,23,amccnn_full,F-drop,0.4388,100
+UCI HAR,23,amccnn_full,C-static-strat,0.3496,100
+UCI HAR,23,amccnn_full,C-gal3-strat,0.75467,100
+UCI HAR,23,amccnn_full,C-gal6-strat,0.55583,100
+UCI HAR,23,amccnn_full,F-noise-strat,0.5946,100
+UCI HAR,23,amccnn_full,F-drop-strat,0.4412,100
+UCI HAR,23,amccnn_full,C-walk-p,0.6978,100
+UCI HAR,23,amccnn_full,C-walk-other-p,0.7178,100
+UCI HAR,23,amccnn_full,C-walk-q1-p,0.6362,100
+UCI HAR,23,amccnn_full,C-walk-q2-p,0.7912,100
+UCI HAR,30,amccnn_full,V-eer,0.02714,20
+UCI HAR,30,amccnn_full,V-tar1,0.84684,20
+UCI HAR,17,amccnn_full,V-eer,0.63915,20
+UCI HAR,17,amccnn_full,V-tar1,0.01169,20
+UCI HAR,8,amccnn_full,V-eer,0.56018,20
+UCI HAR,8,amccnn_full,V-tar1,0.01429,20
+UCI HAR,26,amccnn_full,V-eer,0.03815,20
+UCI HAR,26,amccnn_full,V-tar1,0.92531,20
+UCI HAR,25,amccnn_full,V-eer,0.14795,20
+UCI HAR,25,amccnn_full,V-tar1,0.61939,20
+UCI HAR,23,amccnn_full,V-eer,0.04235,20
+UCI HAR,23,amccnn_full,V-tar1,0.77901,20
+UCI HAR,30,amccnn_full,V-eer-strat,0.02494,20
+UCI HAR,30,amccnn_full,V-tar1-strat,0.84734,20
+UCI HAR,17,amccnn_full,V-eer-strat,0.6557,20
+UCI HAR,17,amccnn_full,V-tar1-strat,0.008,20
+UCI HAR,8,amccnn_full,V-eer-strat,0.56029,20
+UCI HAR,8,amccnn_full,V-tar1-strat,0.0,20
+UCI HAR,26,amccnn_full,V-eer-strat,0.03881,20
+UCI HAR,26,amccnn_full,V-tar1-strat,0.91687,20
+UCI HAR,25,amccnn_full,V-eer-strat,0.15175,20
+UCI HAR,25,amccnn_full,V-tar1-strat,0.61146,20
+UCI HAR,23,amccnn_full,V-eer-strat,0.0384,20
+UCI HAR,23,amccnn_full,V-tar1-strat,0.80563,20
+UCI HAR,30,amccnn_full,_done,0.0,1
+UCI HAR,17,amccnn_full,_done,0.0,1
+UCI HAR,8,amccnn_full,_done,0.0,1
+UCI HAR,26,amccnn_full,_done,0.0,1
+UCI HAR,25,amccnn_full,_done,0.0,1
+UCI HAR,23,amccnn_full,_done,0.0,1
+UCI HAR,6,amccnn_full,B,0.94867,100
+UCI HAR,6,amccnn_full,C,0.993,100
+UCI HAR,6,amccnn_full,E,0.988,100
+UCI HAR,6,amccnn_full,D-strat,0.8756,100
+UCI HAR,6,amccnn_full,F-strat,0.8106,100
+UCI HAR,22,amccnn_full,B,1.0,100
+UCI HAR,22,amccnn_full,C,0.9934,100
+UCI HAR,22,amccnn_full,E,0.9884,100
+UCI HAR,22,amccnn_full,D-strat,0.8464,100
+UCI HAR,22,amccnn_full,F-strat,0.7946,100
+UCI HAR,27,amccnn_full,B,1.0,100
+UCI HAR,27,amccnn_full,C,0.9856,100
+UCI HAR,27,amccnn_full,E,0.9888,100
+UCI HAR,27,amccnn_full,D-strat,0.7524,100
+UCI HAR,27,amccnn_full,F-strat,0.8066,100
+UCI HAR,11,amccnn_full,B,0.97167,100
+UCI HAR,11,amccnn_full,C,0.9958,100
+UCI HAR,11,amccnn_full,E,0.9908,100
+UCI HAR,11,amccnn_full,D-strat,0.9156,100
+UCI HAR,11,amccnn_full,F-strat,0.8282,100
+UCI HAR,20,amccnn_full,B,0.99389,100
+UCI HAR,20,amccnn_full,C,0.9966,100
+UCI HAR,20,amccnn_full,E,0.9884,100
+UCI HAR,20,amccnn_full,D-strat,0.8854,100
+UCI HAR,20,amccnn_full,F-strat,0.83,100
+UCI HAR,21,amccnn_full,B,0.99011,100
+UCI HAR,21,amccnn_full,C,0.9954,100
+UCI HAR,21,amccnn_full,E,0.9882,100
+UCI HAR,21,amccnn_full,D-strat,0.899,100
+UCI HAR,21,amccnn_full,F-strat,0.8336,100
+UCI HAR,6,amccnn_full,C-static,0.4866,100
+UCI HAR,6,amccnn_full,C-walk-other,0.9084,100
+UCI HAR,6,amccnn_full,C-gal3,0.83367,100
+UCI HAR,6,amccnn_full,C-gal6,0.83,100
+UCI HAR,6,amccnn_full,F-noise,0.8198,100
+UCI HAR,6,amccnn_full,F-drop,0.4472,100
+UCI HAR,6,amccnn_full,C-static-strat,0.4808,100
+UCI HAR,6,amccnn_full,C-gal3-strat,0.82633,100
+UCI HAR,6,amccnn_full,C-gal6-strat,0.82083,100
+UCI HAR,6,amccnn_full,F-noise-strat,0.8172,100
+UCI HAR,6,amccnn_full,F-drop-strat,0.4294,100
+UCI HAR,22,amccnn_full,C-static,0.4726,100
+UCI HAR,22,amccnn_full,C-walk-other,0.9094,100
+UCI HAR,22,amccnn_full,C-gal3,0.781,100
+UCI HAR,22,amccnn_full,C-gal6,0.8255,100
+UCI HAR,22,amccnn_full,F-noise,0.823,100
+UCI HAR,22,amccnn_full,F-drop,0.434,100
+UCI HAR,22,amccnn_full,C-static-strat,0.4734,100
+UCI HAR,22,amccnn_full,C-gal3-strat,0.769,100
+UCI HAR,22,amccnn_full,C-gal6-strat,0.81883,100
+UCI HAR,22,amccnn_full,F-noise-strat,0.8028,100
+UCI HAR,22,amccnn_full,F-drop-strat,0.4352,100
+UCI HAR,27,amccnn_full,C-static,0.4888,100
+UCI HAR,27,amccnn_full,C-walk-other,0.9,100
+UCI HAR,27,amccnn_full,C-gal3,0.79833,100
+UCI HAR,27,amccnn_full,C-gal6,0.83683,100
+UCI HAR,27,amccnn_full,F-noise,0.8206,100
+UCI HAR,27,amccnn_full,F-drop,0.428,100
+UCI HAR,27,amccnn_full,C-static-strat,0.491,100
+UCI HAR,27,amccnn_full,C-gal3-strat,0.77133,100
+UCI HAR,27,amccnn_full,C-gal6-strat,0.81983,100
+UCI HAR,27,amccnn_full,F-noise-strat,0.814,100
+UCI HAR,27,amccnn_full,F-drop-strat,0.4146,100
+UCI HAR,11,amccnn_full,C-static,0.48,100
+UCI HAR,11,amccnn_full,C-walk-other,0.914,100
+UCI HAR,11,amccnn_full,C-gal3,0.90467,100
+UCI HAR,11,amccnn_full,C-gal6,0.83167,100
+UCI HAR,11,amccnn_full,F-noise,0.8498,100
+UCI HAR,11,amccnn_full,F-drop,0.4362,100
+UCI HAR,11,amccnn_full,C-static-strat,0.4776,100
+UCI HAR,11,amccnn_full,C-gal3-strat,0.892,100
+UCI HAR,11,amccnn_full,C-gal6-strat,0.82167,100
+UCI HAR,11,amccnn_full,F-noise-strat,0.8366,100
+UCI HAR,11,amccnn_full,F-drop-strat,0.4304,100
+UCI HAR,20,amccnn_full,C-static,0.464,100
+UCI HAR,20,amccnn_full,C-walk-other,0.918,100
+UCI HAR,20,amccnn_full,C-gal3,0.873,100
+UCI HAR,20,amccnn_full,C-gal6,0.828,100
+UCI HAR,20,amccnn_full,F-noise,0.8354,100
+UCI HAR,20,amccnn_full,F-drop,0.4396,100
+UCI HAR,20,amccnn_full,C-static-strat,0.4674,100
+UCI HAR,20,amccnn_full,C-gal3-strat,0.868,100
+UCI HAR,20,amccnn_full,C-gal6-strat,0.82033,100
+UCI HAR,20,amccnn_full,F-noise-strat,0.83,100
+UCI HAR,20,amccnn_full,F-drop-strat,0.444,100
+UCI HAR,21,amccnn_full,C-static,0.4862,100
+UCI HAR,21,amccnn_full,C-walk-other,0.9122,100
+UCI HAR,21,amccnn_full,C-gal3,0.86267,100
+UCI HAR,21,amccnn_full,C-gal6,0.81433,100
+UCI HAR,21,amccnn_full,F-noise,0.8456,100
+UCI HAR,21,amccnn_full,F-drop,0.452,100
+UCI HAR,21,amccnn_full,C-static-strat,0.4866,100
+UCI HAR,21,amccnn_full,C-gal3-strat,0.862,100
+UCI HAR,21,amccnn_full,C-gal6-strat,0.81933,100
+UCI HAR,21,amccnn_full,F-noise-strat,0.8376,100
+UCI HAR,21,amccnn_full,F-drop-strat,0.4426,100
+UCI HAR,6,amccnn_full,V-eer,0.13854,20
+UCI HAR,6,amccnn_full,V-tar1,0.01169,20
+UCI HAR,22,amccnn_full,V-eer,0.08238,20
+UCI HAR,22,amccnn_full,V-tar1,0.09016,20
+UCI HAR,27,amccnn_full,V-eer,0.46192,20
+UCI HAR,27,amccnn_full,V-tar1,0.0,20
+UCI HAR,11,amccnn_full,V-eer,0.00097,20
+UCI HAR,11,amccnn_full,V-tar1,1.0,20
+UCI HAR,20,amccnn_full,V-eer,0.10625,20
+UCI HAR,20,amccnn_full,V-tar1,0.72466,20
+UCI HAR,21,amccnn_full,V-eer,0.00152,20
+UCI HAR,21,amccnn_full,V-tar1,1.0,20
+UCI HAR,6,amccnn_full,V-eer-strat,0.13092,20
+UCI HAR,6,amccnn_full,V-tar1-strat,0.00855,20
+UCI HAR,22,amccnn_full,V-eer-strat,0.08233,20
+UCI HAR,22,amccnn_full,V-tar1-strat,0.10339,20
+UCI HAR,27,amccnn_full,V-eer-strat,0.45905,20
+UCI HAR,27,amccnn_full,V-tar1-strat,0.0,20
+UCI HAR,11,amccnn_full,V-eer-strat,0.00105,20
+UCI HAR,11,amccnn_full,V-tar1-strat,0.99935,20
+UCI HAR,20,amccnn_full,V-eer-strat,0.10035,20
+UCI HAR,20,amccnn_full,V-tar1-strat,0.73958,20
+UCI HAR,21,amccnn_full,V-eer-strat,0.00275,20
+UCI HAR,21,amccnn_full,V-tar1-strat,0.99857,20
+UCI HAR,6,amccnn_full,_done,0.0,1
+UCI HAR,22,amccnn_full,_done,0.0,1
+UCI HAR,27,amccnn_full,_done,0.0,1
+UCI HAR,11,amccnn_full,_done,0.0,1
+UCI HAR,20,amccnn_full,_done,0.0,1
+UCI HAR,21,amccnn_full,_done,0.0,1
+UCI HAR,10,amccnn_full,B,0.59733,100
+UCI HAR,10,amccnn_full,C,0.9988,100
+UCI HAR,10,amccnn_full,E,0.9734,100
+UCI HAR,10,amccnn_full,D-strat,0.8022,100
+UCI HAR,10,amccnn_full,F-strat,0.4644,100
+UCI HAR,7,amccnn_full,B,0.96078,100
+UCI HAR,7,amccnn_full,C,0.9934,100
+UCI HAR,7,amccnn_full,E,0.976,100
+UCI HAR,7,amccnn_full,D-strat,0.815,100
+UCI HAR,7,amccnn_full,F-strat,0.4488,100
+UCI HAR,19,amccnn_full,B,0.994,100
+UCI HAR,19,amccnn_full,C,0.9964,100
+UCI HAR,19,amccnn_full,E,0.975,100
+UCI HAR,19,amccnn_full,D-strat,0.8236,100
+UCI HAR,19,amccnn_full,F-strat,0.4718,100
+UCI HAR,4,amccnn_full,B,0.95811,100
+UCI HAR,4,amccnn_full,C,0.9994,100
+UCI HAR,4,amccnn_full,E,0.9746,100
+UCI HAR,4,amccnn_full,D-strat,0.9738,100
+UCI HAR,4,amccnn_full,F-strat,0.4504,100
+UCI HAR,1,amccnn_full,B,1.0,100
+UCI HAR,1,amccnn_full,C,0.998,100
+UCI HAR,1,amccnn_full,E,0.9732,100
+UCI HAR,1,amccnn_full,D-strat,0.9422,100
+UCI HAR,1,amccnn_full,F-strat,0.468,100
+UCI HAR,16,amccnn_full,B,0.74833,100
+UCI HAR,16,amccnn_full,C,0.996,100
+UCI HAR,16,amccnn_full,E,0.9728,100
+UCI HAR,16,amccnn_full,D-strat,0.7334,100
+UCI HAR,16,amccnn_full,F-strat,0.4318,100
+UCI HAR,10,amccnn_full,C-static,0.371,100
+UCI HAR,10,amccnn_full,C-walk,0.5916,100
+UCI HAR,10,amccnn_full,C-walk-other,0.785,100
+UCI HAR,10,amccnn_full,C-gal3,0.56433,100
+UCI HAR,10,amccnn_full,C-gal6,0.42017,100
+UCI HAR,10,amccnn_full,F-noise,0.453,100
+UCI HAR,10,amccnn_full,F-drop,0.3724,100
+UCI HAR,10,amccnn_full,C-static-strat,0.41,100
+UCI HAR,10,amccnn_full,C-gal3-strat,0.60833,100
+UCI HAR,10,amccnn_full,C-gal6-strat,0.41333,100
+UCI HAR,10,amccnn_full,F-noise-strat,0.464,100
+UCI HAR,10,amccnn_full,F-drop-strat,0.3796,100
+UCI HAR,10,amccnn_full,C-walk-p,0.6024,100
+UCI HAR,10,amccnn_full,C-walk-other-p,0.6474,100
+UCI HAR,10,amccnn_full,C-walk-q1-p,0.6312,100
+UCI HAR,10,amccnn_full,C-walk-q2-p,0.6714,100
+UCI HAR,7,amccnn_full,C-static,0.3756,100
+UCI HAR,7,amccnn_full,C-walk,0.5916,100
+UCI HAR,7,amccnn_full,C-walk-other,0.7766,100
+UCI HAR,7,amccnn_full,C-gal3,0.522,100
+UCI HAR,7,amccnn_full,C-gal6,0.422,100
+UCI HAR,7,amccnn_full,F-noise,0.4574,100
+UCI HAR,7,amccnn_full,F-drop,0.3612,100
+UCI HAR,7,amccnn_full,C-static-strat,0.3942,100
+UCI HAR,7,amccnn_full,C-gal3-strat,0.51267,100
+UCI HAR,7,amccnn_full,C-gal6-strat,0.41583,100
+UCI HAR,7,amccnn_full,F-noise-strat,0.4472,100
+UCI HAR,7,amccnn_full,F-drop-strat,0.3574,100
+UCI HAR,7,amccnn_full,C-walk-p,0.5918,100
+UCI HAR,7,amccnn_full,C-walk-other-p,0.6414,100
+UCI HAR,7,amccnn_full,C-walk-q1-p,0.6278,100
+UCI HAR,7,amccnn_full,C-walk-q2-p,0.668,100
+UCI HAR,19,amccnn_full,C-static,0.3988,100
+UCI HAR,19,amccnn_full,C-walk,0.5872,100
+UCI HAR,19,amccnn_full,C-walk-other,0.7798,100
+UCI HAR,19,amccnn_full,C-gal3,0.53467,100
+UCI HAR,19,amccnn_full,C-gal6,0.41917,100
+UCI HAR,19,amccnn_full,F-noise,0.4644,100
+UCI HAR,19,amccnn_full,F-drop,0.3664,100
+UCI HAR,19,amccnn_full,C-static-strat,0.4214,100
+UCI HAR,19,amccnn_full,C-gal3-strat,0.57067,100
+UCI HAR,19,amccnn_full,C-gal6-strat,0.409,100
+UCI HAR,19,amccnn_full,F-noise-strat,0.4696,100
+UCI HAR,19,amccnn_full,F-drop-strat,0.375,100
+UCI HAR,19,amccnn_full,C-walk-p,0.5896,100
+UCI HAR,19,amccnn_full,C-walk-other-p,0.649,100
+UCI HAR,19,amccnn_full,C-walk-q1-p,0.6324,100
+UCI HAR,19,amccnn_full,C-walk-q2-p,0.6732,100
+UCI HAR,4,amccnn_full,C-static,0.3748,100
+UCI HAR,4,amccnn_full,C-walk,0.594,100
+UCI HAR,4,amccnn_full,C-walk-other,0.7962,100
+UCI HAR,4,amccnn_full,C-gal3,0.70133,100
+UCI HAR,4,amccnn_full,C-gal6,0.41783,100
+UCI HAR,4,amccnn_full,F-noise,0.4718,100
+UCI HAR,4,amccnn_full,F-drop,0.3812,100
+UCI HAR,4,amccnn_full,C-static-strat,0.3924,100
+UCI HAR,4,amccnn_full,C-gal3-strat,0.705,100
+UCI HAR,4,amccnn_full,C-gal6-strat,0.41433,100
+UCI HAR,4,amccnn_full,F-noise-strat,0.4502,100
+UCI HAR,4,amccnn_full,F-drop-strat,0.3724,100
+UCI HAR,4,amccnn_full,C-walk-p,0.5946,100
+UCI HAR,4,amccnn_full,C-walk-other-p,0.656,100
+UCI HAR,4,amccnn_full,C-walk-q1-p,0.6406,100
+UCI HAR,4,amccnn_full,C-walk-q2-p,0.677,100
+UCI HAR,1,amccnn_full,C-static,0.404,100
+UCI HAR,1,amccnn_full,C-walk,0.5956,100
+UCI HAR,1,amccnn_full,C-walk-other,0.7678,100
+UCI HAR,1,amccnn_full,C-gal3,0.696,100
+UCI HAR,1,amccnn_full,C-gal6,0.41317,100
+UCI HAR,1,amccnn_full,F-noise,0.48,100
+UCI HAR,1,amccnn_full,F-drop,0.382,100
+UCI HAR,1,amccnn_full,C-static-strat,0.408,100
+UCI HAR,1,amccnn_full,C-gal3-strat,0.68333,100
+UCI HAR,1,amccnn_full,C-gal6-strat,0.4125,100
+UCI HAR,1,amccnn_full,F-noise-strat,0.4654,100
+UCI HAR,1,amccnn_full,F-drop-strat,0.3698,100
+UCI HAR,1,amccnn_full,C-walk-p,0.5868,100
+UCI HAR,1,amccnn_full,C-walk-other-p,0.645,100
+UCI HAR,1,amccnn_full,C-walk-q1-p,0.6288,100
+UCI HAR,1,amccnn_full,C-walk-q2-p,0.665,100
+UCI HAR,16,amccnn_full,C-static,0.3856,100
+UCI HAR,16,amccnn_full,C-walk-other,0.7872,100
+UCI HAR,16,amccnn_full,C-gal3,0.514,100
+UCI HAR,16,amccnn_full,C-gal6,0.416,100
+UCI HAR,16,amccnn_full,F-noise,0.429,100
+UCI HAR,16,amccnn_full,F-drop,0.3556,100
+UCI HAR,16,amccnn_full,C-static-strat,0.4102,100
+UCI HAR,16,amccnn_full,C-gal3-strat,0.486,100
+UCI HAR,16,amccnn_full,C-gal6-strat,0.41083,100
+UCI HAR,16,amccnn_full,F-noise-strat,0.4312,100
+UCI HAR,16,amccnn_full,F-drop-strat,0.3536,100
+UCI HAR,10,amccnn_full,V-eer,0.47105,20
+UCI HAR,10,amccnn_full,V-tar1,0.0,20
+UCI HAR,7,amccnn_full,V-eer,0.23959,20
+UCI HAR,7,amccnn_full,V-tar1,0.2526,20
+UCI HAR,19,amccnn_full,V-eer,0.33473,20
+UCI HAR,19,amccnn_full,V-tar1,0.09154,20
+UCI HAR,4,amccnn_full,V-eer,0.04522,20
+UCI HAR,4,amccnn_full,V-tar1,0.89295,20
+UCI HAR,1,amccnn_full,V-eer,0.07828,20
+UCI HAR,1,amccnn_full,V-tar1,0.29184,20
+UCI HAR,16,amccnn_full,V-eer,0.43336,20
+UCI HAR,16,amccnn_full,V-tar1,0.02297,20
+UCI HAR,10,amccnn_full,V-eer-strat,0.46604,20
+UCI HAR,10,amccnn_full,V-tar1-strat,0.0,20
+UCI HAR,7,amccnn_full,V-eer-strat,0.24791,20
+UCI HAR,7,amccnn_full,V-tar1-strat,0.23618,20
+UCI HAR,19,amccnn_full,V-eer-strat,0.29821,20
+UCI HAR,19,amccnn_full,V-tar1-strat,0.09365,20
+UCI HAR,4,amccnn_full,V-eer-strat,0.0382,20
+UCI HAR,4,amccnn_full,V-tar1-strat,0.90066,20
+UCI HAR,1,amccnn_full,V-eer-strat,0.08098,20
+UCI HAR,1,amccnn_full,V-tar1-strat,0.30567,20
+UCI HAR,16,amccnn_full,V-eer-strat,0.42952,20
+UCI HAR,16,amccnn_full,V-tar1-strat,0.01096,20
+UCI HAR,10,amccnn_full,_done,0.0,1
+UCI HAR,7,amccnn_full,_done,0.0,1
+UCI HAR,19,amccnn_full,_done,0.0,1
+UCI HAR,4,amccnn_full,_done,0.0,1
+UCI HAR,1,amccnn_full,_done,0.0,1
+UCI HAR,16,amccnn_full,_done,0.0,1
+UCI HAR,18,amccnn_full,B,1.0,100
+UCI HAR,18,amccnn_full,C,0.9968,100
+UCI HAR,18,amccnn_full,E,0.9742,100
+UCI HAR,18,amccnn_full,D-strat,0.7554,100
+UCI HAR,18,amccnn_full,F-strat,0.426,100
+UCI HAR,24,amccnn_full,B,1.0,100
+UCI HAR,24,amccnn_full,C,0.9996,100
+UCI HAR,24,amccnn_full,E,0.9716,100
+UCI HAR,24,amccnn_full,D-strat,0.8986,100
+UCI HAR,24,amccnn_full,F-strat,0.4856,100
+UCI HAR,13,amccnn_full,B,0.99978,100
+UCI HAR,13,amccnn_full,C,0.9944,100
+UCI HAR,13,amccnn_full,E,0.975,100
+UCI HAR,13,amccnn_full,D-strat,0.7628,100
+UCI HAR,13,amccnn_full,F-strat,0.45,100
+UCI HAR,12,amccnn_full,B,0.99144,100
+UCI HAR,12,amccnn_full,C,0.9904,100
+UCI HAR,12,amccnn_full,E,0.9712,100
+UCI HAR,12,amccnn_full,D-strat,0.8078,100
+UCI HAR,12,amccnn_full,F-strat,0.4424,100
+UCI HAR,15,amccnn_full,B,0.98522,100
+UCI HAR,15,amccnn_full,C,0.9954,100
+UCI HAR,15,amccnn_full,E,0.9704,100
+UCI HAR,15,amccnn_full,D-strat,0.912,100
+UCI HAR,15,amccnn_full,F-strat,0.4486,100
+UCI HAR,29,amccnn_full,B,1.0,100
+UCI HAR,29,amccnn_full,C,0.9972,100
+UCI HAR,29,amccnn_full,E,0.9728,100
+UCI HAR,29,amccnn_full,D-strat,0.9426,100
+UCI HAR,29,amccnn_full,F-strat,0.467,100
+UCI HAR,18,amccnn_full,C-static,0.2164,100
+UCI HAR,18,amccnn_full,C-walk,0.4068,100
+UCI HAR,18,amccnn_full,C-walk-other,0.7464,100
+UCI HAR,18,amccnn_full,C-gal3,0.40033,100
+UCI HAR,18,amccnn_full,C-gal6,0.42,100
+UCI HAR,18,amccnn_full,F-noise,0.4416,100
+UCI HAR,18,amccnn_full,F-drop,0.3228,100
+UCI HAR,18,amccnn_full,C-static-strat,0.252,100
+UCI HAR,18,amccnn_full,C-gal3-strat,0.38333,100
+UCI HAR,18,amccnn_full,C-gal6-strat,0.43033,100
+UCI HAR,18,amccnn_full,F-noise-strat,0.4288,100
+UCI HAR,18,amccnn_full,F-drop-strat,0.3242,100
+UCI HAR,18,amccnn_full,C-walk-p,0.4068,100
+UCI HAR,18,amccnn_full,C-walk-other-p,0.6734,100
+UCI HAR,18,amccnn_full,C-walk-q1-p,0.7062,100
+UCI HAR,18,amccnn_full,C-walk-q2-p,0.651,100
+UCI HAR,24,amccnn_full,C-static,0.2378,100
+UCI HAR,24,amccnn_full,C-walk,0.4066,100
+UCI HAR,24,amccnn_full,C-walk-other,0.7562,100
+UCI HAR,24,amccnn_full,C-gal3,0.654,100
+UCI HAR,24,amccnn_full,C-gal6,0.41983,100
+UCI HAR,24,amccnn_full,F-noise,0.488,100
+UCI HAR,24,amccnn_full,F-drop,0.3392,100
+UCI HAR,24,amccnn_full,C-static-strat,0.26,100
+UCI HAR,24,amccnn_full,C-gal3-strat,0.66567,100
+UCI HAR,24,amccnn_full,C-gal6-strat,0.414,100
+UCI HAR,24,amccnn_full,F-noise-strat,0.4812,100
+UCI HAR,24,amccnn_full,F-drop-strat,0.3334,100
+UCI HAR,24,amccnn_full,C-walk-p,0.4086,100
+UCI HAR,24,amccnn_full,C-walk-other-p,0.6746,100
+UCI HAR,24,amccnn_full,C-walk-q1-p,0.6948,100
+UCI HAR,24,amccnn_full,C-walk-q2-p,0.6506,100
+UCI HAR,13,amccnn_full,C-static,0.2186,100
+UCI HAR,13,amccnn_full,C-walk,0.4086,100
+UCI HAR,13,amccnn_full,C-walk-other,0.7494,100
+UCI HAR,13,amccnn_full,C-gal3,0.49,100
+UCI HAR,13,amccnn_full,C-gal6,0.42033,100
+UCI HAR,13,amccnn_full,F-noise,0.4456,100
+UCI HAR,13,amccnn_full,F-drop,0.322,100
+UCI HAR,13,amccnn_full,C-static-strat,0.2512,100
+UCI HAR,13,amccnn_full,C-gal3-strat,0.47633,100
+UCI HAR,13,amccnn_full,C-gal6-strat,0.41717,100
+UCI HAR,13,amccnn_full,F-noise-strat,0.4496,100
+UCI HAR,13,amccnn_full,F-drop-strat,0.3292,100
+UCI HAR,13,amccnn_full,C-walk-p,0.4054,100
+UCI HAR,13,amccnn_full,C-walk-other-p,0.6806,100
+UCI HAR,13,amccnn_full,C-walk-q1-p,0.6992,100
+UCI HAR,13,amccnn_full,C-walk-q2-p,0.6454,100
+UCI HAR,12,amccnn_full,C-static,0.2074,100
+UCI HAR,12,amccnn_full,C-walk-other,0.7398,100
+UCI HAR,12,amccnn_full,C-gal3,0.56433,100
+UCI HAR,12,amccnn_full,C-gal6,0.42417,100
+UCI HAR,12,amccnn_full,F-noise,0.4438,100
+UCI HAR,12,amccnn_full,F-drop,0.3246,100
+UCI HAR,12,amccnn_full,C-static-strat,0.2576,100
+UCI HAR,12,amccnn_full,C-gal3-strat,0.56533,100
+UCI HAR,12,amccnn_full,C-gal6-strat,0.42233,100
+UCI HAR,12,amccnn_full,F-noise-strat,0.4434,100
+UCI HAR,12,amccnn_full,F-drop-strat,0.3094,100
+UCI HAR,15,amccnn_full,C-static,0.2344,100
+UCI HAR,15,amccnn_full,C-walk,0.4084,100
+UCI HAR,15,amccnn_full,C-walk-other,0.731,100
+UCI HAR,15,amccnn_full,C-gal3,0.562,100
+UCI HAR,15,amccnn_full,C-gal6,0.422,100
+UCI HAR,15,amccnn_full,F-noise,0.4574,100
+UCI HAR,15,amccnn_full,F-drop,0.3082,100
+UCI HAR,15,amccnn_full,C-static-strat,0.2676,100
+UCI HAR,15,amccnn_full,C-gal3-strat,0.54833,100
+UCI HAR,15,amccnn_full,C-gal6-strat,0.4205,100
+UCI HAR,15,amccnn_full,F-noise-strat,0.452,100
+UCI HAR,15,amccnn_full,F-drop-strat,0.3132,100
+UCI HAR,15,amccnn_full,C-walk-p,0.4074,100
+UCI HAR,15,amccnn_full,C-walk-other-p,0.6806,100
+UCI HAR,15,amccnn_full,C-walk-q1-p,0.698,100
+UCI HAR,15,amccnn_full,C-walk-q2-p,0.6416,100
+UCI HAR,29,amccnn_full,C-static,0.235,100
+UCI HAR,29,amccnn_full,C-walk,0.4094,100
+UCI HAR,29,amccnn_full,C-walk-other,0.768,100
+UCI HAR,29,amccnn_full,C-gal3,0.64033,100
+UCI HAR,29,amccnn_full,C-gal6,0.42117,100
+UCI HAR,29,amccnn_full,F-noise,0.4796,100
+UCI HAR,29,amccnn_full,F-drop,0.346,100
+UCI HAR,29,amccnn_full,C-static-strat,0.265,100
+UCI HAR,29,amccnn_full,C-gal3-strat,0.632,100
+UCI HAR,29,amccnn_full,C-gal6-strat,0.41933,100
+UCI HAR,29,amccnn_full,F-noise-strat,0.4704,100
+UCI HAR,29,amccnn_full,F-drop-strat,0.3406,100
+UCI HAR,29,amccnn_full,C-walk-p,0.4066,100
+UCI HAR,29,amccnn_full,C-walk-other-p,0.6784,100
+UCI HAR,29,amccnn_full,C-walk-q1-p,0.6944,100
+UCI HAR,29,amccnn_full,C-walk-q2-p,0.6594,100
+UCI HAR,18,amccnn_full,V-eer,0.58094,20
+UCI HAR,18,amccnn_full,V-tar1,0.0119,20
+UCI HAR,24,amccnn_full,V-eer,0.01352,20
+UCI HAR,24,amccnn_full,V-tar1,0.97588,20
+UCI HAR,13,amccnn_full,V-eer,0.5576,20
+UCI HAR,13,amccnn_full,V-tar1,0.09937,20
+UCI HAR,12,amccnn_full,V-eer,0.63375,20
+UCI HAR,12,amccnn_full,V-tar1,0.05479,20
+UCI HAR,15,amccnn_full,V-eer,0.21238,20
+UCI HAR,15,amccnn_full,V-tar1,0.0,20
+UCI HAR,29,amccnn_full,V-eer,0.01713,20
+UCI HAR,29,amccnn_full,V-tar1,0.96486,20
+UCI HAR,18,amccnn_full,V-eer-strat,0.58038,20
+UCI HAR,18,amccnn_full,V-tar1-strat,0.0,20
+UCI HAR,24,amccnn_full,V-eer-strat,0.0137,20
+UCI HAR,24,amccnn_full,V-tar1-strat,0.9744,20
+UCI HAR,13,amccnn_full,V-eer-strat,0.56094,20
+UCI HAR,13,amccnn_full,V-tar1-strat,0.08974,20
+UCI HAR,12,amccnn_full,V-eer-strat,0.64407,20
+UCI HAR,12,amccnn_full,V-tar1-strat,0.02817,20
+UCI HAR,15,amccnn_full,V-eer-strat,0.20698,20
+UCI HAR,15,amccnn_full,V-tar1-strat,0.0,20
+UCI HAR,29,amccnn_full,V-eer-strat,0.01681,20
+UCI HAR,29,amccnn_full,V-tar1-strat,0.96918,20
+UCI HAR,18,amccnn_full,_done,0.0,1
+UCI HAR,24,amccnn_full,_done,0.0,1
+UCI HAR,13,amccnn_full,_done,0.0,1
+UCI HAR,12,amccnn_full,_done,0.0,1
+UCI HAR,15,amccnn_full,_done,0.0,1
+UCI HAR,29,amccnn_full,_done,0.0,1
+UCI HAR,3,amccnn_full,B,0.994,100
+UCI HAR,3,amccnn_full,C,0.9972,100
+UCI HAR,3,amccnn_full,E,0.9722,100
+UCI HAR,3,amccnn_full,D-strat,0.8872,100
+UCI HAR,3,amccnn_full,F-strat,0.8412,100
+UCI HAR,5,amccnn_full,B,0.88522,100
+UCI HAR,5,amccnn_full,C,0.9996,100
+UCI HAR,5,amccnn_full,E,0.9734,100
+UCI HAR,5,amccnn_full,D-strat,0.8742,100
+UCI HAR,5,amccnn_full,F-strat,0.8288,100
+UCI HAR,28,amccnn_full,B,0.89967,100
+UCI HAR,28,amccnn_full,C,0.9972,100
+UCI HAR,28,amccnn_full,E,0.976,100
+UCI HAR,28,amccnn_full,D-strat,0.9368,100
+UCI HAR,28,amccnn_full,F-strat,0.8426,100
+UCI HAR,2,amccnn_full,B,0.96622,100
+UCI HAR,2,amccnn_full,C,0.9974,100
+UCI HAR,2,amccnn_full,E,0.9746,100
+UCI HAR,2,amccnn_full,D-strat,0.9182,100
+UCI HAR,2,amccnn_full,F-strat,0.8626,100
+UCI HAR,14,amccnn_full,B,0.95933,100
+UCI HAR,14,amccnn_full,C,0.9972,100
+UCI HAR,14,amccnn_full,E,0.9768,100
+UCI HAR,14,amccnn_full,D-strat,0.9198,100
+UCI HAR,14,amccnn_full,F-strat,0.8374,100
+UCI HAR,9,amccnn_full,B,0.87844,100
+UCI HAR,9,amccnn_full,C,0.9952,100
+UCI HAR,9,amccnn_full,E,0.9746,100
+UCI HAR,9,amccnn_full,D-strat,0.8176,100
+UCI HAR,9,amccnn_full,F-strat,0.823,100
+UCI HAR,3,amccnn_full,C-static,0.5674,100
+UCI HAR,3,amccnn_full,C-walk,0.8054,100
+UCI HAR,3,amccnn_full,C-walk-other,0.767,100
+UCI HAR,3,amccnn_full,C-gal3,0.926,100
+UCI HAR,3,amccnn_full,C-gal6,0.81867,100
+UCI HAR,3,amccnn_full,F-noise,0.8356,100
+UCI HAR,3,amccnn_full,F-drop,0.471,100
+UCI HAR,3,amccnn_full,C-static-strat,0.5856,100
+UCI HAR,3,amccnn_full,C-gal3-strat,0.926,100
+UCI HAR,3,amccnn_full,C-gal6-strat,0.82367,100
+UCI HAR,3,amccnn_full,F-noise-strat,0.8354,100
+UCI HAR,3,amccnn_full,F-drop-strat,0.4884,100
+UCI HAR,3,amccnn_full,C-walk-p,0.7978,100
+UCI HAR,3,amccnn_full,C-walk-other-p,0.6772,100
+UCI HAR,3,amccnn_full,C-walk-q1-p,0.5852,100
+UCI HAR,3,amccnn_full,C-walk-q2-p,0.794,100
+UCI HAR,5,amccnn_full,C-static,0.583,100
+UCI HAR,5,amccnn_full,C-walk,0.7772,100
+UCI HAR,5,amccnn_full,C-walk-other,0.7538,100
+UCI HAR,5,amccnn_full,C-gal3,0.86667,100
+UCI HAR,5,amccnn_full,C-gal6,0.83033,100
+UCI HAR,5,amccnn_full,F-noise,0.807,100
+UCI HAR,5,amccnn_full,F-drop,0.4604,100
+UCI HAR,5,amccnn_full,C-static-strat,0.5938,100
+UCI HAR,5,amccnn_full,C-gal3-strat,0.88167,100
+UCI HAR,5,amccnn_full,C-gal6-strat,0.8275,100
+UCI HAR,5,amccnn_full,F-noise-strat,0.8208,100
+UCI HAR,5,amccnn_full,F-drop-strat,0.471,100
+UCI HAR,5,amccnn_full,C-walk-p,0.7728,100
+UCI HAR,5,amccnn_full,C-walk-other-p,0.6628,100
+UCI HAR,5,amccnn_full,C-walk-q1-p,0.5584,100
+UCI HAR,5,amccnn_full,C-walk-q2-p,0.77,100
+UCI HAR,28,amccnn_full,C-static,0.588,100
+UCI HAR,28,amccnn_full,C-walk,0.8026,100
+UCI HAR,28,amccnn_full,C-walk-other,0.7774,100
+UCI HAR,28,amccnn_full,C-gal3,0.92,100
+UCI HAR,28,amccnn_full,C-gal6,0.81183,100
+UCI HAR,28,amccnn_full,F-noise,0.823,100
+UCI HAR,28,amccnn_full,F-drop,0.4652,100
+UCI HAR,28,amccnn_full,C-static-strat,0.608,100
+UCI HAR,28,amccnn_full,C-gal3-strat,0.90933,100
+UCI HAR,28,amccnn_full,C-gal6-strat,0.82233,100
+UCI HAR,28,amccnn_full,F-noise-strat,0.8354,100
+UCI HAR,28,amccnn_full,F-drop-strat,0.4762,100
+UCI HAR,28,amccnn_full,C-walk-p,0.831,100
+UCI HAR,28,amccnn_full,C-walk-other-p,0.705,100
+UCI HAR,28,amccnn_full,C-walk-q1-p,0.6202,100
+UCI HAR,28,amccnn_full,C-walk-q2-p,0.8168,100
+UCI HAR,2,amccnn_full,C-static,0.5794,100
+UCI HAR,2,amccnn_full,C-walk,0.83,100
+UCI HAR,2,amccnn_full,C-walk-other,0.7714,100
+UCI HAR,2,amccnn_full,C-gal3,0.95333,100
+UCI HAR,2,amccnn_full,C-gal6,0.81633,100
+UCI HAR,2,amccnn_full,F-noise,0.8434,100
+UCI HAR,2,amccnn_full,F-drop,0.4708,100
+UCI HAR,2,amccnn_full,C-static-strat,0.6018,100
+UCI HAR,2,amccnn_full,C-gal3-strat,0.947,100
+UCI HAR,2,amccnn_full,C-gal6-strat,0.82533,100
+UCI HAR,2,amccnn_full,F-noise-strat,0.8532,100
+UCI HAR,2,amccnn_full,F-drop-strat,0.4776,100
+UCI HAR,2,amccnn_full,C-walk-p,0.8198,100
+UCI HAR,2,amccnn_full,C-walk-other-p,0.6908,100
+UCI HAR,2,amccnn_full,C-walk-q1-p,0.6102,100
+UCI HAR,2,amccnn_full,C-walk-q2-p,0.7918,100
+UCI HAR,14,amccnn_full,C-static,0.5654,100
+UCI HAR,14,amccnn_full,C-walk,0.7984,100
+UCI HAR,14,amccnn_full,C-walk-other,0.7646,100
+UCI HAR,14,amccnn_full,C-gal3,0.92233,100
+UCI HAR,14,amccnn_full,C-gal6,0.82617,100
+UCI HAR,14,amccnn_full,F-noise,0.8358,100
+UCI HAR,14,amccnn_full,F-drop,0.475,100
+UCI HAR,14,amccnn_full,C-static-strat,0.5834,100
+UCI HAR,14,amccnn_full,C-gal3-strat,0.91633,100
+UCI HAR,14,amccnn_full,C-gal6-strat,0.83817,100
+UCI HAR,14,amccnn_full,F-noise-strat,0.8282,100
+UCI HAR,14,amccnn_full,F-drop-strat,0.486,100
+UCI HAR,14,amccnn_full,C-walk-p,0.8024,100
+UCI HAR,14,amccnn_full,C-walk-other-p,0.7004,100
+UCI HAR,14,amccnn_full,C-walk-q1-p,0.6034,100
+UCI HAR,14,amccnn_full,C-walk-q2-p,0.7996,100
+UCI HAR,9,amccnn_full,C-static,0.5524,100
+UCI HAR,9,amccnn_full,C-walk,0.759,100
+UCI HAR,9,amccnn_full,C-walk-other,0.766,100
+UCI HAR,9,amccnn_full,C-gal3,0.85433,100
+UCI HAR,9,amccnn_full,C-gal6,0.823,100
+UCI HAR,9,amccnn_full,F-noise,0.7972,100
+UCI HAR,9,amccnn_full,F-drop,0.4658,100
+UCI HAR,9,amccnn_full,C-static-strat,0.5688,100
+UCI HAR,9,amccnn_full,C-gal3-strat,0.84833,100
+UCI HAR,9,amccnn_full,C-gal6-strat,0.818,100
+UCI HAR,9,amccnn_full,F-noise-strat,0.8136,100
+UCI HAR,9,amccnn_full,F-drop-strat,0.4726,100
+UCI HAR,9,amccnn_full,C-walk-p,0.7518,100
+UCI HAR,9,amccnn_full,C-walk-other-p,0.6622,100
+UCI HAR,9,amccnn_full,C-walk-q1-p,0.5692,100
+UCI HAR,9,amccnn_full,C-walk-q2-p,0.7666,100
+UCI HAR,3,amccnn_full,V-eer,0.0763,20
+UCI HAR,3,amccnn_full,V-tar1,0.76037,20
+UCI HAR,5,amccnn_full,V-eer,0.11094,20
+UCI HAR,5,amccnn_full,V-tar1,0.13716,20
+UCI HAR,28,amccnn_full,V-eer,0.13054,20
+UCI HAR,28,amccnn_full,V-tar1,0.59333,20
+UCI HAR,2,amccnn_full,V-eer,0.16806,20
+UCI HAR,2,amccnn_full,V-tar1,0.03947,20
+UCI HAR,14,amccnn_full,V-eer,0.02749,20
+UCI HAR,14,amccnn_full,V-tar1,0.83077,20
+UCI HAR,9,amccnn_full,V-eer,0.30135,20
+UCI HAR,9,amccnn_full,V-tar1,0.0,20
+UCI HAR,3,amccnn_full,V-eer-strat,0.07845,20
+UCI HAR,3,amccnn_full,V-tar1-strat,0.75679,20
+UCI HAR,5,amccnn_full,V-eer-strat,0.10042,20
+UCI HAR,5,amccnn_full,V-tar1-strat,0.17534,20
+UCI HAR,28,amccnn_full,V-eer-strat,0.13039,20
+UCI HAR,28,amccnn_full,V-tar1-strat,0.61301,20
+UCI HAR,2,amccnn_full,V-eer-strat,0.19878,20
+UCI HAR,2,amccnn_full,V-tar1-strat,0.04467,20
+UCI HAR,14,amccnn_full,V-eer-strat,0.03197,20
+UCI HAR,14,amccnn_full,V-tar1-strat,0.82597,20
+UCI HAR,9,amccnn_full,V-eer-strat,0.29762,20
+UCI HAR,9,amccnn_full,V-tar1-strat,0.00217,20
+UCI HAR,3,amccnn_full,_done,0.0,1
+UCI HAR,5,amccnn_full,_done,0.0,1
+UCI HAR,28,amccnn_full,_done,0.0,1
+UCI HAR,2,amccnn_full,_done,0.0,1
+UCI HAR,14,amccnn_full,_done,0.0,1
+UCI HAR,9,amccnn_full,_done,0.0,1
+WISDM,28,amccnn_full,B,0.99444,100
+WISDM,28,amccnn_full,C,0.9914,100
+WISDM,28,amccnn_full,E,0.8992,100
+WISDM,28,amccnn_full,D-strat,0.988,100
+WISDM,28,amccnn_full,F-strat,0.8376,100
+WISDM,19,amccnn_full,B,0.87667,100
+WISDM,19,amccnn_full,C,0.9808,100
+WISDM,19,amccnn_full,E,0.8976,100
+WISDM,19,amccnn_full,D-strat,0.982,100
+WISDM,19,amccnn_full,F-strat,0.8466,100
+WISDM,27,amccnn_full,B,0.89783,100
+WISDM,27,amccnn_full,C,0.9792,100
+WISDM,27,amccnn_full,E,0.899,100
+WISDM,27,amccnn_full,D-strat,0.9732,100
+WISDM,27,amccnn_full,F-strat,0.8208,100
+WISDM,6,amccnn_full,B,0.995,100
+WISDM,6,amccnn_full,C,0.9766,100
+WISDM,6,amccnn_full,E,0.8914,100
+WISDM,6,amccnn_full,D-strat,0.9726,100
+WISDM,6,amccnn_full,F-strat,0.8294,100
+WISDM,5,amccnn_full,B,0.9785,100
+WISDM,5,amccnn_full,C,0.9874,100
+WISDM,5,amccnn_full,E,0.9078,100
+WISDM,5,amccnn_full,D-strat,0.9832,100
+WISDM,5,amccnn_full,F-strat,0.8482,100
+WISDM,24,amccnn_full,B,0.82183,100
+WISDM,24,amccnn_full,C,0.9896,100
+WISDM,24,amccnn_full,E,0.9062,100
+WISDM,24,amccnn_full,D-strat,0.9884,100
+WISDM,24,amccnn_full,F-strat,0.8448,100
+WISDM,36,amccnn_full,B,0.9415,100
+WISDM,36,amccnn_full,C,0.9876,100
+WISDM,36,amccnn_full,E,0.9062,100
+WISDM,36,amccnn_full,D-strat,0.9884,100
+WISDM,36,amccnn_full,F-strat,0.8586,100
+WISDM,8,amccnn_full,B,0.99587,100
+WISDM,8,amccnn_full,C,0.9842,100
+WISDM,8,amccnn_full,E,0.9004,100
+WISDM,8,amccnn_full,D-strat,0.9658,100
+WISDM,8,amccnn_full,F-strat,0.8278,100
+WISDM,28,amccnn_full,C-walk,0.896,100
+WISDM,28,amccnn_full,C-walk-other,0.5228,100
+WISDM,28,amccnn_full,C-gal3,0.759,100
+WISDM,28,amccnn_full,C-gal6,0.5785,100
+WISDM,28,amccnn_full,F-noise,0.6092,100
+WISDM,28,amccnn_full,F-drop,0.283,100
+WISDM,28,amccnn_full,C-gal3-strat,0.91,100
+WISDM,28,amccnn_full,C-gal6-strat,0.82767,100
+WISDM,28,amccnn_full,F-noise-strat,0.8094,100
+WISDM,28,amccnn_full,F-drop-strat,0.3438,100
+WISDM,28,amccnn_full,C-walk-p,0.9188,100
+WISDM,28,amccnn_full,C-walk-other-p,0.515,100
+WISDM,28,amccnn_full,C-walk-q2-p,0.4794,100
+WISDM,28,amccnn_full,C-walk-q3-p,0.4832,100
+WISDM,19,amccnn_full,C-walk,0.9058,100
+WISDM,19,amccnn_full,C-walk-other,0.5662,100
+WISDM,19,amccnn_full,C-gal3,0.75133,100
+WISDM,19,amccnn_full,C-gal6,0.58767,100
+WISDM,19,amccnn_full,F-noise,0.6076,100
+WISDM,19,amccnn_full,F-drop,0.2954,100
+WISDM,19,amccnn_full,C-static-strat,0.8902,100
+WISDM,19,amccnn_full,C-gal3-strat,0.88033,100
+WISDM,19,amccnn_full,C-gal6-strat,0.821,100
+WISDM,19,amccnn_full,F-noise-strat,0.8288,100
+WISDM,19,amccnn_full,F-drop-strat,0.3714,100
+WISDM,19,amccnn_full,C-walk-p,0.8898,100
+WISDM,19,amccnn_full,C-walk-other-p,0.562,100
+WISDM,19,amccnn_full,C-walk-q1-p,0.515,100
+WISDM,19,amccnn_full,C-walk-q2-p,0.6086,100
+WISDM,19,amccnn_full,C-walk-q3-p,0.446,100
+WISDM,27,amccnn_full,C-walk,0.8584,100
+WISDM,27,amccnn_full,C-walk-other,0.5036,100
+WISDM,27,amccnn_full,C-gal3,0.747,100
+WISDM,27,amccnn_full,C-gal6,0.58017,100
+WISDM,27,amccnn_full,F-noise,0.5902,100
+WISDM,27,amccnn_full,F-drop,0.2874,100
+WISDM,27,amccnn_full,C-static-strat,0.9042,100
+WISDM,27,amccnn_full,C-gal3-strat,0.85933,100
+WISDM,27,amccnn_full,C-gal6-strat,0.81767,100
+WISDM,27,amccnn_full,F-noise-strat,0.7984,100
+WISDM,27,amccnn_full,F-drop-strat,0.3624,100
+WISDM,27,amccnn_full,C-walk-p,0.847,100
+WISDM,27,amccnn_full,C-walk-other-p,0.5214,100
+WISDM,27,amccnn_full,C-walk-q1-p,0.4944,100
+WISDM,27,amccnn_full,C-walk-q2-p,0.5486,100
+WISDM,27,amccnn_full,C-walk-q3-p,0.4688,100
+WISDM,6,amccnn_full,C-walk,0.9028,100
+WISDM,6,amccnn_full,C-walk-other,0.526,100
+WISDM,6,amccnn_full,C-gal3,0.72333,100
+WISDM,6,amccnn_full,C-gal6,0.58817,100
+WISDM,6,amccnn_full,F-noise,0.6104,100
+WISDM,6,amccnn_full,F-drop,0.2822,100
+WISDM,6,amccnn_full,C-static-strat,0.8962,100
+WISDM,6,amccnn_full,C-gal3-strat,0.84867,100
+WISDM,6,amccnn_full,C-gal6-strat,0.8065,100
+WISDM,6,amccnn_full,F-noise-strat,0.8024,100
+WISDM,6,amccnn_full,F-drop-strat,0.361,100
+WISDM,6,amccnn_full,C-walk-p,0.9074,100
+WISDM,6,amccnn_full,C-walk-other-p,0.541,100
+WISDM,6,amccnn_full,C-walk-q1-p,0.5214,100
+WISDM,6,amccnn_full,C-walk-q2-p,0.5642,100
+WISDM,6,amccnn_full,C-walk-q3-p,0.4754,100
+WISDM,5,amccnn_full,C-walk,0.9096,100
+WISDM,5,amccnn_full,C-walk-other,0.5288,100
+WISDM,5,amccnn_full,C-gal3,0.76967,100
+WISDM,5,amccnn_full,C-gal6,0.5665,100
+WISDM,5,amccnn_full,F-noise,0.6136,100
+WISDM,5,amccnn_full,F-drop,0.2996,100
+WISDM,5,amccnn_full,C-static-strat,0.901,100
+WISDM,5,amccnn_full,C-gal3-strat,0.91467,100
+WISDM,5,amccnn_full,C-gal6-strat,0.83133,100
+WISDM,5,amccnn_full,F-noise-strat,0.8232,100
+WISDM,5,amccnn_full,F-drop-strat,0.364,100
+WISDM,5,amccnn_full,C-walk-p,0.8824,100
+WISDM,5,amccnn_full,C-walk-other-p,0.5598,100
+WISDM,5,amccnn_full,C-walk-q1-p,0.5622,100
+WISDM,5,amccnn_full,C-walk-q2-p,0.598,100
+WISDM,5,amccnn_full,C-walk-q3-p,0.4898,100
+WISDM,24,amccnn_full,C-walk,0.9024,100
+WISDM,24,amccnn_full,C-walk-other,0.5534,100
+WISDM,24,amccnn_full,C-gal3,0.77567,100
+WISDM,24,amccnn_full,C-gal6,0.58467,100
+WISDM,24,amccnn_full,F-noise,0.657,100
+WISDM,24,amccnn_full,F-drop,0.3084,100
+WISDM,24,amccnn_full,C-gal3-strat,0.88033,100
+WISDM,24,amccnn_full,C-gal6-strat,0.82667,100
+WISDM,24,amccnn_full,F-noise-strat,0.819,100
+WISDM,24,amccnn_full,F-drop-strat,0.3672,100
+WISDM,24,amccnn_full,C-walk-p,0.8874,100
+WISDM,24,amccnn_full,C-walk-other-p,0.5562,100
+WISDM,24,amccnn_full,C-walk-q1-p,0.5174,100
+WISDM,24,amccnn_full,C-walk-q2-p,0.5808,100
+WISDM,24,amccnn_full,C-walk-q3-p,0.4722,100
+WISDM,36,amccnn_full,C-walk,0.9028,100
+WISDM,36,amccnn_full,C-walk-other,0.5216,100
+WISDM,36,amccnn_full,C-gal3,0.774,100
+WISDM,36,amccnn_full,C-gal6,0.56733,100
+WISDM,36,amccnn_full,F-noise,0.6036,100
+WISDM,36,amccnn_full,F-drop,0.2756,100
+WISDM,36,amccnn_full,C-static-strat,0.8938,100
+WISDM,36,amccnn_full,C-gal3-strat,0.93133,100
+WISDM,36,amccnn_full,C-gal6-strat,0.82783,100
+WISDM,36,amccnn_full,F-noise-strat,0.8308,100
+WISDM,36,amccnn_full,F-drop-strat,0.3592,100
+WISDM,36,amccnn_full,C-walk-p,0.8926,100
+WISDM,36,amccnn_full,C-walk-other-p,0.5514,100
+WISDM,36,amccnn_full,C-walk-q1-p,0.5346,100
+WISDM,36,amccnn_full,C-walk-q2-p,0.5982,100
+WISDM,36,amccnn_full,C-walk-q3-p,0.4836,100
+WISDM,8,amccnn_full,C-walk,0.8862,100
+WISDM,8,amccnn_full,C-walk-other,0.515,100
+WISDM,8,amccnn_full,C-gal3,0.713,100
+WISDM,8,amccnn_full,C-gal6,0.5645,100
+WISDM,8,amccnn_full,F-noise,0.5756,100
+WISDM,8,amccnn_full,F-drop,0.2866,100
+WISDM,8,amccnn_full,C-static-strat,0.8942,100
+WISDM,8,amccnn_full,C-gal3-strat,0.84533,100
+WISDM,8,amccnn_full,C-gal6-strat,0.80933,100
+WISDM,8,amccnn_full,F-noise-strat,0.7996,100
+WISDM,8,amccnn_full,F-drop-strat,0.353,100
+WISDM,8,amccnn_full,C-walk-p,0.8812,100
+WISDM,8,amccnn_full,C-walk-other-p,0.5542,100
+WISDM,8,amccnn_full,C-walk-q1-p,0.5296,100
+WISDM,8,amccnn_full,C-walk-q2-p,0.6268,100
+WISDM,8,amccnn_full,C-walk-q3-p,0.4286,100
+WISDM,28,amccnn_full,V-eer,0.14178,20
+WISDM,28,amccnn_full,V-tar1,0.55,20
+WISDM,19,amccnn_full,V-eer,0.14975,20
+WISDM,19,amccnn_full,V-tar1,0.38678,20
+WISDM,27,amccnn_full,V-eer,0.42083,20
+WISDM,27,amccnn_full,V-tar1,0.00625,20
+WISDM,6,amccnn_full,V-eer,0.46388,20
+WISDM,6,amccnn_full,V-tar1,0.00714,20
+WISDM,5,amccnn_full,V-eer,0.21121,20
+WISDM,5,amccnn_full,V-tar1,0.01701,20
+WISDM,24,amccnn_full,V-eer,0.22769,20
+WISDM,24,amccnn_full,V-tar1,0.59545,20
+WISDM,36,amccnn_full,V-eer,0.17133,20
+WISDM,36,amccnn_full,V-tar1,0.14556,20
+WISDM,8,amccnn_full,V-eer,0.30312,20
+WISDM,8,amccnn_full,V-tar1,0.04706,20
+WISDM,28,amccnn_full,V-eer-strat,0.09363,20
+WISDM,28,amccnn_full,V-tar1-strat,0.60757,20
+WISDM,19,amccnn_full,V-eer-strat,0.10216,20
+WISDM,19,amccnn_full,V-tar1-strat,0.52404,20
+WISDM,27,amccnn_full,V-eer-strat,0.2872,20
+WISDM,27,amccnn_full,V-tar1-strat,0.11904,20
+WISDM,6,amccnn_full,V-eer-strat,0.2504,20
+WISDM,6,amccnn_full,V-tar1-strat,0.32139,20
+WISDM,5,amccnn_full,V-eer-strat,0.1504,20
+WISDM,5,amccnn_full,V-tar1-strat,0.30208,20
+WISDM,24,amccnn_full,V-eer-strat,0.12395,20
+WISDM,24,amccnn_full,V-tar1-strat,0.52418,20
+WISDM,36,amccnn_full,V-eer-strat,0.1563,20
+WISDM,36,amccnn_full,V-tar1-strat,0.43373,20
+WISDM,8,amccnn_full,V-eer-strat,0.11475,20
+WISDM,8,amccnn_full,V-tar1-strat,0.22695,20
+WISDM,28,amccnn_full,_done,0.0,1
+WISDM,19,amccnn_full,_done,0.0,1
+WISDM,27,amccnn_full,_done,0.0,1
+WISDM,6,amccnn_full,_done,0.0,1
+WISDM,5,amccnn_full,_done,0.0,1
+WISDM,24,amccnn_full,_done,0.0,1
+WISDM,36,amccnn_full,_done,0.0,1
+WISDM,8,amccnn_full,_done,0.0,1
+WISDM,26,amccnn_full,B,1.0,100
+WISDM,26,amccnn_full,C,0.9888,100
+WISDM,26,amccnn_full,E,0.9424,100
+WISDM,26,amccnn_full,D-strat,0.9888,100
+WISDM,26,amccnn_full,F-strat,0.8164,100
+WISDM,33,amccnn_full,B,0.96017,100
+WISDM,33,amccnn_full,C,0.9846,100
+WISDM,33,amccnn_full,E,0.937,100
+WISDM,33,amccnn_full,D-strat,0.9712,100
+WISDM,33,amccnn_full,F-strat,0.8232,100
+WISDM,11,amccnn_full,B,0.91044,100
+WISDM,11,amccnn_full,C,0.9768,100
+WISDM,11,amccnn_full,E,0.941,100
+WISDM,11,amccnn_full,D-strat,0.9626,100
+WISDM,11,amccnn_full,F-strat,0.8338,100
+WISDM,23,amccnn_full,B,0.99756,100
+WISDM,23,amccnn_full,C,0.9904,100
+WISDM,23,amccnn_full,E,0.9486,100
+WISDM,23,amccnn_full,D-strat,0.9868,100
+WISDM,23,amccnn_full,F-strat,0.8218,100
+WISDM,21,amccnn_full,B,0.92013,100
+WISDM,21,amccnn_full,C,0.985,100
+WISDM,21,amccnn_full,E,0.9376,100
+WISDM,21,amccnn_full,D-strat,0.982,100
+WISDM,21,amccnn_full,F-strat,0.8276,100
+WISDM,34,amccnn_full,B,0.99733,100
+WISDM,34,amccnn_full,C,0.9816,100
+WISDM,34,amccnn_full,E,0.9378,100
+WISDM,34,amccnn_full,D-strat,0.9396,100
+WISDM,34,amccnn_full,F-strat,0.785,100
+WISDM,17,amccnn_full,B,0.73333,100
+WISDM,17,amccnn_full,C,0.9884,100
+WISDM,17,amccnn_full,E,0.94,100
+WISDM,17,amccnn_full,D-strat,0.9782,100
+WISDM,17,amccnn_full,F-strat,0.8258,100
+WISDM,26,amccnn_full,C-walk,0.7762,100
+WISDM,26,amccnn_full,C-walk-other,0.5078,100
+WISDM,26,amccnn_full,C-gal3,0.76033,100
+WISDM,26,amccnn_full,C-gal6,0.63667,100
+WISDM,26,amccnn_full,F-noise,0.6612,100
+WISDM,26,amccnn_full,F-drop,0.278,100
+WISDM,26,amccnn_full,C-gal3-strat,0.90367,100
+WISDM,26,amccnn_full,C-gal6-strat,0.79683,100
+WISDM,26,amccnn_full,F-noise-strat,0.7928,100
+WISDM,26,amccnn_full,F-drop-strat,0.2876,100
+WISDM,26,amccnn_full,C-walk-p,0.7594,100
+WISDM,26,amccnn_full,C-walk-other-p,0.5104,100
+WISDM,26,amccnn_full,C-walk-q1-p,0.365,100
+WISDM,26,amccnn_full,C-walk-q2-p,0.653,100
+WISDM,26,amccnn_full,C-walk-q3-p,0.4904,100
+WISDM,33,amccnn_full,C-walk,0.7412,100
+WISDM,33,amccnn_full,C-walk-other,0.4906,100
+WISDM,33,amccnn_full,C-gal3,0.72167,100
+WISDM,33,amccnn_full,C-gal6,0.62383,100
+WISDM,33,amccnn_full,F-noise,0.6288,100
+WISDM,33,amccnn_full,F-drop,0.2666,100
+WISDM,33,amccnn_full,C-gal3-strat,0.88333,100
+WISDM,33,amccnn_full,C-gal6-strat,0.7965,100
+WISDM,33,amccnn_full,F-noise-strat,0.7994,100
+WISDM,33,amccnn_full,F-drop-strat,0.2962,100
+WISDM,33,amccnn_full,C-walk-p,0.7554,100
+WISDM,33,amccnn_full,C-walk-other-p,0.4662,100
+WISDM,33,amccnn_full,C-walk-q1-p,0.321,100
+WISDM,33,amccnn_full,C-walk-q2-p,0.5832,100
+WISDM,33,amccnn_full,C-walk-q3-p,0.4594,100
+WISDM,11,amccnn_full,C-walk,0.7326,100
+WISDM,11,amccnn_full,C-walk-other,0.4914,100
+WISDM,11,amccnn_full,C-gal3,0.61433,100
+WISDM,11,amccnn_full,C-gal6,0.61067,100
+WISDM,11,amccnn_full,F-noise,0.6196,100
+WISDM,11,amccnn_full,F-drop,0.2718,100
+WISDM,11,amccnn_full,C-gal3-strat,0.892,100
+WISDM,11,amccnn_full,C-gal6-strat,0.79117,100
+WISDM,11,amccnn_full,F-noise-strat,0.803,100
+WISDM,11,amccnn_full,F-drop-strat,0.2856,100
+WISDM,11,amccnn_full,C-walk-p,0.7206,100
+WISDM,11,amccnn_full,C-walk-other-p,0.4602,100
+WISDM,11,amccnn_full,C-walk-q1-p,0.3268,100
+WISDM,11,amccnn_full,C-walk-q2-p,0.5926,100
+WISDM,11,amccnn_full,C-walk-q3-p,0.4602,100
+WISDM,23,amccnn_full,C-walk,0.7512,100
+WISDM,23,amccnn_full,C-walk-other,0.5254,100
+WISDM,23,amccnn_full,C-gal3,0.76133,100
+WISDM,23,amccnn_full,C-gal6,0.6375,100
+WISDM,23,amccnn_full,F-noise,0.6454,100
+WISDM,23,amccnn_full,F-drop,0.2866,100
+WISDM,23,amccnn_full,C-gal3-strat,0.882,100
+WISDM,23,amccnn_full,C-gal6-strat,0.80167,100
+WISDM,23,amccnn_full,F-noise-strat,0.8018,100
+WISDM,23,amccnn_full,F-drop-strat,0.2892,100
+WISDM,23,amccnn_full,C-walk-p,0.7544,100
+WISDM,23,amccnn_full,C-walk-other-p,0.5224,100
+WISDM,23,amccnn_full,C-walk-q1-p,0.3888,100
+WISDM,23,amccnn_full,C-walk-q2-p,0.6084,100
+WISDM,23,amccnn_full,C-walk-q3-p,0.4942,100
+WISDM,21,amccnn_full,C-walk,0.7576,100
+WISDM,21,amccnn_full,C-walk-other,0.4964,100
+WISDM,21,amccnn_full,C-gal3,0.77867,100
+WISDM,21,amccnn_full,C-gal6,0.62217,100
+WISDM,21,amccnn_full,F-noise,0.6626,100
+WISDM,21,amccnn_full,F-drop,0.282,100
+WISDM,21,amccnn_full,C-gal3-strat,0.92367,100
+WISDM,21,amccnn_full,C-gal6-strat,0.80167,100
+WISDM,21,amccnn_full,F-noise-strat,0.7968,100
+WISDM,21,amccnn_full,F-drop-strat,0.2954,100
+WISDM,21,amccnn_full,C-walk-p,0.7358,100
+WISDM,21,amccnn_full,C-walk-other-p,0.4964,100
+WISDM,21,amccnn_full,C-walk-q1-p,0.3338,100
+WISDM,21,amccnn_full,C-walk-q2-p,0.6236,100
+WISDM,21,amccnn_full,C-walk-q3-p,0.4786,100
+WISDM,34,amccnn_full,C-walk,0.6924,100
+WISDM,34,amccnn_full,C-walk-other,0.5044,100
+WISDM,34,amccnn_full,C-gal3,0.71933,100
+WISDM,34,amccnn_full,C-gal6,0.60567,100
+WISDM,34,amccnn_full,F-noise,0.6464,100
+WISDM,34,amccnn_full,F-drop,0.287,100
+WISDM,34,amccnn_full,C-gal3-strat,0.82733,100
+WISDM,34,amccnn_full,C-gal6-strat,0.77417,100
+WISDM,34,amccnn_full,F-noise-strat,0.7652,100
+WISDM,34,amccnn_full,F-drop-strat,0.2872,100
+WISDM,34,amccnn_full,C-walk-p,0.7016,100
+WISDM,34,amccnn_full,C-walk-other-p,0.4898,100
+WISDM,34,amccnn_full,C-walk-q1-p,0.3432,100
+WISDM,34,amccnn_full,C-walk-q2-p,0.6136,100
+WISDM,34,amccnn_full,C-walk-q3-p,0.4496,100
+WISDM,17,amccnn_full,C-walk,0.702,100
+WISDM,17,amccnn_full,C-walk-other,0.5228,100
+WISDM,17,amccnn_full,C-gal3,0.77967,100
+WISDM,17,amccnn_full,C-gal6,0.62633,100
+WISDM,17,amccnn_full,F-noise,0.6664,100
+WISDM,17,amccnn_full,F-drop,0.2968,100
+WISDM,17,amccnn_full,C-gal3-strat,0.90533,100
+WISDM,17,amccnn_full,C-gal6-strat,0.795,100
+WISDM,17,amccnn_full,F-noise-strat,0.8046,100
+WISDM,17,amccnn_full,F-drop-strat,0.3,100
+WISDM,17,amccnn_full,C-walk-p,0.7298,100
+WISDM,17,amccnn_full,C-walk-other-p,0.5276,100
+WISDM,17,amccnn_full,C-walk-q1-p,0.3318,100
+WISDM,17,amccnn_full,C-walk-q2-p,0.6226,100
+WISDM,17,amccnn_full,C-walk-q3-p,0.5172,100
+WISDM,26,amccnn_full,V-eer,0.10013,20
+WISDM,26,amccnn_full,V-tar1,0.14761,20
+WISDM,33,amccnn_full,V-eer,0.27591,20
+WISDM,33,amccnn_full,V-tar1,0.35532,20
+WISDM,11,amccnn_full,V-eer,0.53312,20
+WISDM,11,amccnn_full,V-tar1,0.00082,20
+WISDM,23,amccnn_full,V-eer,0.22927,20
+WISDM,23,amccnn_full,V-tar1,0.39873,20
+WISDM,21,amccnn_full,V-eer,0.1908,20
+WISDM,21,amccnn_full,V-tar1,0.08908,20
+WISDM,34,amccnn_full,V-eer,0.35232,20
+WISDM,34,amccnn_full,V-tar1,0.03059,20
+WISDM,17,amccnn_full,V-eer,0.14192,20
+WISDM,17,amccnn_full,V-tar1,0.35774,20
+WISDM,26,amccnn_full,V-eer-strat,0.07595,20
+WISDM,26,amccnn_full,V-tar1-strat,0.3247,20
+WISDM,33,amccnn_full,V-eer-strat,0.25689,20
+WISDM,33,amccnn_full,V-tar1-strat,0.26604,20
+WISDM,11,amccnn_full,V-eer-strat,0.21973,20
+WISDM,11,amccnn_full,V-tar1-strat,0.17884,20
+WISDM,23,amccnn_full,V-eer-strat,0.13363,20
+WISDM,23,amccnn_full,V-tar1-strat,0.70667,20
+WISDM,21,amccnn_full,V-eer-strat,0.15342,20
+WISDM,21,amccnn_full,V-tar1-strat,0.4517,20
+WISDM,34,amccnn_full,V-eer-strat,0.27668,20
+WISDM,34,amccnn_full,V-tar1-strat,0.03631,20
+WISDM,17,amccnn_full,V-eer-strat,0.12199,20
+WISDM,17,amccnn_full,V-tar1-strat,0.67952,20
+WISDM,26,amccnn_full,_done,0.0,1
+WISDM,33,amccnn_full,_done,0.0,1
+WISDM,11,amccnn_full,_done,0.0,1
+WISDM,23,amccnn_full,_done,0.0,1
+WISDM,21,amccnn_full,_done,0.0,1
+WISDM,34,amccnn_full,_done,0.0,1
+WISDM,17,amccnn_full,_done,0.0,1
+WISDM,7,amccnn_full,B,0.996,100
+WISDM,7,amccnn_full,C,0.9726,100
+WISDM,7,amccnn_full,E,0.9048,100
+WISDM,7,amccnn_full,D-strat,0.972,100
+WISDM,7,amccnn_full,F-strat,0.844,100
+WISDM,25,amccnn_full,B,0.833,100
+WISDM,25,amccnn_full,C,0.9928,100
+WISDM,25,amccnn_full,E,0.914,100
+WISDM,25,amccnn_full,D-strat,0.9856,100
+WISDM,25,amccnn_full,F-strat,0.8512,100
+WISDM,30,amccnn_full,B,0.71933,100
+WISDM,30,amccnn_full,C,0.9886,100
+WISDM,30,amccnn_full,E,0.917,100
+WISDM,30,amccnn_full,D-strat,0.9822,100
+WISDM,30,amccnn_full,F-strat,0.855,100
+WISDM,29,amccnn_full,B,0.9265,100
+WISDM,29,amccnn_full,C,0.977,100
+WISDM,29,amccnn_full,E,0.9092,100
+WISDM,29,amccnn_full,D-strat,0.9792,100
+WISDM,29,amccnn_full,F-strat,0.8552,100
+WISDM,10,amccnn_full,B,0.99417,100
+WISDM,10,amccnn_full,C,0.9902,100
+WISDM,10,amccnn_full,E,0.9106,100
+WISDM,10,amccnn_full,D-strat,0.9828,100
+WISDM,10,amccnn_full,F-strat,0.8522,100
+WISDM,31,amccnn_full,B,0.95867,100
+WISDM,31,amccnn_full,C,0.9772,100
+WISDM,31,amccnn_full,E,0.9106,100
+WISDM,31,amccnn_full,D-strat,0.97,100
+WISDM,31,amccnn_full,F-strat,0.843,100
+WISDM,20,amccnn_full,B,0.99967,100
+WISDM,20,amccnn_full,C,0.9726,100
+WISDM,20,amccnn_full,E,0.9132,100
+WISDM,20,amccnn_full,D-strat,0.9758,100
+WISDM,20,amccnn_full,F-strat,0.8142,100
+WISDM,7,amccnn_full,C-static,0.6136,100
+WISDM,7,amccnn_full,C-walk,0.9374,100
+WISDM,7,amccnn_full,C-walk-other,0.4288,100
+WISDM,7,amccnn_full,C-gal3,0.74333,100
+WISDM,7,amccnn_full,C-gal6,0.55017,100
+WISDM,7,amccnn_full,F-noise,0.5984,100
+WISDM,7,amccnn_full,F-drop,0.2668,100
+WISDM,7,amccnn_full,C-static-strat,0.9642,100
+WISDM,7,amccnn_full,C-gal3-strat,0.901,100
+WISDM,7,amccnn_full,C-gal6-strat,0.81967,100
+WISDM,7,amccnn_full,F-noise-strat,0.8198,100
+WISDM,7,amccnn_full,F-drop-strat,0.3514,100
+WISDM,7,amccnn_full,C-walk-p,0.9068,100
+WISDM,7,amccnn_full,C-walk-other-p,0.4118,100
+WISDM,7,amccnn_full,C-walk-q1-p,0.3296,100
+WISDM,7,amccnn_full,C-walk-q2-p,0.5246,100
+WISDM,7,amccnn_full,C-walk-q3-p,0.513,100
+WISDM,25,amccnn_full,C-walk,0.9392,100
+WISDM,25,amccnn_full,C-walk-other,0.4084,100
+WISDM,25,amccnn_full,C-gal3,0.70833,100
+WISDM,25,amccnn_full,C-gal6,0.548,100
+WISDM,25,amccnn_full,F-noise,0.5802,100
+WISDM,25,amccnn_full,F-drop,0.2716,100
+WISDM,25,amccnn_full,C-gal3-strat,0.917,100
+WISDM,25,amccnn_full,C-gal6-strat,0.83167,100
+WISDM,25,amccnn_full,F-noise-strat,0.8304,100
+WISDM,25,amccnn_full,F-drop-strat,0.3594,100
+WISDM,25,amccnn_full,C-walk-p,0.926,100
+WISDM,25,amccnn_full,C-walk-other-p,0.3834,100
+WISDM,25,amccnn_full,C-walk-q1-p,0.3546,100
+WISDM,30,amccnn_full,C-static,0.62,100
+WISDM,30,amccnn_full,C-walk,0.9344,100
+WISDM,30,amccnn_full,C-walk-other,0.438,100
+WISDM,30,amccnn_full,C-gal3,0.781,100
+WISDM,30,amccnn_full,C-gal6,0.54067,100
+WISDM,30,amccnn_full,F-noise,0.5948,100
+WISDM,30,amccnn_full,F-drop,0.2762,100
+WISDM,30,amccnn_full,C-static-strat,0.9666,100
+WISDM,30,amccnn_full,C-gal3-strat,0.92833,100
+WISDM,30,amccnn_full,C-gal6-strat,0.831,100
+WISDM,30,amccnn_full,F-noise-strat,0.8324,100
+WISDM,30,amccnn_full,F-drop-strat,0.382,100
+WISDM,30,amccnn_full,C-walk-p,0.9212,100
+WISDM,30,amccnn_full,C-walk-other-p,0.4646,100
+WISDM,30,amccnn_full,C-walk-q2-p,0.6082,100
+WISDM,30,amccnn_full,C-walk-q3-p,0.5088,100
+WISDM,29,amccnn_full,C-static,0.5996,100
+WISDM,29,amccnn_full,C-walk,0.9478,100
+WISDM,29,amccnn_full,C-walk-other,0.4326,100
+WISDM,29,amccnn_full,C-gal3,0.75267,100
+WISDM,29,amccnn_full,C-gal6,0.55567,100
+WISDM,29,amccnn_full,F-noise,0.606,100
+WISDM,29,amccnn_full,F-drop,0.2542,100
+WISDM,29,amccnn_full,C-static-strat,0.9632,100
+WISDM,29,amccnn_full,C-gal3-strat,0.90667,100
+WISDM,29,amccnn_full,C-gal6-strat,0.82233,100
+WISDM,29,amccnn_full,F-noise-strat,0.8302,100
+WISDM,29,amccnn_full,F-drop-strat,0.3424,100
+WISDM,29,amccnn_full,C-walk-p,0.9066,100
+WISDM,29,amccnn_full,C-walk-other-p,0.3962,100
+WISDM,29,amccnn_full,C-walk-q1-p,0.3252,100
+WISDM,29,amccnn_full,C-walk-q2-p,0.5282,100
+WISDM,29,amccnn_full,C-walk-q3-p,0.5108,100
+WISDM,10,amccnn_full,C-walk,0.943,100
+WISDM,10,amccnn_full,C-walk-other,0.4112,100
+WISDM,10,amccnn_full,C-gal3,0.70167,100
+WISDM,10,amccnn_full,C-gal6,0.5415,100
+WISDM,10,amccnn_full,F-noise,0.5746,100
+WISDM,10,amccnn_full,F-drop,0.2502,100
+WISDM,10,amccnn_full,C-gal3-strat,0.892,100
+WISDM,10,amccnn_full,C-gal6-strat,0.8245,100
+WISDM,10,amccnn_full,F-noise-strat,0.8256,100
+WISDM,10,amccnn_full,F-drop-strat,0.34,100
+WISDM,10,amccnn_full,C-walk-p,0.9126,100
+WISDM,10,amccnn_full,C-walk-other-p,0.4076,100
+WISDM,10,amccnn_full,C-walk-q1-p,0.331,100
+WISDM,10,amccnn_full,C-walk-q2-p,0.5198,100
+WISDM,10,amccnn_full,C-walk-q3-p,0.5102,100
+WISDM,31,amccnn_full,C-static,0.6202,100
+WISDM,31,amccnn_full,C-walk,0.9422,100
+WISDM,31,amccnn_full,C-walk-other,0.4124,100
+WISDM,31,amccnn_full,C-gal3,0.73,100
+WISDM,31,amccnn_full,C-gal6,0.56,100
+WISDM,31,amccnn_full,F-noise,0.5898,100
+WISDM,31,amccnn_full,F-drop,0.2682,100
+WISDM,31,amccnn_full,C-static-strat,0.9616,100
+WISDM,31,amccnn_full,C-gal3-strat,0.906,100
+WISDM,31,amccnn_full,C-gal6-strat,0.8225,100
+WISDM,31,amccnn_full,F-noise-strat,0.8162,100
+WISDM,31,amccnn_full,F-drop-strat,0.3672,100
+WISDM,31,amccnn_full,C-walk-p,0.9034,100
+WISDM,31,amccnn_full,C-walk-other-p,0.4026,100
+WISDM,31,amccnn_full,C-walk-q1-p,0.3278,100
+WISDM,31,amccnn_full,C-walk-q2-p,0.5294,100
+WISDM,31,amccnn_full,C-walk-q3-p,0.513,100
+WISDM,20,amccnn_full,C-static,0.6102,100
+WISDM,20,amccnn_full,C-walk,0.917,100
+WISDM,20,amccnn_full,C-walk-other,0.4172,100
+WISDM,20,amccnn_full,C-gal3,0.66933,100
+WISDM,20,amccnn_full,C-gal6,0.54067,100
+WISDM,20,amccnn_full,F-noise,0.5636,100
+WISDM,20,amccnn_full,F-drop,0.253,100
+WISDM,20,amccnn_full,C-static-strat,0.9662,100
+WISDM,20,amccnn_full,C-gal3-strat,0.86133,100
+WISDM,20,amccnn_full,C-gal6-strat,0.8105,100
+WISDM,20,amccnn_full,F-noise-strat,0.7964,100
+WISDM,20,amccnn_full,F-drop-strat,0.3532,100
+WISDM,20,amccnn_full,C-walk-p,0.9156,100
+WISDM,20,amccnn_full,C-walk-other-p,0.396,100
+WISDM,20,amccnn_full,C-walk-q1-p,0.319,100
+WISDM,20,amccnn_full,C-walk-q2-p,0.5328,100
+WISDM,20,amccnn_full,C-walk-q3-p,0.523,100
+WISDM,7,amccnn_full,V-eer,0.32243,20
+WISDM,7,amccnn_full,V-tar1,0.0265,20
+WISDM,25,amccnn_full,V-eer,0.10528,20
+WISDM,25,amccnn_full,V-tar1,0.12621,20
+WISDM,30,amccnn_full,V-eer,0.05034,20
+WISDM,30,amccnn_full,V-tar1,0.70723,20
+WISDM,29,amccnn_full,V-eer,0.24971,20
+WISDM,29,amccnn_full,V-tar1,0.03598,20
+WISDM,10,amccnn_full,V-eer,0.20198,20
+WISDM,10,amccnn_full,V-tar1,0.32969,20
+WISDM,31,amccnn_full,V-eer,0.30001,20
+WISDM,31,amccnn_full,V-tar1,0.01754,20
+WISDM,20,amccnn_full,V-eer,0.27646,20
+WISDM,20,amccnn_full,V-tar1,0.02982,20
+WISDM,7,amccnn_full,V-eer-strat,0.22681,20
+WISDM,7,amccnn_full,V-tar1-strat,0.17576,20
+WISDM,25,amccnn_full,V-eer-strat,0.04877,20
+WISDM,25,amccnn_full,V-tar1-strat,0.80637,20
+WISDM,30,amccnn_full,V-eer-strat,0.02532,20
+WISDM,30,amccnn_full,V-tar1-strat,0.93038,20
+WISDM,29,amccnn_full,V-eer-strat,0.13254,20
+WISDM,29,amccnn_full,V-tar1-strat,0.37443,20
+WISDM,10,amccnn_full,V-eer-strat,0.11195,20
+WISDM,10,amccnn_full,V-tar1-strat,0.69427,20
+WISDM,31,amccnn_full,V-eer-strat,0.16068,20
+WISDM,31,amccnn_full,V-tar1-strat,0.4048,20
+WISDM,20,amccnn_full,V-eer-strat,0.2245,20
+WISDM,20,amccnn_full,V-tar1-strat,0.12004,20
+WISDM,7,amccnn_full,_done,0.0,1
+WISDM,25,amccnn_full,_done,0.0,1
+WISDM,30,amccnn_full,_done,0.0,1
+WISDM,29,amccnn_full,_done,0.0,1
+WISDM,10,amccnn_full,_done,0.0,1
+WISDM,31,amccnn_full,_done,0.0,1
+WISDM,20,amccnn_full,_done,0.0,1
+WISDM,4,amccnn_full,C,0.9858,100
+WISDM,4,amccnn_full,E,0.9076,100
+WISDM,4,amccnn_full,D-strat,0.986,100
+WISDM,4,amccnn_full,F-strat,0.875,100
+WISDM,1,amccnn_full,B,0.96917,100
+WISDM,1,amccnn_full,C,0.982,100
+WISDM,1,amccnn_full,E,0.9088,100
+WISDM,1,amccnn_full,D-strat,0.967,100
+WISDM,1,amccnn_full,F-strat,0.874,100
+WISDM,16,amccnn_full,B,1.0,100
+WISDM,16,amccnn_full,C,0.989,100
+WISDM,16,amccnn_full,E,0.9192,100
+WISDM,16,amccnn_full,D-strat,0.9884,100
+WISDM,16,amccnn_full,F-strat,0.8902,100
+WISDM,18,amccnn_full,B,1.0,100
+WISDM,18,amccnn_full,C,0.982,100
+WISDM,18,amccnn_full,E,0.9114,100
+WISDM,18,amccnn_full,D-strat,0.9866,100
+WISDM,18,amccnn_full,F-strat,0.8788,100
+WISDM,32,amccnn_full,B,0.99917,100
+WISDM,32,amccnn_full,C,0.9768,100
+WISDM,32,amccnn_full,E,0.902,100
+WISDM,32,amccnn_full,D-strat,0.9798,100
+WISDM,32,amccnn_full,F-strat,0.8814,100
+WISDM,13,amccnn_full,B,0.97283,100
+WISDM,13,amccnn_full,C,0.9854,100
+WISDM,13,amccnn_full,E,0.911,100
+WISDM,13,amccnn_full,D-strat,0.9822,100
+WISDM,13,amccnn_full,F-strat,0.8978,100
+WISDM,22,amccnn_full,B,0.98683,100
+WISDM,22,amccnn_full,C,0.99,100
+WISDM,22,amccnn_full,E,0.932,100
+WISDM,22,amccnn_full,D-strat,0.9882,100
+WISDM,22,amccnn_full,F-strat,0.8944,100
+WISDM,4,amccnn_full,C-walk,0.9266,100
+WISDM,4,amccnn_full,C-walk-other,0.3566,100
+WISDM,4,amccnn_full,C-gal3,0.69767,100
+WISDM,4,amccnn_full,C-gal6,0.56583,100
+WISDM,4,amccnn_full,F-noise,0.5552,100
+WISDM,4,amccnn_full,F-drop,0.2856,100
+WISDM,4,amccnn_full,C-gal3-strat,0.936,100
+WISDM,4,amccnn_full,C-gal6-strat,0.8735,100
+WISDM,4,amccnn_full,F-noise-strat,0.8544,100
+WISDM,4,amccnn_full,F-drop-strat,0.3746,100
+WISDM,4,amccnn_full,C-walk-p,0.954,100
+WISDM,4,amccnn_full,C-walk-other-p,0.3212,100
+WISDM,4,amccnn_full,C-walk-q1-p,0.3376,100
+WISDM,4,amccnn_full,C-walk-q2-p,0.3344,100
+WISDM,4,amccnn_full,C-walk-q3-p,0.2804,100
+WISDM,1,amccnn_full,C-walk,0.9104,100
+WISDM,1,amccnn_full,C-walk-other,0.3488,100
+WISDM,1,amccnn_full,C-gal3,0.67967,100
+WISDM,1,amccnn_full,C-gal6,0.56833,100
+WISDM,1,amccnn_full,F-noise,0.565,100
+WISDM,1,amccnn_full,F-drop,0.2816,100
+WISDM,1,amccnn_full,C-gal3-strat,0.89367,100
+WISDM,1,amccnn_full,C-gal6-strat,0.863,100
+WISDM,1,amccnn_full,F-noise-strat,0.853,100
+WISDM,1,amccnn_full,F-drop-strat,0.361,100
+WISDM,1,amccnn_full,C-walk-p,0.9412,100
+WISDM,1,amccnn_full,C-walk-other-p,0.3054,100
+WISDM,1,amccnn_full,C-walk-q1-p,0.3326,100
+WISDM,1,amccnn_full,C-walk-q2-p,0.322,100
+WISDM,1,amccnn_full,C-walk-q3-p,0.2632,100
+WISDM,16,amccnn_full,C-walk,0.9344,100
+WISDM,16,amccnn_full,C-walk-other,0.4018,100
+WISDM,16,amccnn_full,C-gal3,0.739,100
+WISDM,16,amccnn_full,C-gal6,0.59033,100
+WISDM,16,amccnn_full,F-noise,0.6004,100
+WISDM,16,amccnn_full,F-drop,0.308,100
+WISDM,16,amccnn_full,C-gal3-strat,0.93467,100
+WISDM,16,amccnn_full,C-gal6-strat,0.87083,100
+WISDM,16,amccnn_full,F-noise-strat,0.879,100
+WISDM,16,amccnn_full,F-drop-strat,0.3686,100
+WISDM,16,amccnn_full,C-walk-p,0.928,100
+WISDM,16,amccnn_full,C-walk-other-p,0.4476,100
+WISDM,16,amccnn_full,C-walk-q2-p,0.485,100
+WISDM,16,amccnn_full,C-walk-q3-p,0.3332,100
+WISDM,18,amccnn_full,C-walk,0.9358,100
+WISDM,18,amccnn_full,C-walk-other,0.3664,100
+WISDM,18,amccnn_full,C-gal3,0.712,100
+WISDM,18,amccnn_full,C-gal6,0.59683,100
+WISDM,18,amccnn_full,F-noise,0.5766,100
+WISDM,18,amccnn_full,F-drop,0.283,100
+WISDM,18,amccnn_full,C-gal3-strat,0.92833,100
+WISDM,18,amccnn_full,C-gal6-strat,0.88133,100
+WISDM,18,amccnn_full,F-noise-strat,0.8578,100
+WISDM,18,amccnn_full,F-drop-strat,0.3664,100
+WISDM,18,amccnn_full,C-walk-p,0.9406,100
+WISDM,18,amccnn_full,C-walk-other-p,0.3124,100
+WISDM,18,amccnn_full,C-walk-q1-p,0.3382,100
+WISDM,18,amccnn_full,C-walk-q2-p,0.3484,100
+WISDM,18,amccnn_full,C-walk-q3-p,0.2916,100
+WISDM,32,amccnn_full,C-walk,0.94,100
+WISDM,32,amccnn_full,C-walk-other,0.3756,100
+WISDM,32,amccnn_full,C-gal3,0.664,100
+WISDM,32,amccnn_full,C-gal6,0.564,100
+WISDM,32,amccnn_full,F-noise,0.5594,100
+WISDM,32,amccnn_full,F-drop,0.2836,100
+WISDM,32,amccnn_full,C-gal3-strat,0.91767,100
+WISDM,32,amccnn_full,C-gal6-strat,0.87833,100
+WISDM,32,amccnn_full,F-noise-strat,0.8606,100
+WISDM,32,amccnn_full,F-drop-strat,0.365,100
+WISDM,32,amccnn_full,C-walk-p,0.9562,100
+WISDM,32,amccnn_full,C-walk-other-p,0.3314,100
+WISDM,32,amccnn_full,C-walk-q1-p,0.3694,100
+WISDM,32,amccnn_full,C-walk-q2-p,0.3446,100
+WISDM,32,amccnn_full,C-walk-q3-p,0.2878,100
+WISDM,13,amccnn_full,C-walk,0.944,100
+WISDM,13,amccnn_full,C-walk-other,0.4104,100
+WISDM,13,amccnn_full,C-gal3,0.74367,100
+WISDM,13,amccnn_full,C-gal6,0.5605,100
+WISDM,13,amccnn_full,F-noise,0.5884,100
+WISDM,13,amccnn_full,F-drop,0.3064,100
+WISDM,13,amccnn_full,C-gal3-strat,0.938,100
+WISDM,13,amccnn_full,C-gal6-strat,0.86067,100
+WISDM,13,amccnn_full,F-noise-strat,0.8758,100
+WISDM,13,amccnn_full,F-drop-strat,0.3702,100
+WISDM,13,amccnn_full,C-walk-p,0.951,100
+WISDM,13,amccnn_full,C-walk-other-p,0.3392,100
+WISDM,13,amccnn_full,C-walk-q1-p,0.3666,100
+WISDM,13,amccnn_full,C-walk-q2-p,0.3598,100
+WISDM,13,amccnn_full,C-walk-q3-p,0.2756,100
+WISDM,22,amccnn_full,C-walk,0.9422,100
+WISDM,22,amccnn_full,C-walk-other,0.4078,100
+WISDM,22,amccnn_full,C-gal3,0.70667,100
+WISDM,22,amccnn_full,C-gal6,0.563,100
+WISDM,22,amccnn_full,F-noise,0.5528,100
+WISDM,22,amccnn_full,F-drop,0.3024,100
+WISDM,22,amccnn_full,C-gal3-strat,0.954,100
+WISDM,22,amccnn_full,C-gal6-strat,0.877,100
+WISDM,22,amccnn_full,F-noise-strat,0.8762,100
+WISDM,22,amccnn_full,F-drop-strat,0.3758,100
+WISDM,22,amccnn_full,C-walk-p,0.9562,100
+WISDM,22,amccnn_full,C-walk-other-p,0.3442,100
+WISDM,22,amccnn_full,C-walk-q1-p,0.374,100
+WISDM,22,amccnn_full,C-walk-q2-p,0.3508,100
+WISDM,22,amccnn_full,C-walk-q3-p,0.2628,100
+WISDM,4,amccnn_full,V-eer,0.36062,20
+WISDM,4,amccnn_full,V-tar1,0.228,20
+WISDM,1,amccnn_full,V-eer,0.51909,20
+WISDM,1,amccnn_full,V-tar1,0.00696,20
+WISDM,16,amccnn_full,V-eer,0.09989,20
+WISDM,16,amccnn_full,V-tar1,0.76653,20
+WISDM,18,amccnn_full,V-eer,0.25902,20
+WISDM,18,amccnn_full,V-tar1,0.02146,20
+WISDM,32,amccnn_full,V-eer,0.35338,20
+WISDM,32,amccnn_full,V-tar1,0.02131,20
+WISDM,13,amccnn_full,V-eer,0.17983,20
+WISDM,13,amccnn_full,V-tar1,0.16193,20
+WISDM,22,amccnn_full,V-eer,0.22443,20
+WISDM,22,amccnn_full,V-tar1,0.23647,20
+WISDM,4,amccnn_full,V-eer-strat,0.14427,20
+WISDM,4,amccnn_full,V-tar1-strat,0.69167,20
+WISDM,1,amccnn_full,V-eer-strat,0.36567,20
+WISDM,1,amccnn_full,V-tar1-strat,0.09101,20
+WISDM,16,amccnn_full,V-eer-strat,0.04045,20
+WISDM,16,amccnn_full,V-tar1-strat,0.89188,20
+WISDM,18,amccnn_full,V-eer-strat,0.09755,20
+WISDM,18,amccnn_full,V-tar1-strat,0.26211,20
+WISDM,32,amccnn_full,V-eer-strat,0.1535,20
+WISDM,32,amccnn_full,V-tar1-strat,0.51389,20
+WISDM,13,amccnn_full,V-eer-strat,0.05877,20
+WISDM,13,amccnn_full,V-tar1-strat,0.76393,20
+WISDM,22,amccnn_full,V-eer-strat,0.066,20
+WISDM,22,amccnn_full,V-tar1-strat,0.7003,20
+WISDM,4,amccnn_full,_done,0.0,1
+WISDM,1,amccnn_full,_done,0.0,1
+WISDM,16,amccnn_full,_done,0.0,1
+WISDM,18,amccnn_full,_done,0.0,1
+WISDM,32,amccnn_full,_done,0.0,1
+WISDM,13,amccnn_full,_done,0.0,1
+WISDM,22,amccnn_full,_done,0.0,1
+WISDM,12,amccnn_full,B,0.98689,100
+WISDM,12,amccnn_full,C,0.9786,100
+WISDM,12,amccnn_full,E,0.9384,100
+WISDM,12,amccnn_full,D-strat,0.9808,100
+WISDM,12,amccnn_full,F-strat,0.7562,100
+WISDM,15,amccnn_full,B,1.0,100
+WISDM,15,amccnn_full,C,0.9714,100
+WISDM,15,amccnn_full,E,0.9352,100
+WISDM,15,amccnn_full,D-strat,0.9802,100
+WISDM,15,amccnn_full,F-strat,0.756,100
+WISDM,35,amccnn_full,B,1.0,100
+WISDM,35,amccnn_full,C,0.9848,100
+WISDM,35,amccnn_full,E,0.9376,100
+WISDM,35,amccnn_full,D-strat,0.9734,100
+WISDM,35,amccnn_full,F-strat,0.7686,100
+WISDM,3,amccnn_full,B,0.9768,100
+WISDM,3,amccnn_full,C,0.9832,100
+WISDM,3,amccnn_full,E,0.9374,100
+WISDM,3,amccnn_full,D-strat,0.9788,100
+WISDM,3,amccnn_full,F-strat,0.7506,100
+WISDM,2,amccnn_full,B,0.927,100
+WISDM,2,amccnn_full,C,0.9864,100
+WISDM,2,amccnn_full,E,0.9476,100
+WISDM,2,amccnn_full,D-strat,0.9432,100
+WISDM,2,amccnn_full,F-strat,0.719,100
+WISDM,14,amccnn_full,B,0.97567,100
+WISDM,14,amccnn_full,C,0.988,100
+WISDM,14,amccnn_full,E,0.944,100
+WISDM,14,amccnn_full,D-strat,0.9678,100
+WISDM,14,amccnn_full,F-strat,0.75,100
+WISDM,9,amccnn_full,C,0.991,100
+WISDM,9,amccnn_full,E,0.949,100
+WISDM,9,amccnn_full,D-strat,0.9322,100
+WISDM,9,amccnn_full,F-strat,0.7258,100
+WISDM,12,amccnn_full,C-walk,0.8852,100
+WISDM,12,amccnn_full,C-walk-other,0.347,100
+WISDM,12,amccnn_full,C-gal3,0.65667,100
+WISDM,12,amccnn_full,C-gal6,0.5095,100
+WISDM,12,amccnn_full,F-noise,0.5428,100
+WISDM,12,amccnn_full,F-drop,0.294,100
+WISDM,12,amccnn_full,C-gal3-strat,0.846,100
+WISDM,12,amccnn_full,C-gal6-strat,0.734,100
+WISDM,12,amccnn_full,F-noise-strat,0.7362,100
+WISDM,12,amccnn_full,F-drop-strat,0.3704,100
+WISDM,12,amccnn_full,C-walk-p,0.962,100
+WISDM,12,amccnn_full,C-walk-other-p,0.3508,100
+WISDM,12,amccnn_full,C-walk-q1-p,0.3524,100
+WISDM,15,amccnn_full,C-walk,0.8618,100
+WISDM,15,amccnn_full,C-walk-other,0.338,100
+WISDM,15,amccnn_full,C-gal3,0.57867,100
+WISDM,15,amccnn_full,C-gal6,0.48783,100
+WISDM,15,amccnn_full,F-noise,0.4922,100
+WISDM,15,amccnn_full,F-drop,0.2732,100
+WISDM,15,amccnn_full,C-gal3-strat,0.831,100
+WISDM,15,amccnn_full,C-gal6-strat,0.73683,100
+WISDM,15,amccnn_full,F-noise-strat,0.7294,100
+WISDM,15,amccnn_full,F-drop-strat,0.3818,100
+WISDM,15,amccnn_full,C-walk-p,0.966,100
+WISDM,15,amccnn_full,C-walk-other-p,0.371,100
+WISDM,15,amccnn_full,C-walk-q1-p,0.3794,100
+WISDM,35,amccnn_full,C-walk,0.8812,100
+WISDM,35,amccnn_full,C-walk-other,0.3614,100
+WISDM,35,amccnn_full,C-gal3,0.69733,100
+WISDM,35,amccnn_full,C-gal6,0.49833,100
+WISDM,35,amccnn_full,F-noise,0.5374,100
+WISDM,35,amccnn_full,F-drop,0.2986,100
+WISDM,35,amccnn_full,C-gal3-strat,0.882,100
+WISDM,35,amccnn_full,C-gal6-strat,0.7475,100
+WISDM,35,amccnn_full,F-noise-strat,0.7452,100
+WISDM,35,amccnn_full,F-drop-strat,0.4036,100
+WISDM,35,amccnn_full,C-walk-p,0.969,100
+WISDM,35,amccnn_full,C-walk-other-p,0.3808,100
+WISDM,35,amccnn_full,C-walk-q1-p,0.3894,100
+WISDM,3,amccnn_full,C-walk,0.8586,100
+WISDM,3,amccnn_full,C-walk-other,0.3552,100
+WISDM,3,amccnn_full,C-gal3,0.63833,100
+WISDM,3,amccnn_full,C-gal6,0.473,100
+WISDM,3,amccnn_full,F-noise,0.5182,100
+WISDM,3,amccnn_full,F-drop,0.2824,100
+WISDM,3,amccnn_full,C-gal3-strat,0.80733,100
+WISDM,3,amccnn_full,C-gal6-strat,0.73633,100
+WISDM,3,amccnn_full,F-noise-strat,0.736,100
+WISDM,3,amccnn_full,F-drop-strat,0.37,100
+WISDM,3,amccnn_full,C-walk-p,0.953,100
+WISDM,3,amccnn_full,C-walk-other-p,0.3618,100
+WISDM,3,amccnn_full,C-walk-q1-p,0.37,100
+WISDM,2,amccnn_full,C-walk,0.8628,100
+WISDM,2,amccnn_full,C-walk-other,0.349,100
+WISDM,2,amccnn_full,C-gal3,0.52033,100
+WISDM,2,amccnn_full,C-gal6,0.47817,100
+WISDM,2,amccnn_full,F-noise,0.4682,100
+WISDM,2,amccnn_full,F-drop,0.2638,100
+WISDM,2,amccnn_full,C-gal3-strat,0.792,100
+WISDM,2,amccnn_full,C-gal6-strat,0.72367,100
+WISDM,2,amccnn_full,F-noise-strat,0.7032,100
+WISDM,2,amccnn_full,F-drop-strat,0.3686,100
+WISDM,2,amccnn_full,C-walk-p,0.9638,100
+WISDM,2,amccnn_full,C-walk-other-p,0.3646,100
+WISDM,2,amccnn_full,C-walk-q1-p,0.3718,100
+WISDM,14,amccnn_full,C-walk,0.8526,100
+WISDM,14,amccnn_full,C-walk-other,0.3334,100
+WISDM,14,amccnn_full,C-gal3,0.68833,100
+WISDM,14,amccnn_full,C-gal6,0.48183,100
+WISDM,14,amccnn_full,F-noise,0.5142,100
+WISDM,14,amccnn_full,F-drop,0.2986,100
+WISDM,14,amccnn_full,C-gal3-strat,0.846,100
+WISDM,14,amccnn_full,C-gal6-strat,0.73333,100
+WISDM,14,amccnn_full,F-noise-strat,0.7328,100
+WISDM,14,amccnn_full,F-drop-strat,0.3876,100
+WISDM,14,amccnn_full,C-walk-p,0.9604,100
+WISDM,14,amccnn_full,C-walk-other-p,0.363,100
+WISDM,14,amccnn_full,C-walk-q1-p,0.381,100
+WISDM,9,amccnn_full,C-walk,0.8168,100
+WISDM,9,amccnn_full,C-gal3,0.59067,100
+WISDM,9,amccnn_full,C-gal6,0.47533,100
+WISDM,9,amccnn_full,F-noise,0.4826,100
+WISDM,9,amccnn_full,F-drop,0.2836,100
+WISDM,9,amccnn_full,C-gal3-strat,0.74733,100
+WISDM,9,amccnn_full,C-gal6-strat,0.71217,100
+WISDM,9,amccnn_full,F-noise-strat,0.711,100
+WISDM,9,amccnn_full,F-drop-strat,0.372,100
+WISDM,12,amccnn_full,V-eer,0.27484,20
+WISDM,12,amccnn_full,V-tar1,0.10523,20
+WISDM,15,amccnn_full,V-eer,0.28456,20
+WISDM,15,amccnn_full,V-tar1,0.00949,20
+WISDM,35,amccnn_full,V-eer,0.13459,20
+WISDM,35,amccnn_full,V-tar1,0.67664,20
+WISDM,3,amccnn_full,V-eer,0.23109,20
+WISDM,3,amccnn_full,V-tar1,0.15932,20
+WISDM,2,amccnn_full,V-eer,0.66472,20
+WISDM,2,amccnn_full,V-tar1,0.0,20
+WISDM,14,amccnn_full,V-eer,0.18875,20
+WISDM,14,amccnn_full,V-tar1,0.15612,20
+WISDM,9,amccnn_full,V-eer,0.06577,20
+WISDM,9,amccnn_full,V-tar1,0.64545,20
+WISDM,12,amccnn_full,V-eer-strat,0.15342,20
+WISDM,12,amccnn_full,V-tar1-strat,0.19243,20
+WISDM,15,amccnn_full,V-eer-strat,0.16356,20
+WISDM,15,amccnn_full,V-tar1-strat,0.29463,20
+WISDM,35,amccnn_full,V-eer-strat,0.06546,20
+WISDM,35,amccnn_full,V-tar1-strat,0.7606,20
+WISDM,3,amccnn_full,V-eer-strat,0.12098,20
+WISDM,3,amccnn_full,V-tar1-strat,0.2985,20
+WISDM,2,amccnn_full,V-eer-strat,0.25371,20
+WISDM,2,amccnn_full,V-tar1-strat,0.2884,20
+WISDM,14,amccnn_full,V-eer-strat,0.2028,20
+WISDM,14,amccnn_full,V-tar1-strat,0.15925,20
+WISDM,9,amccnn_full,V-eer-strat,0.06577,20
+WISDM,9,amccnn_full,V-tar1-strat,0.64545,20
+WISDM,12,amccnn_full,_done,0.0,1
+WISDM,15,amccnn_full,_done,0.0,1
+WISDM,35,amccnn_full,_done,0.0,1
+WISDM,3,amccnn_full,_done,0.0,1
+WISDM,2,amccnn_full,_done,0.0,1
+WISDM,14,amccnn_full,_done,0.0,1
+WISDM,9,amccnn_full,_done,0.0,1

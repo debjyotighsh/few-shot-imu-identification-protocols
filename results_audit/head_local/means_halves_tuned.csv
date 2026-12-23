@@ -1,0 +1,169 @@
+dataset,condition,model,acc,split,head
+SGRD-390,S-5,amccnn_full,98.228,halves,tuned
+SGRD-390,S-5,blstm,96.35723076923077,halves,tuned
+SGRD-390,S-5,cnnlstm,92.58779487179487,halves,tuned
+SGRD-390,S-5,deepconvlstm,89.53861538461538,halves,tuned
+SGRD-390,S-5,hdl_full,93.49199999999999,halves,tuned
+SGRD-390,S-5,idnet_full,80.63707692307692,halves,tuned
+SGRD-390,S-5,matching_full,83.73717948717949,halves,tuned
+SGRD-390,S-5,mccnngru,99.23430769230768,halves,tuned
+SGRD-390,S-5,mldsta_separate,97.33958974358976,halves,tuned
+SGRD-390,S-5,protonet,86.412,halves,tuned
+SGRD-390,S-5,smodnn_full,91.73958974358975,halves,tuned
+SGRD-390,S-5,wisnet,95.88107692307693,halves,tuned
+SGRD-390,S-5-k1,amccnn_full,92.31610256410256,halves,tuned
+SGRD-390,S-5-k1,blstm,86.06558974358975,halves,tuned
+SGRD-390,S-5-k1,cnnlstm,81.07482051282051,halves,tuned
+SGRD-390,S-5-k1,deepconvlstm,73.87697435897437,halves,tuned
+SGRD-390,S-5-k1,hdl_full,79.37738461538461,halves,tuned
+SGRD-390,S-5-k1,idnet_full,67.21369230769231,halves,tuned
+SGRD-390,S-5-k1,matching_full,69.60461538461539,halves,tuned
+SGRD-390,S-5-k1,mccnngru,95.14143589743591,halves,tuned
+SGRD-390,S-5-k1,mldsta_separate,90.00138461538462,halves,tuned
+SGRD-390,S-5-k1,protonet,74.75856410256411,halves,tuned
+SGRD-390,S-5-k1,smodnn_full,78.77374358974359,halves,tuned
+SGRD-390,S-5-k1,wisnet,84.97625641025641,halves,tuned
+SGRD-390,S-50,amccnn_full,90.73586666666668,halves,tuned
+SGRD-390,S-50,blstm,78.6260717948718,halves,tuned
+SGRD-390,S-50,cnnlstm,71.77451282051281,halves,tuned
+SGRD-390,S-50,deepconvlstm,58.985343589743586,halves,tuned
+SGRD-390,S-50,hdl_full,75.61238974358974,halves,tuned
+SGRD-390,S-50,idnet_full,44.31823076923077,halves,tuned
+SGRD-390,S-50,matching_full,47.32517435897436,halves,tuned
+SGRD-390,S-50,mccnngru,95.32095897435897,halves,tuned
+SGRD-390,S-50,mldsta_separate,86.29504615384616,halves,tuned
+SGRD-390,S-50,protonet,52.02520512820513,halves,tuned
+SGRD-390,S-50,smodnn_full,65.64697435897436,halves,tuned
+SGRD-390,S-50,wisnet,81.60890769230768,halves,tuned
+SGRD-390,S-conv,amccnn_full,99.83019943019943,halves,tuned
+SGRD-390,S-conv,blstm,99.65054131054133,halves,tuned
+SGRD-390,S-conv,cnnlstm,98.9317378917379,halves,tuned
+SGRD-390,S-conv,deepconvlstm,98.76262108262108,halves,tuned
+SGRD-390,S-conv,hdl_full,99.67863247863247,halves,tuned
+SGRD-390,S-conv,idnet_full,94.70849002849003,halves,tuned
+SGRD-390,S-conv,matching_full,92.90997150997151,halves,tuned
+SGRD-390,S-conv,mccnngru,99.97356125356126,halves,tuned
+SGRD-390,S-conv,mldsta_separate,99.18222222222222,halves,tuned
+SGRD-390,S-conv,protonet,92.68649572649572,halves,tuned
+SGRD-390,S-conv,smodnn_full,99.35054131054132,halves,tuned
+SGRD-390,S-conv,wisnet,99.92717948717949,halves,tuned
+UCI HAR,B,amccnn_full,93.73603703703704,halves,tuned
+UCI HAR,B,blstm,92.15337037037037,halves,tuned
+UCI HAR,B,cnnlstm,89.7808888888889,halves,tuned
+UCI HAR,B,deepconvlstm,89.28437037037038,halves,tuned
+UCI HAR,B,hdl_full,92.94496296296298,halves,tuned
+UCI HAR,B,idnet_full,89.41266666666667,halves,tuned
+UCI HAR,B,matching_full,92.42553333333333,halves,tuned
+UCI HAR,B,mccnngru,93.4011111111111,halves,tuned
+UCI HAR,B,mldsta_separate,94.10466666666666,halves,tuned
+UCI HAR,B,protonet,91.63353333333333,halves,tuned
+UCI HAR,B,smodnn_full,90.1222962962963,halves,tuned
+UCI HAR,B,wisnet,93.12540740740741,halves,tuned
+UCI HAR,C,amccnn_full,97.83733333333333,halves,tuned
+UCI HAR,C,blstm,97.61999999999999,halves,tuned
+UCI HAR,C,cnnlstm,92.99466666666667,halves,tuned
+UCI HAR,C,deepconvlstm,83.16799999999999,halves,tuned
+UCI HAR,C,hdl_full,98.03,halves,tuned
+UCI HAR,C,idnet_full,91.54266666666668,halves,tuned
+UCI HAR,C,matching_full,96.00333333333333,halves,tuned
+UCI HAR,C,mccnngru,99.19,halves,tuned
+UCI HAR,C,mldsta_separate,98.94133333333335,halves,tuned
+UCI HAR,C,protonet,93.94466666666668,halves,tuned
+UCI HAR,C,smodnn_full,89.08933333333333,halves,tuned
+UCI HAR,C,wisnet,98.69800000000001,halves,tuned
+UCI HAR,F,amccnn_full,62.14533333333334,halves,tuned
+UCI HAR,F,blstm,53.45,halves,tuned
+UCI HAR,F,cnnlstm,51.666000000000004,halves,tuned
+UCI HAR,F,deepconvlstm,46.95666666666667,halves,tuned
+UCI HAR,F,hdl_full,56.764,halves,tuned
+UCI HAR,F,idnet_full,52.154,halves,tuned
+UCI HAR,F,matching_full,58.292,halves,tuned
+UCI HAR,F,mccnngru,69.90266666666666,halves,tuned
+UCI HAR,F,mldsta_separate,65.768,halves,tuned
+UCI HAR,F,protonet,57.79066666666667,halves,tuned
+UCI HAR,F,smodnn_full,50.39933333333333,halves,tuned
+UCI HAR,F,wisnet,63.068,halves,tuned
+UCI HAR,H-gait-k1,amccnn_full,53.62666666666667,halves,tuned
+UCI HAR,H-gait-k1,blstm,46.66066666666667,halves,tuned
+UCI HAR,H-gait-k1,cnnlstm,41.52466666666667,halves,tuned
+UCI HAR,H-gait-k1,deepconvlstm,41.95,halves,tuned
+UCI HAR,H-gait-k1,hdl_full,44.467999999999996,halves,tuned
+UCI HAR,H-gait-k1,idnet_full,39.658,halves,tuned
+UCI HAR,H-gait-k1,matching_full,51.24333333333333,halves,tuned
+UCI HAR,H-gait-k1,mccnngru,56.43933333333334,halves,tuned
+UCI HAR,H-gait-k1,mldsta_separate,53.032000000000004,halves,tuned
+UCI HAR,H-gait-k1,protonet,49.7,halves,tuned
+UCI HAR,H-gait-k1,smodnn_full,41.69133333333333,halves,tuned
+UCI HAR,H-gait-k1,wisnet,54.07933333333334,halves,tuned
+UCI HAR,H-har-k1,amccnn_full,92.6658888888889,halves,tuned
+UCI HAR,H-har-k1,blstm,91.17900000000002,halves,tuned
+UCI HAR,H-har-k1,cnnlstm,89.01751851851851,halves,tuned
+UCI HAR,H-har-k1,deepconvlstm,88.54751851851852,halves,tuned
+UCI HAR,H-har-k1,hdl_full,92.25714814814816,halves,tuned
+UCI HAR,H-har-k1,idnet_full,83.3192,halves,tuned
+UCI HAR,H-har-k1,matching_full,91.36566666666667,halves,tuned
+UCI HAR,H-har-k1,mccnngru,91.62925925925926,halves,tuned
+UCI HAR,H-har-k1,mldsta_separate,93.32626666666667,halves,tuned
+UCI HAR,H-har-k1,protonet,91.17916666666666,halves,tuned
+UCI HAR,H-har-k1,smodnn_full,90.13018518518518,halves,tuned
+UCI HAR,H-har-k1,wisnet,92.27762962962964,halves,tuned
+WISDM,B,amccnn_full,94.49166666666667,halves,tuned
+WISDM,B,blstm,86.51692810457517,halves,tuned
+WISDM,B,cnnlstm,88.86728758169934,halves,tuned
+WISDM,B,deepconvlstm,88.71398692810457,halves,tuned
+WISDM,B,hdl_full,89.23607843137255,halves,tuned
+WISDM,B,idnet_full,88.7540588235294,halves,tuned
+WISDM,B,matching_full,90.68608823529412,halves,tuned
+WISDM,B,mccnngru,94.22888888888889,halves,tuned
+WISDM,B,mldsta_separate,89.76470588235294,halves,tuned
+WISDM,B,protonet,90.38364705882353,halves,tuned
+WISDM,B,smodnn_full,89.03986928104575,halves,tuned
+WISDM,B,wisnet,90.30049019607843,halves,tuned
+WISDM,C,amccnn_full,97.30666666666667,halves,tuned
+WISDM,C,blstm,95.31055555555555,halves,tuned
+WISDM,C,cnnlstm,94.99111111111111,halves,tuned
+WISDM,C,deepconvlstm,92.25833333333334,halves,tuned
+WISDM,C,hdl_full,96.93333333333334,halves,tuned
+WISDM,C,idnet_full,92.92333333333333,halves,tuned
+WISDM,C,matching_full,93.64944444444444,halves,tuned
+WISDM,C,mccnngru,98.995,halves,tuned
+WISDM,C,mldsta_separate,97.29166666666667,halves,tuned
+WISDM,C,protonet,88.08222222222223,halves,tuned
+WISDM,C,smodnn_full,91.36777777777777,halves,tuned
+WISDM,C,wisnet,98.93111111111111,halves,tuned
+WISDM,F,amccnn_full,60.38777777777778,halves,tuned
+WISDM,F,blstm,48.79944444444445,halves,tuned
+WISDM,F,cnnlstm,51.785555555555554,halves,tuned
+WISDM,F,deepconvlstm,47.84111111111111,halves,tuned
+WISDM,F,hdl_full,47.87444444444444,halves,tuned
+WISDM,F,idnet_full,46.13777777777778,halves,tuned
+WISDM,F,matching_full,55.568333333333335,halves,tuned
+WISDM,F,mccnngru,57.934999999999995,halves,tuned
+WISDM,F,mldsta_separate,52.583333333333336,halves,tuned
+WISDM,F,protonet,48.81944444444444,halves,tuned
+WISDM,F,smodnn_full,48.223888888888894,halves,tuned
+WISDM,F,wisnet,55.35611111111111,halves,tuned
+WISDM,H-gait-k1,amccnn_full,47.50277777777778,halves,tuned
+WISDM,H-gait-k1,blstm,41.510555555555555,halves,tuned
+WISDM,H-gait-k1,cnnlstm,41.07944444444445,halves,tuned
+WISDM,H-gait-k1,deepconvlstm,38.18611111111111,halves,tuned
+WISDM,H-gait-k1,hdl_full,36.943333333333335,halves,tuned
+WISDM,H-gait-k1,idnet_full,41.492222222222225,halves,tuned
+WISDM,H-gait-k1,matching_full,40.71388888888889,halves,tuned
+WISDM,H-gait-k1,mccnngru,46.10166666666667,halves,tuned
+WISDM,H-gait-k1,mldsta_separate,38.775555555555556,halves,tuned
+WISDM,H-gait-k1,protonet,43.70666666666667,halves,tuned
+WISDM,H-gait-k1,smodnn_full,40.42888888888889,halves,tuned
+WISDM,H-gait-k1,wisnet,40.754444444444445,halves,tuned
+WISDM,H-har-k1,amccnn_full,91.89480392156862,halves,tuned
+WISDM,H-har-k1,blstm,81.57032679738562,halves,tuned
+WISDM,H-har-k1,cnnlstm,84.39454248366013,halves,tuned
+WISDM,H-har-k1,deepconvlstm,85.80820261437908,halves,tuned
+WISDM,H-har-k1,hdl_full,86.11555555555556,halves,tuned
+WISDM,H-har-k1,idnet_full,83.77305882352941,halves,tuned
+WISDM,H-har-k1,matching_full,87.81011764705882,halves,tuned
+WISDM,H-har-k1,mccnngru,90.68156862745097,halves,tuned
+WISDM,H-har-k1,mldsta_separate,83.622,halves,tuned
+WISDM,H-har-k1,protonet,87.457,halves,tuned
+WISDM,H-har-k1,smodnn_full,84.68330065359477,halves,tuned
+WISDM,H-har-k1,wisnet,87.95444444444445,halves,tuned

@@ -1,0 +1,41 @@
+dataset,seed,fold,task,best,stop,run,swa
+UCI HAR,1,1,act,4,16,16,1
+UCI HAR,1,1,gait,13,16,16,1
+UCI HAR,1,2,act,5,16,16,1
+UCI HAR,1,2,gait,12,16,16,1
+UCI HAR,1,3,act,2,16,16,1
+UCI HAR,1,3,gait,12,16,16,1
+UCI HAR,1,4,act,1,16,16,1
+UCI HAR,1,4,gait,6,16,16,1
+UCI HAR,1,5,act,5,16,16,1
+UCI HAR,1,5,gait,8,16,16,1
+WISDM,1,1,act,2,16,16,1
+WISDM,1,1,gait,6,16,16,1
+WISDM,1,2,act,4,16,16,1
+WISDM,1,2,gait,4,16,16,1
+WISDM,1,3,act,2,16,16,1
+WISDM,1,3,gait,5,16,16,1
+WISDM,1,4,act,1,16,16,1
+WISDM,1,4,gait,6,16,16,1
+WISDM,1,5,act,6,16,19,1
+WISDM,1,5,gait,16,19,19,4
+UCI HAR,2,1,act,1,16,16,1
+UCI HAR,2,1,gait,11,16,16,1
+UCI HAR,2,2,act,5,16,20,1
+UCI HAR,2,2,gait,16,19,20,4
+UCI HAR,2,3,act,8,16,16,1
+UCI HAR,2,3,gait,7,16,16,1
+UCI HAR,2,4,act,11,16,16,1
+UCI HAR,2,4,gait,12,16,16,1
+UCI HAR,2,5,act,5,16,16,1
+UCI HAR,2,5,gait,11,16,16,1
+WISDM,2,1,act,2,16,19,1
+WISDM,2,1,gait,12,16,19,1
+WISDM,2,2,act,5,16,16,1
+WISDM,2,2,gait,2,16,16,1
+WISDM,2,3,act,1,16,16,1
+WISDM,2,3,gait,4,16,16,1
+WISDM,2,4,act,3,16,16,1
+WISDM,2,4,gait,6,16,16,1
+WISDM,2,5,act,3,16,17,1
+WISDM,2,5,gait,14,17,17,2

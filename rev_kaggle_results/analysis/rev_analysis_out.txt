@@ -1,0 +1,597 @@
+rows 39378 (no _done), NaN 0, runs 63
+
+== R0 checks: rv_ctl from the reported fold models against the reported scores ==
+rows compared 3168; within 0.006 points: 2975; largest deviation 1.300 points
+                   n  max_dev  within
+model  condition                     
+mldsta D-strat    66     0.48       3
+       E          66     1.08       1
+       F-strat    66     1.30       1
+
+== R1 held-out time blocks (UCI HAR, WISDM; the twelve methods retrained without the held-out blocks) ==
+condition                C    E  D-strat  F-strat  C-tr  C-ho  E-ho  D-tr-strat  D-ho-strat  F-ho-strat  CS-ho  CS-ho-strat
+dataset model                                                                                                              
+UCI HAR AMC-CNN       99.3 97.6     82.5     61.1  99.8  99.9  99.5        97.3        99.8        99.6  100.0         99.9
+        Bi-LSTM       97.2 89.8     77.5     51.6  98.9  97.8  96.2        96.1        97.1        95.6   98.4         97.7
+        CNN-LSTM      89.9 82.1     66.3     51.7  92.3  93.0  90.5        84.1        92.5        90.7   94.2         93.7
+        DeepConvLSTM  66.1 63.9     45.3     42.3  68.7  72.2  72.8        55.8        71.9        74.7   73.3         73.1
+        Hybrid DL     95.4 79.3     88.0     53.8  98.3  94.2  86.3        97.7        93.2        84.2   96.3         95.5
+        IDNet         83.6 69.6     56.6     47.4  91.1  81.9  76.9        82.7        81.2        78.2   82.6         82.1
+        Matching Net. 94.6 86.8     69.3     48.9  97.1  96.3  93.1        89.9        95.8        92.9   97.5         97.2
+        MC-CNN-GRU    99.4 96.1     92.1     67.9  99.8  99.8  99.4        98.6        99.8        99.1   99.9         99.9
+        MDST-Net      98.0 88.5     92.7     65.8  99.2  98.7  95.1        98.9        98.3        95.0   99.4         99.2
+        ProtoNet      88.8 72.9     79.0     52.7  93.0  90.7  86.2        91.1        90.1        86.2   93.1         92.7
+        SMO-DNN       86.8 76.0     62.4     46.8  89.4  89.3  85.7        80.9        89.3        85.1   90.8         90.3
+        WISNet        99.2 93.7     93.6     60.9  99.9  99.6  98.0        99.6        99.3        97.9   99.8         99.5
+WISDM   AMC-CNN       97.5 91.9     94.9     83.5  99.1  98.0  95.3        98.8        96.5        94.5   98.4         97.2
+        Bi-LSTM       93.8 81.8     87.2     67.1  97.4  94.0  89.7        96.4        91.0        87.2   95.2         92.4
+        CNN-LSTM      93.4 82.4     87.9     69.8  96.3  94.2  90.0        95.3        91.2        87.2   95.6         93.0
+        DeepConvLSTM  89.1 73.1     81.5     60.0  92.9  90.8  82.4        90.4        88.3        80.1   92.9         90.8
+        Hybrid DL     94.6 74.0     90.7     64.1  98.0  92.7  80.4        97.5        89.3        76.9   95.3         92.3
+        IDNet         90.0 80.2     79.0     66.6  94.7  91.0  87.9        92.1        88.0        86.3   92.2         89.6
+        Matching Net. 92.4 86.8     83.8     74.7  95.5  94.3  92.4        93.6        91.6        90.2   95.3         93.0
+        MC-CNN-GRU    98.3 92.7     95.8     81.7  99.7  98.6  96.1        99.5        96.8        95.2   99.0         97.5
+        MDST-Net      96.0 86.0     91.5     74.7  98.1  96.1  91.0        97.4        93.6        89.2   97.0         94.6
+        ProtoNet      86.1 68.0     82.1     62.8  89.6  86.1  74.8        88.5        85.1        75.0   89.0         87.9
+        SMO-DNN       88.4 79.8     80.4     66.0  92.6  91.0  87.9        90.4        88.4        85.7   92.5         90.1
+        WISNet        97.4 88.9     93.8     74.5  99.5  97.7  94.0        99.3        94.7        91.9   98.4         95.6
+dataset                                            name         model  n   diff      lo       hi  ahead  behind        p     holm  established
+UCI HAR              memorisation, random (C-tr - C-ho)       AMC-CNN 30 -0.062  -0.122 -0.00215      0       5   0.0452    0.271        False
+UCI HAR              memorisation, random (C-tr - C-ho)       Bi-LSTM 30   1.11   0.765     1.46      5       0 0.000902  0.00902         True
+UCI HAR              memorisation, random (C-tr - C-ho)      CNN-LSTM 30 -0.705    -1.9    0.494      1       4    0.178    0.534        False
+UCI HAR              memorisation, random (C-tr - C-ho)  DeepConvLSTM 30  -3.42   -6.22   -0.613      0       5   0.0277    0.194        False
+UCI HAR              memorisation, random (C-tr - C-ho)     Hybrid DL 30   4.06   -1.53     9.65      5       0    0.114    0.455        False
+UCI HAR              memorisation, random (C-tr - C-ho)         IDNet 30   9.23    7.28     11.2      5       0 0.000192  0.00231         True
+UCI HAR              memorisation, random (C-tr - C-ho) Matching Net. 30  0.755   -0.09      1.6      4       1   0.0682    0.341        False
+UCI HAR              memorisation, random (C-tr - C-ho)    MC-CNN-GRU 30 0.0233 -0.0621    0.109      3       2    0.491    0.885        False
+UCI HAR              memorisation, random (C-tr - C-ho)      MDST-Net 30  0.507   0.363    0.651      5       0 0.000616  0.00678        False
+UCI HAR              memorisation, random (C-tr - C-ho)      ProtoNet 30   2.35    1.11     3.58      5       0  0.00618   0.0557        False
+UCI HAR              memorisation, random (C-tr - C-ho)       SMO-DNN 30  0.177  -0.401    0.755      3       2    0.442    0.885        False
+UCI HAR              memorisation, random (C-tr - C-ho)        WISNet 30  0.274  0.0868    0.461      5       0   0.0153    0.122        False
+  WISDM              memorisation, random (C-tr - C-ho)       AMC-CNN 36   1.09   0.855     1.33      5       0 0.000211  0.00169         True
+  WISDM              memorisation, random (C-tr - C-ho)       Bi-LSTM 36   3.44    2.83     4.08      5       0 0.000104  0.00104         True
+  WISDM              memorisation, random (C-tr - C-ho)      CNN-LSTM 36   2.15    1.08     3.28      5       0  0.00533   0.0213         True
+  WISDM              memorisation, random (C-tr - C-ho)  DeepConvLSTM 36    2.1    1.24     2.94      5       0  0.00239    0.012         True
+  WISDM              memorisation, random (C-tr - C-ho)     Hybrid DL 36   5.27    4.14     6.46      5       0 0.000219  0.00169         True
+  WISDM              memorisation, random (C-tr - C-ho)         IDNet 36   3.72    3.22     4.24      5       0 3.46e-05  0.00038         True
+  WISDM              memorisation, random (C-tr - C-ho) Matching Net. 36   1.12   0.435     1.81      5       0   0.0105   0.0213         True
+  WISDM              memorisation, random (C-tr - C-ho)    MC-CNN-GRU 36   1.08   0.879      1.3      5       0 0.000133   0.0012         True
+  WISDM              memorisation, random (C-tr - C-ho)      MDST-Net 36   2.03    1.78     2.28      5       0 2.21e-05 0.000265         True
+  WISDM              memorisation, random (C-tr - C-ho)      ProtoNet 36   3.43    1.66      5.2      5       0  0.00575   0.0213         True
+  WISDM              memorisation, random (C-tr - C-ho)       SMO-DNN 36   1.57   0.231     2.96      5       0   0.0314   0.0314         True
+  WISDM              memorisation, random (C-tr - C-ho)        WISNet 36   1.84    1.36     2.34      5       0 0.000459  0.00275         True
+UCI HAR memorisation, matched (D-tr-strat - D-ho-strat)       AMC-CNN 30  -2.51   -3.94    -1.07      0       5  0.00833   0.0666        False
+UCI HAR memorisation, matched (D-tr-strat - D-ho-strat)       Bi-LSTM 30     -1   -2.24    0.237      1       4   0.0881     0.44        False
+UCI HAR memorisation, matched (D-tr-strat - D-ho-strat)      CNN-LSTM 30  -8.32     -12    -4.61      0       5   0.0034    0.034         True
+UCI HAR memorisation, matched (D-tr-strat - D-ho-strat)  DeepConvLSTM 30  -16.2     -20    -12.4      0       5 0.000297  0.00356         True
+UCI HAR memorisation, matched (D-tr-strat - D-ho-strat)     Hybrid DL 30    4.5   -1.66     10.7      5       0    0.113     0.44        False
+UCI HAR memorisation, matched (D-tr-strat - D-ho-strat)         IDNet 30   1.45  -0.473     3.38      4       1    0.104     0.44        False
+UCI HAR memorisation, matched (D-tr-strat - D-ho-strat) Matching Net. 30  -5.99    -9.7    -2.28      0       5   0.0109   0.0765        False
+UCI HAR memorisation, matched (D-tr-strat - D-ho-strat)    MC-CNN-GRU 30  -1.19   -2.11   -0.269      0       5    0.023    0.138        False
+UCI HAR memorisation, matched (D-tr-strat - D-ho-strat)      MDST-Net 30  0.615   0.305    0.926      5       0  0.00532   0.0479        False
+UCI HAR memorisation, matched (D-tr-strat - D-ho-strat)      ProtoNet 30  0.967   -1.79     3.72      3       2    0.385     0.44        False
+UCI HAR memorisation, matched (D-tr-strat - D-ho-strat)       SMO-DNN 30  -8.44   -10.5    -6.34      0       5 0.000364    0.004         True
+UCI HAR memorisation, matched (D-tr-strat - D-ho-strat)        WISNet 30  0.233  -0.211    0.677      4       1     0.22     0.44        False
+  WISDM memorisation, matched (D-tr-strat - D-ho-strat)       AMC-CNN 36   2.36    2.05     2.68      5       0 3.22e-05 0.000353         True
+  WISDM memorisation, matched (D-tr-strat - D-ho-strat)       Bi-LSTM 36   5.44    4.71     6.17      5       0  3.2e-05 0.000353         True
+  WISDM memorisation, matched (D-tr-strat - D-ho-strat)      CNN-LSTM 36   4.14    2.98     5.36      5       0  0.00062  0.00434         True
+  WISDM memorisation, matched (D-tr-strat - D-ho-strat)  DeepConvLSTM 36   2.16  -0.466     4.69      4       1   0.0853    0.171        False
+  WISDM memorisation, matched (D-tr-strat - D-ho-strat)     Hybrid DL 36   8.25    6.94     9.57      5       0 6.36e-05 0.000509         True
+  WISDM memorisation, matched (D-tr-strat - D-ho-strat)         IDNet 36   4.12    2.45     5.87      5       0  0.00251   0.0125         True
+  WISDM memorisation, matched (D-tr-strat - D-ho-strat) Matching Net. 36   1.99   0.339     3.55      5       0   0.0282    0.113        False
+  WISDM memorisation, matched (D-tr-strat - D-ho-strat)    MC-CNN-GRU 36   2.64    2.29     2.99      5       0 3.23e-05 0.000353         True
+  WISDM memorisation, matched (D-tr-strat - D-ho-strat)      MDST-Net 36   3.84    2.42     5.18      5       0  0.00158   0.0095         True
+  WISDM memorisation, matched (D-tr-strat - D-ho-strat)      ProtoNet 36   3.39    0.13     6.71      4       1   0.0447    0.134        False
+  WISDM memorisation, matched (D-tr-strat - D-ho-strat)       SMO-DNN 36   2.04    -0.8     4.95      4       1    0.116    0.171        False
+  WISDM memorisation, matched (D-tr-strat - D-ho-strat)        WISNet 36   4.56    4.14     4.99      5       0 7.62e-06 9.14e-05         True
+UCI HAR               familiarity, random (C-ho - E-ho)       AMC-CNN 30  0.364  -0.529     1.26      2       3    0.321        1        False
+UCI HAR               familiarity, random (C-ho - E-ho)       Bi-LSTM 30   1.54   -1.57     4.65      4       1    0.241        1        False
+UCI HAR               familiarity, random (C-ho - E-ho)      CNN-LSTM 30   2.53   -5.98       11      2       3    0.456        1        False
+UCI HAR               familiarity, random (C-ho - E-ho)  DeepConvLSTM 30 -0.629   -8.65     7.39      2       3    0.838        1        False
+UCI HAR               familiarity, random (C-ho - E-ho)     Hybrid DL 30   7.91    2.08     13.7      4       1   0.0196    0.216        False
+UCI HAR               familiarity, random (C-ho - E-ho)         IDNet 30      5   -2.27     12.3      4       1    0.129        1        False
+UCI HAR               familiarity, random (C-ho - E-ho) Matching Net. 30   3.26   -4.41     10.9      3       2    0.303        1        False
+UCI HAR               familiarity, random (C-ho - E-ho)    MC-CNN-GRU 30  0.465 -0.0175    0.947      4       1   0.0555    0.555        False
+UCI HAR               familiarity, random (C-ho - E-ho)      MDST-Net 30   3.65    1.65     5.65      5       0   0.0071   0.0852        False
+UCI HAR               familiarity, random (C-ho - E-ho)      ProtoNet 30   4.54  -0.585     9.66      4       1   0.0697    0.628        False
+UCI HAR               familiarity, random (C-ho - E-ho)       SMO-DNN 30   3.55   -7.72     14.8      3       2    0.431        1        False
+UCI HAR               familiarity, random (C-ho - E-ho)        WISNet 30   1.57  -0.728     3.86      4       1    0.131        1        False
+  WISDM               familiarity, random (C-ho - E-ho)       AMC-CNN 36   2.68  -0.117     5.29      4       1   0.0566    0.283        False
+  WISDM               familiarity, random (C-ho - E-ho)       Bi-LSTM 36   4.27  -0.483      8.9      4       1   0.0675    0.283        False
+  WISDM               familiarity, random (C-ho - E-ho)      CNN-LSTM 36   4.22    1.92     6.36      5       0  0.00661   0.0727        False
+  WISDM               familiarity, random (C-ho - E-ho)  DeepConvLSTM 36   8.34   0.832     15.8      4       1   0.0367     0.22        False
+  WISDM               familiarity, random (C-ho - E-ho)     Hybrid DL 36   12.2    7.89     16.4      5       0  0.00139   0.0167         True
+  WISDM               familiarity, random (C-ho - E-ho)         IDNet 36   3.11  -0.317     6.38      4       1   0.0658    0.283        False
+  WISDM               familiarity, random (C-ho - E-ho) Matching Net. 36   1.93   -1.85     5.47      4       1    0.243    0.283        False
+  WISDM               familiarity, random (C-ho - E-ho)    MC-CNN-GRU 36   2.52   0.883     4.07      5       0   0.0125   0.0998        False
+  WISDM               familiarity, random (C-ho - E-ho)      MDST-Net 36   5.08     1.2      8.8      5       0   0.0216    0.151        False
+  WISDM               familiarity, random (C-ho - E-ho)      ProtoNet 36   11.4    4.54       18      5       0  0.00968   0.0888        False
+  WISDM               familiarity, random (C-ho - E-ho)       SMO-DNN 36   3.11  -0.278     6.42      4       1   0.0636    0.283        False
+  WISDM               familiarity, random (C-ho - E-ho)        WISNet 36   3.74    1.55     5.86      5       0  0.00888   0.0888        False
+UCI HAR  familiarity, matched (D-ho-strat - F-ho-strat)       AMC-CNN 30  0.254  -0.742     1.25      2       3    0.518        1        False
+UCI HAR  familiarity, matched (D-ho-strat - F-ho-strat)       Bi-LSTM 30   1.42   -2.17        5      3       2    0.334        1        False
+UCI HAR  familiarity, matched (D-ho-strat - F-ho-strat)      CNN-LSTM 30   1.79   -7.16     10.7      2       3    0.608        1        False
+UCI HAR  familiarity, matched (D-ho-strat - F-ho-strat)  DeepConvLSTM 30  -2.76   -11.4     5.85      1       4    0.424        1        False
+UCI HAR  familiarity, matched (D-ho-strat - F-ho-strat)     Hybrid DL 30   9.03    1.82     16.2      4       1   0.0255     0.28        False
+UCI HAR  familiarity, matched (D-ho-strat - F-ho-strat)         IDNet 30   3.06   -3.08      9.2      4       1    0.239        1        False
+UCI HAR  familiarity, matched (D-ho-strat - F-ho-strat) Matching Net. 30    2.9   -4.61     10.4      2       3    0.344        1        False
+UCI HAR  familiarity, matched (D-ho-strat - F-ho-strat)    MC-CNN-GRU 30  0.631  0.0018     1.26      5       0   0.0496    0.496        False
+UCI HAR  familiarity, matched (D-ho-strat - F-ho-strat)      MDST-Net 30    3.3    1.42     5.17      5       0  0.00823   0.0987        False
+UCI HAR  familiarity, matched (D-ho-strat - F-ho-strat)      ProtoNet 30   3.89   -2.12     9.91      4       1    0.147        1        False
+UCI HAR  familiarity, matched (D-ho-strat - F-ho-strat)       SMO-DNN 30   4.24   -8.36     16.8      3       2    0.403        1        False
+UCI HAR  familiarity, matched (D-ho-strat - F-ho-strat)        WISNet 30   1.44   -1.68     4.56      3       2    0.269        1        False
+  WISDM  familiarity, matched (D-ho-strat - F-ho-strat)       AMC-CNN 36   1.92  -0.178     3.92      4       1   0.0643    0.343        False
+  WISDM  familiarity, matched (D-ho-strat - F-ho-strat)       Bi-LSTM 36   3.78   -1.98     9.49      4       1    0.143     0.43        False
+  WISDM  familiarity, matched (D-ho-strat - F-ho-strat)      CNN-LSTM 36   3.99    1.58     6.33      5       0  0.00982    0.108        False
+  WISDM  familiarity, matched (D-ho-strat - F-ho-strat)  DeepConvLSTM 36   8.21  -0.885     17.3      4       1   0.0663    0.343        False
+  WISDM  familiarity, matched (D-ho-strat - F-ho-strat)     Hybrid DL 36   12.3     8.7       16      5       0 0.000707  0.00849         True
+  WISDM  familiarity, matched (D-ho-strat - F-ho-strat)         IDNet 36   1.72   -1.93     5.21      4       1    0.272    0.543        False
+  WISDM  familiarity, matched (D-ho-strat - F-ho-strat) Matching Net. 36   1.38   -3.03     5.63      4       1    0.451    0.543        False
+  WISDM  familiarity, matched (D-ho-strat - F-ho-strat)    MC-CNN-GRU 36   1.67   0.414     2.93      5       0    0.021     0.21        False
+  WISDM  familiarity, matched (D-ho-strat - F-ho-strat)      MDST-Net 36   4.36   0.882     7.75      5       0   0.0251    0.226        False
+  WISDM  familiarity, matched (D-ho-strat - F-ho-strat)      ProtoNet 36     10   0.512     19.4      4       1   0.0429    0.343        False
+  WISDM  familiarity, matched (D-ho-strat - F-ho-strat)       SMO-DNN 36   2.67  -0.064     5.35      4       1   0.0535    0.343        False
+  WISDM  familiarity, matched (D-ho-strat - F-ho-strat)        WISNet 36   2.82  0.0897     5.55      5       0   0.0456    0.343        False
+UCI HAR           closed set (CS-ho-strat - F-ho-strat)       AMC-CNN 30  0.349  -0.623     1.32      2       3    0.375        1        False
+UCI HAR           closed set (CS-ho-strat - F-ho-strat)       Bi-LSTM 30   2.09   -1.47     5.65      4       1    0.178        1        False
+UCI HAR           closed set (CS-ho-strat - F-ho-strat)      CNN-LSTM 30   3.05    -6.1     12.2      3       2    0.407        1        False
+UCI HAR           closed set (CS-ho-strat - F-ho-strat)  DeepConvLSTM 30  -1.62   -10.5     7.22      3       2    0.638        1        False
+UCI HAR           closed set (CS-ho-strat - F-ho-strat)     Hybrid DL 30   11.3    2.98     19.6      4       1   0.0196    0.215        False
+UCI HAR           closed set (CS-ho-strat - F-ho-strat)         IDNet 30   3.94   -2.87     10.8      3       2    0.183        1        False
+UCI HAR           closed set (CS-ho-strat - F-ho-strat) Matching Net. 30   4.21   -3.46     11.9      4       1    0.202        1        False
+UCI HAR           closed set (CS-ho-strat - F-ho-strat)    MC-CNN-GRU 30  0.756  0.0839     1.43      5       0   0.0354    0.354        False
+UCI HAR           closed set (CS-ho-strat - F-ho-strat)      MDST-Net 30   4.17    2.01     6.32      5       0   0.0058   0.0697        False
+UCI HAR           closed set (CS-ho-strat - F-ho-strat)      ProtoNet 30   6.47  -0.329     13.3      4       1   0.0574    0.517        False
+UCI HAR           closed set (CS-ho-strat - F-ho-strat)       SMO-DNN 30   5.23   -9.48     19.9      3       2     0.38        1        False
+UCI HAR           closed set (CS-ho-strat - F-ho-strat)        WISNet 30   1.66   -1.37     4.69      3       2    0.202        1        False
+  WISDM           closed set (CS-ho-strat - F-ho-strat)       AMC-CNN 36   2.66   0.367     4.83      5       0   0.0319    0.212        False
+  WISDM           closed set (CS-ho-strat - F-ho-strat)       Bi-LSTM 36   5.26    -1.2     11.7      4       1   0.0865    0.221        False
+  WISDM           closed set (CS-ho-strat - F-ho-strat)      CNN-LSTM 36    5.8    3.41     8.14      5       0  0.00247   0.0272         True
+  WISDM           closed set (CS-ho-strat - F-ho-strat)  DeepConvLSTM 36   10.7   0.711     20.8      4       1    0.041    0.212        False
+  WISDM           closed set (CS-ho-strat - F-ho-strat)     Hybrid DL 36   15.3    11.2     19.4      5       0 0.000487  0.00585         True
+  WISDM           closed set (CS-ho-strat - F-ho-strat)         IDNet 36   3.29  -0.492     6.92      4       1   0.0737    0.221        False
+  WISDM           closed set (CS-ho-strat - F-ho-strat) Matching Net. 36   2.77   -2.26     7.63      4       1    0.206    0.221        False
+  WISDM           closed set (CS-ho-strat - F-ho-strat)    MC-CNN-GRU 36   2.32   0.509     4.13      5       0   0.0237    0.189        False
+  WISDM           closed set (CS-ho-strat - F-ho-strat)      MDST-Net 36   5.35    1.47     9.13      5       0   0.0184    0.184        False
+  WISDM           closed set (CS-ho-strat - F-ho-strat)      ProtoNet 36   12.9    1.98     23.5      4       1   0.0304    0.212        False
+  WISDM           closed set (CS-ho-strat - F-ho-strat)       SMO-DNN 36   4.34    1.08     7.57      5       0   0.0207    0.187        False
+  WISDM           closed set (CS-ho-strat - F-ho-strat)        WISNet 36   3.71   0.356     7.03      5       0   0.0372    0.212        False
+UCI HAR               closed set, random (CS-ho - E-ho)       AMC-CNN 30  0.444  -0.451     1.34      3       2    0.241    0.962        False
+UCI HAR               closed set, random (CS-ho - E-ho)       Bi-LSTM 30   2.19   -0.79     5.17      4       1    0.111    0.665        False
+UCI HAR               closed set, random (CS-ho - E-ho)      CNN-LSTM 30   3.68    -4.7     12.1      3       2     0.29    0.962        False
+UCI HAR               closed set, random (CS-ho - E-ho)  DeepConvLSTM 30  0.529   -7.78     8.83      3       2    0.868    0.962        False
+UCI HAR               closed set, random (CS-ho - E-ho)     Hybrid DL 30   9.99    3.25     16.7      5       0   0.0146    0.161        False
+UCI HAR               closed set, random (CS-ho - E-ho)         IDNet 30   5.74  -0.961     12.4      4       1   0.0761    0.609        False
+UCI HAR               closed set, random (CS-ho - E-ho) Matching Net. 30    4.4    -3.2       12      4       1    0.183    0.916        False
+UCI HAR               closed set, random (CS-ho - E-ho)    MC-CNN-GRU 30  0.567  0.0878     1.05      5       0   0.0304    0.286        False
+UCI HAR               closed set, random (CS-ho - E-ho)      MDST-Net 30    4.3    2.14     6.45      5       0   0.0052   0.0625        False
+UCI HAR               closed set, random (CS-ho - E-ho)      ProtoNet 30   6.97    1.19     12.7      4       1   0.0286    0.286        False
+UCI HAR               closed set, random (CS-ho - E-ho)       SMO-DNN 30   5.08   -7.36     17.5      3       2    0.321    0.962        False
+UCI HAR               closed set, random (CS-ho - E-ho)        WISNet 30   1.79  -0.398     3.98      5       0   0.0856    0.609        False
+  WISDM               closed set, random (CS-ho - E-ho)       AMC-CNN 36   3.15   0.131     5.98      4       1   0.0441    0.183        False
+  WISDM               closed set, random (CS-ho - E-ho)       Bi-LSTM 36   5.46   0.336     10.5      4       1   0.0415    0.183        False
+  WISDM               closed set, random (CS-ho - E-ho)      CNN-LSTM 36   5.67    3.27      7.9      5       0   0.0026   0.0286         True
+  WISDM               closed set, random (CS-ho - E-ho)  DeepConvLSTM 36   10.4     1.6     19.2      4       1   0.0305    0.183        False
+  WISDM               closed set, random (CS-ho - E-ho)     Hybrid DL 36   14.9      10     19.6      5       0  0.00101   0.0121         True
+  WISDM               closed set, random (CS-ho - E-ho)         IDNet 36   4.33   0.633     7.88      5       0   0.0311    0.183        False
+  WISDM               closed set, random (CS-ho - E-ho) Matching Net. 36    2.9    -1.4     6.91      4       1    0.139    0.183        False
+  WISDM               closed set, random (CS-ho - E-ho)    MC-CNN-GRU 36    2.9    1.14     4.56      5       0  0.00977   0.0827        False
+  WISDM               closed set, random (CS-ho - E-ho)      MDST-Net 36   6.05    1.71     10.2      5       0   0.0176    0.123        False
+  WISDM               closed set, random (CS-ho - E-ho)      ProtoNet 36   14.2    5.81     22.4      5       0  0.00919   0.0827        False
+  WISDM               closed set, random (CS-ho - E-ho)       SMO-DNN 36   4.58   0.404     8.71      5       0   0.0381    0.183        False
+  WISDM               closed set, random (CS-ho - E-ho)        WISNet 36   4.39    1.96     6.74      5       0   0.0072    0.072        False
+UCI HAR   full protocol effect, retrained (C - F-strat)       AMC-CNN 30   38.2    13.3     63.1      5       0   0.0131   0.0254         True
+UCI HAR   full protocol effect, retrained (C - F-strat)       Bi-LSTM 30   45.6    26.9     64.2      5       0  0.00246   0.0172         True
+UCI HAR   full protocol effect, retrained (C - F-strat)      CNN-LSTM 30   38.2    24.6     51.8      5       0  0.00145   0.0116         True
+UCI HAR   full protocol effect, retrained (C - F-strat)  DeepConvLSTM 30   23.8      14     33.5      5       0  0.00248   0.0172         True
+UCI HAR   full protocol effect, retrained (C - F-strat)     Hybrid DL 30   41.6    28.8     54.3      5       0 0.000827  0.00827         True
+UCI HAR   full protocol effect, retrained (C - F-strat)         IDNet 30   36.2      24     48.4      5       0  0.00118   0.0106         True
+UCI HAR   full protocol effect, retrained (C - F-strat) Matching Net. 30   45.7    32.1     59.4      5       0 0.000736  0.00809         True
+UCI HAR   full protocol effect, retrained (C - F-strat)    MC-CNN-GRU 30   31.5    11.1     51.9      5       0   0.0127   0.0254         True
+UCI HAR   full protocol effect, retrained (C - F-strat)      MDST-Net 30   32.3      14     50.5      5       0    0.008    0.024         True
+UCI HAR   full protocol effect, retrained (C - F-strat)      ProtoNet 30   36.1    19.4     52.9      5       0  0.00388   0.0194         True
+UCI HAR   full protocol effect, retrained (C - F-strat)       SMO-DNN 30     40    30.4     49.5      5       0 0.000313  0.00376         True
+UCI HAR   full protocol effect, retrained (C - F-strat)        WISNet 30   38.3    20.3     56.3      5       0  0.00408   0.0194         True
+  WISDM   full protocol effect, retrained (C - F-strat)       AMC-CNN 36     14    8.11     19.9      5       0  0.00274   0.0226         True
+  WISDM   full protocol effect, retrained (C - F-strat)       Bi-LSTM 36   26.7    13.8     39.7      5       0  0.00458   0.0241         True
+  WISDM   full protocol effect, retrained (C - F-strat)      CNN-LSTM 36   23.6    13.9     33.3      5       0  0.00252   0.0226         True
+  WISDM   full protocol effect, retrained (C - F-strat)  DeepConvLSTM 36   29.2    22.1     36.1      5       0 0.000316  0.00348         True
+  WISDM   full protocol effect, retrained (C - F-strat)     Hybrid DL 36   30.5    23.8     37.1      5       0 0.000217   0.0026         True
+  WISDM   full protocol effect, retrained (C - F-strat)         IDNet 36   23.4    7.24     39.5      5       0   0.0158   0.0241         True
+  WISDM   full protocol effect, retrained (C - F-strat) Matching Net. 36   17.7    8.56     26.7      5       0  0.00572   0.0241         True
+  WISDM   full protocol effect, retrained (C - F-strat)    MC-CNN-GRU 36   16.6    6.73     26.4      5       0  0.00951   0.0241         True
+  WISDM   full protocol effect, retrained (C - F-strat)      MDST-Net 36   21.3    11.7     30.7      5       0  0.00344   0.0241         True
+  WISDM   full protocol effect, retrained (C - F-strat)      ProtoNet 36   23.4    15.2       31      5       0  0.00124   0.0124         True
+  WISDM   full protocol effect, retrained (C - F-strat)       SMO-DNN 36   22.5    12.1     32.9      5       0  0.00389   0.0241         True
+  WISDM   full protocol effect, retrained (C - F-strat)        WISNet 36   22.9    12.1     33.8      5       0  0.00414   0.0241         True
+
+summary: per dataset and difference, median over methods [range], established count
+  UCI HAR  memorisation, random (C-tr - C-ho)                    0.4 [ -3.4,   9.2]  established  2 of 12
+  WISDM    memorisation, random (C-tr - C-ho)                    2.1 [  1.1,   5.3]  established 12 of 12
+  UCI HAR  memorisation, matched (D-tr-strat - D-ho-strat)      -1.1 [-16.2,   4.5]  established  3 of 12
+  WISDM    memorisation, matched (D-tr-strat - D-ho-strat)       3.6 [  2.0,   8.2]  established  8 of 12
+  UCI HAR  familiarity, random (C-ho - E-ho)                     2.9 [ -0.6,   7.9]  established  0 of 12
+  WISDM    familiarity, random (C-ho - E-ho)                     4.0 [  1.9,  12.2]  established  1 of 12
+  UCI HAR  familiarity, matched (D-ho-strat - F-ho-strat)        2.3 [ -2.8,   9.0]  established  0 of 12
+  WISDM    familiarity, matched (D-ho-strat - F-ho-strat)        3.3 [  1.4,  12.3]  established  1 of 12
+  UCI HAR  closed set (CS-ho-strat - F-ho-strat)                 3.5 [ -1.6,  11.3]  established  0 of 12
+  WISDM    closed set (CS-ho-strat - F-ho-strat)                 4.8 [  2.3,  15.3]  established  2 of 12
+  UCI HAR  closed set, random (CS-ho - E-ho)                     4.0 [  0.4,  10.0]  established  0 of 12
+  WISDM    closed set, random (CS-ho - E-ho)                     5.0 [  2.9,  14.9]  established  2 of 12
+  UCI HAR  full protocol effect, retrained (C - F-strat)        38.2 [ 23.8,  45.7]  established 12 of 12
+  WISDM    full protocol effect, retrained (C - F-strat)        23.1 [ 14.0,  30.5]  established 12 of 12
+
+== R2 controls on the activity-matched split (saved fold models; matched minus time halves) ==
+condition              C-static  C-static-strat  C-gal3  C-gal3-strat  C-gal6  C-gal6-strat  V-eer  V-eer-strat  V-tar1  V-tar1-strat  F-noise  F-noise-strat  F-drop  F-drop-strat  D-strat  F-strat    C    E    B
+dataset model                                                                                                                                                                                                       
+UCI HAR AMC-CNN            40.1            41.6    70.6          70.4    60.8          60.7   22.3         22.2    40.1          40.2     63.0           62.9    40.7          40.8     86.3     63.0 99.6 97.8 94.4
+        Bi-LSTM            39.5            40.1    64.9          65.0    48.0          48.1   24.0         24.1    26.8          26.3     52.2           52.0    34.2          33.7     84.6     52.5 98.5 89.7 92.3
+        CNN-LSTM           33.7            35.7    61.8          62.0    49.2          49.4   32.2         31.9    21.9          23.3     51.5           51.4    36.8          36.5     73.5     52.4 94.0 84.3 89.8
+        DeepConvLSTM       32.7            33.6    59.4          58.7    42.8          42.6   31.5         31.5    18.7          19.5     46.4           46.2    32.8          33.0     62.8     46.6 84.5 75.6 89.6
+        Hybrid DL          35.1            36.7    66.6          66.7    53.3          53.2   26.1         26.1    30.9          30.6     56.1           56.0    39.7          39.7     94.1     56.7 98.4 85.6 93.0
+        IDNet              31.7            33.0    63.6          63.3    48.0          47.9   29.4         29.4    15.5          16.2     51.1           51.1    38.4          38.3     75.6     52.0 91.5 75.2 89.4
+        Matching Net.      35.6            37.6    68.8          68.7    54.5          54.1   24.4         24.3    25.9          26.0     56.1           55.7    39.3          39.3     67.7     57.8 96.0 91.5 92.4
+        MC-CNN-GRU         38.4            39.5    75.8          75.9    66.0          65.1   18.1         18.2    45.4          45.1     67.8           67.5    42.3          42.3     93.3     68.2 99.6 96.3 93.2
+        MDST-Net           30.6            31.0    76.0          75.8    62.2          61.9   21.6         21.7    36.4          35.5     63.9           63.6    43.6          43.6     94.9     65.7 98.9 90.5 94.1
+        ProtoNet           25.7            26.7    68.8          68.9    54.3          54.4   31.2         31.3    21.1          21.5     55.9           55.9    40.8          41.2     87.2     57.8 93.9 77.0 91.6
+        SMO-DNN            35.9            38.1    61.3          60.9    47.0          46.0   29.3         29.3    15.0          14.8     49.4           49.0    35.3          35.3     68.2     49.8 90.4 79.7 91.5
+        WISNet             39.5            40.6    71.7          71.3    59.6          59.2   23.8         23.8    35.9          36.4     62.4           61.8    41.2          41.3     95.8     62.3 99.7 94.7 93.6
+WISDM   AMC-CNN            61.3            92.7    71.0          88.5    56.2          80.9   25.7         15.0    21.1          43.8     58.5           80.5    28.3          35.2     97.6     82.7 98.4 92.1 94.8
+        Bi-LSTM            60.9            95.0    64.2          78.1    47.3          66.8   30.8         21.6    15.5          29.4     51.1           68.9    32.0          35.9     93.6     69.6 96.4 83.2 87.0
+        CNN-LSTM           54.7            92.2    66.2          79.6    50.5          69.0   30.6         22.0    15.6          28.0     54.0           70.6    30.4          35.1     93.4     71.6 95.5 82.6 88.9
+        DeepConvLSTM       59.3            89.8    60.6          72.7    45.9          59.5   33.4         26.1    11.5          19.3     48.3           61.5    30.1          31.9     90.0     62.4 92.6 75.4 89.0
+        Hybrid DL          61.6            95.7    60.0          73.9    44.6          62.3   32.3         23.9    10.8          22.0     47.5           63.3    31.1          36.5     96.1     65.4 97.0 75.4 89.6
+        IDNet              35.3            95.8    58.2          76.6    42.6          64.4   28.5         20.4    18.6          35.6     46.0           66.3    26.7          31.5     87.0     67.3 92.9 80.9 88.8
+        Matching Net.      45.8            94.6    68.3          82.4    51.5          70.7   32.8         21.7    13.1          30.2     55.1           73.0    34.2          39.4     86.7     73.6 93.6 86.8 90.7
+        MC-CNN-GRU         66.4            97.4    68.3          86.7    55.0          79.7   28.7         16.0    23.4          50.8     57.8           79.9    32.5          38.7     98.5     81.2 99.1 92.7 94.5
+        MDST-Net           42.4            85.0    65.8          82.6    48.8          72.0   32.8         23.5    11.2          27.3     52.2           73.8    29.9          36.1     95.4     74.8 97.3 86.3 89.8
+        ProtoNet           41.2            66.2    63.6          75.1    44.0          57.8   32.9         25.5     9.5          16.8     48.4           61.2    31.8          36.0     85.8     62.2 88.1 69.2 90.4
+        SMO-DNN            43.7            93.2    62.5          76.0    46.1          63.1   30.6         25.4    15.1          23.9     49.5           65.5    31.6          35.9     87.4     66.5 91.8 78.8 89.1
+        WISNet             56.7            95.9    65.6          83.7    51.6          74.9   31.3         20.1    15.2          30.2     54.6           75.1    25.0          29.5     98.6     77.2 99.0 89.6 91.4
+
+per control, median over methods of matched - halves [range]; methods with all folds the same sign (EER: lower is better)
+  UCI HAR  C-static: matched - halves    1.2 [  0.4,   2.2]  all folds up  4, all down  0, of 12
+  WISDM    C-static: matched - halves   36.6 [ 24.6,  62.8]  all folds up 12, all down  0, of 12
+  UCI HAR  C-gal3: matched - halves     -0.1 [ -0.7,   0.2]  all folds up  0, all down  1, of 12
+  WISDM    C-gal3: matched - halves     14.0 [ 11.5,  18.4]  all folds up 12, all down  0, of 12
+  UCI HAR  C-gal6: matched - halves     -0.2 [ -1.0,   0.2]  all folds up  0, all down  2, of 12
+  WISDM    C-gal6: matched - halves     19.3 [ 13.6,  24.7]  all folds up 12, all down  0, of 12
+  UCI HAR  V-eer: matched - halves       0.0 [ -0.2,   0.1]  all folds up  0, all down  0, of 12
+  WISDM    V-eer: matched - halves      -8.9 [-12.7,  -5.2]  all folds up  0, all down 11, of 12
+  UCI HAR  V-tar1: matched - halves      0.1 [ -0.9,   1.4]  all folds up  0, all down  0, of 12
+  WISDM    V-tar1: matched - halves     14.4 [  7.3,  27.4]  all folds up 11, all down  0, of 12
+  UCI HAR  F-noise: matched - halves    -0.2 [ -0.6,   0.1]  all folds up  0, all down  1, of 12
+  WISDM    F-noise: matched - halves    17.8 [ 12.8,  22.0]  all folds up 11, all down  0, of 12
+  UCI HAR  F-drop: matched - halves      0.0 [ -0.4,   0.4]  all folds up  0, all down  0, of 12
+  WISDM    F-drop: matched - halves      4.7 [  1.8,   6.9]  all folds up  9, all down  0, of 12
+
+== R3 Walk -> other with identical enrolment ==
+UCI HAR: q1 = upstairs, q2 = downstairs; WISDM: q1 = jogging, q2 = upstairs, q3 = downstairs
+condition              C-walk  C-walk-other  C-walk-p  C-walk-other-p  C-walk-q1-p  C-walk-q2-p  C-walk-q3-p
+dataset model                                                                                               
+UCI HAR AMC-CNN          63.1          81.2      63.4            68.0         63.6         72.9          NaN
+        Bi-LSTM          56.5          69.9      56.4            60.3         55.1         65.9          NaN
+        CNN-LSTM         60.4          66.3      60.1            55.5         52.0         59.6          NaN
+        DeepConvLSTM     55.7          63.9      56.0            62.3         60.7         63.9          NaN
+        Hybrid DL        66.6          64.2      66.7            57.1         56.3         57.6          NaN
+        IDNet            59.0          62.6      58.7            57.4         55.5         59.3          NaN
+        Matching Net.    61.4          80.9      61.4            73.2         70.3         76.4          NaN
+        MC-CNN-GRU       74.1          64.3      74.3            64.6         63.7         65.9          NaN
+        MDST-Net         73.0          68.9      73.1            62.3         62.7         62.0          NaN
+        ProtoNet         71.7          63.7      71.5            64.3         66.8         61.5          NaN
+        SMO-DNN          51.8          66.0      51.7            53.6         47.9         59.8          NaN
+        WISNet           65.5          72.6      65.7            68.3         67.9         68.6          NaN
+WISDM   AMC-CNN          87.3          44.2      88.7            43.7         38.9         52.5         43.5
+        Bi-LSTM          72.2          40.3      70.7            39.2         38.6         42.7         41.5
+        CNN-LSTM         76.3          44.7      75.0            42.3         39.7         49.6         47.1
+        DeepConvLSTM     69.9          37.3      69.2            35.1         33.2         42.2         40.5
+        Hybrid DL        77.6          35.9      75.9            33.6         28.4         40.5         40.2
+        IDNet            71.9          34.2      71.1            38.4         36.2         42.0         45.6
+        Matching Net.    72.8          44.8      72.5            38.1         30.7         53.9         48.0
+        MC-CNN-GRU       82.8          43.2      82.6            41.3         35.9         47.9         42.6
+        MDST-Net         83.4          39.3      84.3            38.1         32.1         47.8         43.1
+        ProtoNet         73.6          44.3      74.0            38.8         35.3         49.3         40.1
+        SMO-DNN          69.7          39.3      68.5            38.4         38.4         41.3         40.3
+        WISNet           79.6          40.8      77.7            37.7         35.0         45.2         38.7
+dataset                                 name         model  n  diff    lo    hi  ahead  behind        p    holm  established
+UCI HAR             walking - other (paired)       AMC-CNN 21 -4.61 -30.9  20.1      1       3    0.549       1        False
+UCI HAR             walking - other (paired)       Bi-LSTM 21 -3.85   -24  14.7      1       3    0.498       1        False
+UCI HAR             walking - other (paired)      CNN-LSTM 21  4.59 -41.6  47.2      2       2    0.854       1        False
+UCI HAR             walking - other (paired)  DeepConvLSTM 21 -6.38 -28.8  14.5      1       3    0.371       1        False
+UCI HAR             walking - other (paired)     Hybrid DL 21   9.6 -25.6    42      2       2    0.497       1        False
+UCI HAR             walking - other (paired)         IDNet 21  1.35 -11.9  13.6      2       2    0.843       1        False
+UCI HAR             walking - other (paired) Matching Net. 21 -11.9 -44.6  18.2      1       3    0.273       1        False
+UCI HAR             walking - other (paired)    MC-CNN-GRU 21  9.68 -9.19  27.4      3       1    0.212       1        False
+UCI HAR             walking - other (paired)      MDST-Net 21  10.8 -28.4  49.4      3       1    0.452       1        False
+UCI HAR             walking - other (paired)      ProtoNet 21  7.23 -29.2  41.9      3       1    0.611       1        False
+UCI HAR             walking - other (paired)       SMO-DNN 21 -1.89   -24  18.6      2       2    0.713       1        False
+UCI HAR             walking - other (paired)        WISNet 21  -2.6 -35.5  28.4      2       2    0.749       1        False
+  WISDM             walking - other (paired)       AMC-CNN 35  45.1  25.8  65.7      5       0  0.00311  0.0197         True
+  WISDM             walking - other (paired)       Bi-LSTM 35  31.5  14.1  50.2      5       0  0.00778  0.0244         True
+  WISDM             walking - other (paired)      CNN-LSTM 35  32.7    11  55.3      5       0   0.0142  0.0284         True
+  WISDM             walking - other (paired)  DeepConvLSTM 35  34.1  16.2  51.8      5       0   0.0061  0.0244         True
+  WISDM             walking - other (paired)     Hybrid DL 35  42.3  26.3  59.4      5       0  0.00199  0.0179         True
+  WISDM             walking - other (paired)         IDNet 35  32.6  24.5  40.6      5       0 0.000362 0.00434         True
+  WISDM             walking - other (paired) Matching Net. 35  34.4  18.4  51.1      5       0  0.00412  0.0206         True
+  WISDM             walking - other (paired)    MC-CNN-GRU 35  41.3  26.1  56.5      5       0  0.00165  0.0165         True
+  WISDM             walking - other (paired)      MDST-Net 35  46.3  27.8  66.3      5       0  0.00246  0.0197         True
+  WISDM             walking - other (paired)      ProtoNet 35  35.2  10.9  60.7      5       0   0.0163  0.0284         True
+  WISDM             walking - other (paired)       SMO-DNN 35  30.1  17.9  43.3      5       0  0.00258  0.0197         True
+  WISDM             walking - other (paired)        WISNet 35    40  26.8  54.2      5       0  0.00121  0.0133         True
+UCI HAR walking - other (reported, unpaired)       AMC-CNN 21 -15.5 -40.7  7.81      1       3     0.12       1        False
+UCI HAR walking - other (reported, unpaired)       Bi-LSTM 21 -12.6 -39.5  12.9      1       3    0.204       1        False
+UCI HAR walking - other (reported, unpaired)      CNN-LSTM 21 -5.22 -57.7  43.5      2       2    0.687       1        False
+UCI HAR walking - other (reported, unpaired)  DeepConvLSTM 21 -8.44   -25  7.01      1       3    0.171       1        False
+UCI HAR walking - other (reported, unpaired)     Hybrid DL 21  4.68 -19.8  27.3      2       2    0.649       1        False
+UCI HAR walking - other (reported, unpaired)         IDNet 21 -2.57 -11.2  5.93      1       3    0.399       1        False
+UCI HAR walking - other (reported, unpaired) Matching Net. 21 -19.7 -54.4  12.4      1       3     0.14       1        False
+UCI HAR walking - other (reported, unpaired)    MC-CNN-GRU 21  9.41 -6.77  24.9      3       1    0.166       1        False
+UCI HAR walking - other (reported, unpaired)      MDST-Net 21  6.07 -28.2  39.5      3       1    0.633       1        False
+UCI HAR walking - other (reported, unpaired)      ProtoNet 21  7.54 -21.7  35.3      3       1    0.503       1        False
+UCI HAR walking - other (reported, unpaired)       SMO-DNN 21   -14 -37.6  8.19      1       3    0.134       1        False
+UCI HAR walking - other (reported, unpaired)        WISNet 21 -4.62 -37.1  26.2      2       2    0.621       1        False
+  WISDM walking - other (reported, unpaired)       AMC-CNN 35  43.3  26.8  60.6      5       0  0.00199   0.012         True
+  WISDM walking - other (reported, unpaired)       Bi-LSTM 35  32.3  14.5  50.4      5       0  0.00737  0.0369         True
+  WISDM walking - other (reported, unpaired)      CNN-LSTM 35    32  11.5  53.1      5       0   0.0126  0.0441         True
+  WISDM walking - other (reported, unpaired)  DeepConvLSTM 35  33.3  11.5  53.9      5       0   0.0129  0.0441         True
+  WISDM walking - other (reported, unpaired)     Hybrid DL 35  41.7  27.9  56.3      5       0  0.00119  0.0101         True
+  WISDM walking - other (reported, unpaired)         IDNet 35  38.2  24.9  50.6      5       0  0.00123  0.0101         True
+  WISDM walking - other (reported, unpaired) Matching Net. 35  28.8  10.9  46.5      5       0    0.011  0.0441         True
+  WISDM walking - other (reported, unpaired)    MC-CNN-GRU 35    40    27  52.9      5       0  0.00101  0.0101         True
+  WISDM walking - other (reported, unpaired)      MDST-Net 35  44.5  30.1    59      5       0  0.00102  0.0101         True
+  WISDM walking - other (reported, unpaired)      ProtoNet 35  29.7  10.7  48.7      5       0   0.0123  0.0441         True
+  WISDM walking - other (reported, unpaired)       SMO-DNN 35  30.7  22.4  39.4      5       0 0.000547  0.0061         True
+  WISDM walking - other (reported, unpaired)        WISNet 35  39.1  28.8  50.1      5       0 0.000508  0.0061         True
+  WISDM     jogging - stairs (paired, WISDM)       AMC-CNN 25 -8.58 -29.1  11.4      1       3    0.257       1        False
+  WISDM     jogging - stairs (paired, WISDM)       Bi-LSTM 25 0.871 -7.34  9.04      1       3    0.762       1        False
+  WISDM     jogging - stairs (paired, WISDM)      CNN-LSTM 25 -5.82 -31.8  17.1      1       3    0.409       1        False
+  WISDM     jogging - stairs (paired, WISDM)  DeepConvLSTM 25 -4.71 -23.5    13      1       3    0.428       1        False
+  WISDM     jogging - stairs (paired, WISDM)     Hybrid DL 25 -10.6 -33.1    11      1       3     0.21       1        False
+  WISDM     jogging - stairs (paired, WISDM)         IDNet 25 -7.96 -32.6  17.1      1       3    0.393       1        False
+  WISDM     jogging - stairs (paired, WISDM) Matching Net. 25   -17 -29.1 -4.82      0       4   0.0212   0.254        False
+  WISDM     jogging - stairs (paired, WISDM)    MC-CNN-GRU 25 -7.69 -26.9  11.2      1       3     0.28       1        False
+  WISDM     jogging - stairs (paired, WISDM)      MDST-Net 25 -10.8 -27.7  6.29      0       4    0.139       1        False
+  WISDM     jogging - stairs (paired, WISDM)      ProtoNet 25 -7.32 -25.8  10.7      1       3    0.278       1        False
+  WISDM     jogging - stairs (paired, WISDM)       SMO-DNN 25  1.62 -23.1  26.5      1       3    0.845       1        False
+  WISDM     jogging - stairs (paired, WISDM)        WISNet 25 -2.99 -20.2  14.4      1       3     0.63       1        False
+
+== R4 SGRD-390 fold 1 retrained on Kaggle (the environment of folds 2-5) ==
+fold-1 subjects identical to the reported fold 1: True (78)
+fold-1 mean, Kaggle minus laptop (points; EER in points, lower is better):
+condition      S-20  S-5  S-5-k1  S-50  S-conv  S-eer
+AMC-CNN        +0.2 +0.1    +0.2  +0.1    -0.0   -0.3
+Bi-LSTM        +0.1 -0.3    -0.0  +1.0    +0.1   -0.1
+CNN-LSTM       -0.3 -0.0    -0.3  -1.6    +0.1   +0.7
+DeepConvLSTM   +1.6 +1.1    +0.3  +1.6    +0.3   -0.2
+Hybrid DL      +1.6 +0.3    +1.4  +3.1    +0.2   +0.0
+IDNet          +1.5 +1.4    +0.4  +1.1    +0.1   -0.7
+Matching Net.  +1.4 +0.3    +0.4  +2.4    +0.5   -0.0
+MC-CNN-GRU     +0.0 +0.5    -0.2  -0.0    +0.0   -0.4
+MDST-Net       +1.9 +0.6    +2.6  +2.9    +0.3   -2.9
+ProtoNet       -8.8 -4.7    -6.5 -10.3    -3.8   +2.9
+SMO-DNN        -2.6 -1.6    -0.8  -3.1    +0.0   +0.7
+WISNet         +0.5 +0.3    +0.3  +1.0    -0.0   -0.4
+reported (laptop fold 1)   MDST-Net vs each baseline: established 24 of 33, also overlap-corrected 11
+Kaggle fold 1              MDST-Net vs each baseline: established 25 of 33, also overlap-corrected 12
+  changed: S-5-k1 vs blstm: False -> True (diff 4.5 -> 5.0)
+leading pairs, reported: top three {'S-5': ['ML-DSTA', 'AMC-CNN', 'MC-CNN-GRU'], 'S-5-k1': ['MC-CNN-GRU', 'AMC-CNN', 'ML-DSTA'], 'S-50': ['MC-CNN-GRU', 'AMC-CNN', 'ML-DSTA']}
+  cond     better      worse  diff  ahead  behind  mixed_p  mixed_holm      bayes
+   S-5    ML-DSTA    AMC-CNN  1.05      4       1    0.139       0.318  undecided
+   S-5    ML-DSTA MC-CNN-GRU  1.38      4       1   0.0553       0.272  undecided
+   S-5    AMC-CNN MC-CNN-GRU 0.333      4       1    0.153       0.318 equivalent
+S-5-k1 MC-CNN-GRU    AMC-CNN  2.95      5       0 0.000197     0.00178     better
+S-5-k1 MC-CNN-GRU    ML-DSTA  5.54      5       0   0.0071      0.0426     better
+S-5-k1    AMC-CNN    ML-DSTA  2.59      4       1    0.106       0.318  undecided
+  S-50 MC-CNN-GRU    AMC-CNN  3.94      5       0 0.000443     0.00354     better
+  S-50 MC-CNN-GRU    ML-DSTA  9.29      5       0  0.00592      0.0414     better
+  S-50    AMC-CNN    ML-DSTA  5.34      5       0   0.0543       0.272  undecided
+leading pairs, Kaggle fold 1: top three {'S-5': ['ML-DSTA', 'AMC-CNN', 'MC-CNN-GRU'], 'S-5-k1': ['MC-CNN-GRU', 'AMC-CNN', 'ML-DSTA'], 'S-50': ['MC-CNN-GRU', 'AMC-CNN', 'ML-DSTA']}
+  cond     better      worse  diff  ahead  behind  mixed_p  mixed_holm      bayes
+   S-5    ML-DSTA    AMC-CNN  1.14      4       1    0.124       0.373  undecided
+   S-5    ML-DSTA MC-CNN-GRU   1.4      4       1   0.0541       0.271  undecided
+   S-5    AMC-CNN MC-CNN-GRU  0.26      3       2    0.266       0.405 equivalent
+S-5-k1 MC-CNN-GRU    AMC-CNN  2.86      5       0 0.000235     0.00211     better
+S-5-k1 MC-CNN-GRU    ML-DSTA  4.97      5       0   0.0178       0.107  undecided
+S-5-k1    AMC-CNN    ML-DSTA  2.11      3       2    0.202       0.405  undecided
+  S-50 MC-CNN-GRU    AMC-CNN  3.91      5       0 0.000491     0.00393     better
+  S-50 MC-CNN-GRU    ML-DSTA  8.71      5       0   0.0123      0.0859     better
+  S-50    AMC-CNN    ML-DSTA   4.8      5       0   0.0933       0.373  undecided
+
+== R5 WISDM-2019 one-factor variants (seed 0): C - F-strat ==
+a = 5 folds; b = 23 training subjects; c = accelerometer x, y, z and magnitude
+condition                         C    E  D-strat  F-strat  C - F-strat  C - F
+variant             model                                                     
+WISDM (5 folds)     AMC-CNN    98.4 92.1     97.6     82.7         15.7   38.6
+                    MC-CNN-GRU 99.1 92.7     98.5     81.2         17.9   40.6
+                    MDST-Net   97.3 86.3     95.3     74.7         22.5   44.6
+a                   AMC-CNN    99.6 98.3     99.6     98.1          1.5   23.8
+                    MC-CNN-GRU 99.8 98.8     99.8     98.6          1.3   21.9
+                    MDST-Net   99.5 96.1     99.4     95.6          3.9   24.0
+b                   AMC-CNN    99.5 98.0     99.6     97.7          1.9   24.0
+                    MC-CNN-GRU 99.8 98.8     99.8     98.6          1.1   24.5
+                    MDST-Net   99.4 94.8     99.3     93.8          5.6   26.3
+c                   AMC-CNN    99.2 97.2     99.1     96.6          2.7   30.6
+                    MC-CNN-GRU 99.8 98.3     99.8     98.2          1.6   26.5
+                    MDST-Net   98.3 93.7     98.1     92.5          5.9   27.4
+ref (10 folds, all) AMC-CNN    99.6 98.2     99.6     97.9          1.8   24.0
+                    MC-CNN-GRU 99.9 99.0     99.9     98.8          1.0   21.5
+                    MDST-Net   99.3 94.8     99.2     93.8          5.4   24.4
+
+== R6 all pairs of the twelve methods (reported scores), Holm over the 66 pairs per condition ==
+  SGRD-390 S-5        established 35 of 66: AMC-CNN > Bi-LSTM (4.7); AMC-CNN > CNN-LSTM (5.6); AMC-CNN > DeepConvLSTM (11.2); AMC-CNN > IDNet (15.8); AMC-CNN > Matching Net. (12.5); AMC-CNN > ProtoNet (8.8); AMC-CNN > SMO-DNN (6.3); AMC-CNN > WISNet (3.8); Bi-LSTM > IDNet (11.2); Bi-LSTM > Matching Net. (7.8); MC-CNN-GRU > Bi-LSTM (4.3); MDST-Net > Bi-LSTM (5.7); CNN-LSTM > IDNet (10.3); CNN-LSTM > Matching Net. (6.9); MC-CNN-GRU > CNN-LSTM (5.2); MDST-Net > CNN-LSTM (6.6); MC-CNN-GRU > DeepConvLSTM (10.9); MDST-Net > DeepConvLSTM (12.3); WISNet > DeepConvLSTM (7.5); Hybrid DL > IDNet (9.7); MDST-Net > Hybrid DL (7.2); MC-CNN-GRU > IDNet (15.5); MDST-Net > IDNet (16.9); SMO-DNN > IDNet (9.6); WISNet > IDNet (12.1); MC-CNN-GRU > Matching Net. (12.2); MDST-Net > Matching Net. (13.5); SMO-DNN > Matching Net. (6.2); WISNet > Matching Net. (8.7); MC-CNN-GRU > ProtoNet (8.5); MC-CNN-GRU > SMO-DNN (5.9); MC-CNN-GRU > WISNet (3.4); MDST-Net > ProtoNet (9.9); MDST-Net > SMO-DNN (7.3); WISNet > SMO-DNN (2.5)
+  SGRD-390 S-5-k1     established 43 of 66: AMC-CNN > Bi-LSTM (7.1); AMC-CNN > CNN-LSTM (11.1); AMC-CNN > DeepConvLSTM (18.8); AMC-CNN > Hybrid DL (13.1); AMC-CNN > IDNet (24.9); AMC-CNN > Matching Net. (22.6); MC-CNN-GRU > AMC-CNN (2.9); AMC-CNN > ProtoNet (16.0); AMC-CNN > SMO-DNN (13.6); AMC-CNN > WISNet (7.4); Bi-LSTM > DeepConvLSTM (11.8); Bi-LSTM > IDNet (17.8); Bi-LSTM > Matching Net. (15.5); MC-CNN-GRU > Bi-LSTM (10.0); Bi-LSTM > ProtoNet (8.9); Bi-LSTM > SMO-DNN (6.5); CNN-LSTM > DeepConvLSTM (7.8); CNN-LSTM > IDNet (13.8); CNN-LSTM > Matching Net. (11.5); MC-CNN-GRU > CNN-LSTM (14.0); MDST-Net > CNN-LSTM (8.5); MC-CNN-GRU > DeepConvLSTM (21.8); MDST-Net > DeepConvLSTM (16.3); SMO-DNN > DeepConvLSTM (5.2); WISNet > DeepConvLSTM (11.4); Hybrid DL > IDNet (11.9); Hybrid DL > Matching Net. (9.5); MC-CNN-GRU > Hybrid DL (16.0); MDST-Net > Hybrid DL (10.5); MC-CNN-GRU > IDNet (27.9); MDST-Net > IDNet (22.3); SMO-DNN > IDNet (11.3); WISNet > IDNet (17.5); MC-CNN-GRU > Matching Net. (25.5); MDST-Net > Matching Net. (20.0); SMO-DNN > Matching Net. (8.9); WISNet > Matching Net. (15.1); MC-CNN-GRU > ProtoNet (19.0); MC-CNN-GRU > SMO-DNN (16.6); MC-CNN-GRU > WISNet (10.4); MDST-Net > ProtoNet (13.4); MDST-Net > SMO-DNN (11.0); WISNet > SMO-DNN (6.2)
+  SGRD-390 S-50       established 51 of 66: AMC-CNN > Bi-LSTM (13.2); AMC-CNN > CNN-LSTM (18.4); AMC-CNN > DeepConvLSTM (31.7); AMC-CNN > Hybrid DL (16.2); AMC-CNN > IDNet (47.0); AMC-CNN > Matching Net. (44.2); MC-CNN-GRU > AMC-CNN (3.9); AMC-CNN > ProtoNet (37.0); AMC-CNN > SMO-DNN (25.9); AMC-CNN > WISNet (9.6); Bi-LSTM > CNN-LSTM (5.1); Bi-LSTM > DeepConvLSTM (18.5); Bi-LSTM > IDNet (33.8); Bi-LSTM > Matching Net. (31.0); MC-CNN-GRU > Bi-LSTM (17.1); Bi-LSTM > ProtoNet (23.8); Bi-LSTM > SMO-DNN (12.7); CNN-LSTM > DeepConvLSTM (13.4); CNN-LSTM > IDNet (28.6); CNN-LSTM > Matching Net. (25.9); MC-CNN-GRU > CNN-LSTM (22.3); MDST-Net > CNN-LSTM (13.0); CNN-LSTM > ProtoNet (18.6); CNN-LSTM > SMO-DNN (7.6); WISNet > CNN-LSTM (8.8); Hybrid DL > DeepConvLSTM (15.6); DeepConvLSTM > IDNet (15.2); DeepConvLSTM > Matching Net. (12.5); MC-CNN-GRU > DeepConvLSTM (35.7); MDST-Net > DeepConvLSTM (26.4); SMO-DNN > DeepConvLSTM (5.8); WISNet > DeepConvLSTM (22.2); Hybrid DL > IDNet (30.8); Hybrid DL > Matching Net. (28.0); MC-CNN-GRU > Hybrid DL (20.1); Hybrid DL > ProtoNet (20.8); MC-CNN-GRU > IDNet (50.9); MDST-Net > IDNet (41.6); SMO-DNN > IDNet (21.1); WISNet > IDNet (37.4); MC-CNN-GRU > Matching Net. (48.2); MDST-Net > Matching Net. (38.9); SMO-DNN > Matching Net. (18.3); WISNet > Matching Net. (34.6); MC-CNN-GRU > ProtoNet (40.9); MC-CNN-GRU > SMO-DNN (29.9); MC-CNN-GRU > WISNet (13.5); MDST-Net > ProtoNet (31.6); MDST-Net > SMO-DNN (20.6); WISNet > ProtoNet (27.4); WISNet > SMO-DNN (16.3)
+  UCI HAR  B          established  0 of 66
+  UCI HAR  F          established  0 of 66
+  UCI HAR  H-gait-k1  established  0 of 66
+  UCI HAR  H-har-k1   established  0 of 66
+  WISDM    B          established  0 of 66
+  WISDM    F          established 11 of 66: AMC-CNN > Hybrid DL (17.3); AMC-CNN > ProtoNet (20.5); AMC-CNN > SMO-DNN (16.2); MC-CNN-GRU > Bi-LSTM (11.6); CNN-LSTM > ProtoNet (9.4); WISNet > CNN-LSTM (5.6); MC-CNN-GRU > Hybrid DL (15.8); WISNet > Hybrid DL (11.8); MC-CNN-GRU > ProtoNet (19.0); MDST-Net > ProtoNet (12.5); WISNet > ProtoNet (15.0)
+  WISDM    H-gait-k1  established  1 of 66: AMC-CNN > Hybrid DL (13.4)
+  WISDM    H-har-k1   established  0 of 66
+
+== R7 HHAR, RealWorld, MotionSense (3 folds) ==
+condition                 B    F  F-strat  F-gstrat  XG-within  XG-cross
+dataset     model                                                       
+HHAR        MC-CNN-GRU 90.8 72.1     72.3      84.3       88.1      83.9
+            MDST-Net   94.3 84.0     83.2      84.3       93.6      93.1
+            ProtoNet   87.5 72.6     72.2      73.1       83.1      78.6
+MotionSense MC-CNN-GRU 95.3 85.5     92.5      92.3       95.5      92.9
+            MDST-Net   95.2 83.4     88.4      88.4       95.1      93.9
+            ProtoNet   89.7 77.6     79.0      78.4       89.2      88.6
+RealWorld   MC-CNN-GRU 67.7 37.7     31.4      45.1       91.9      25.9
+            MDST-Net   64.8 31.3     28.7      36.3       87.0      26.5
+            ProtoNet   68.2 34.1     32.2      36.5       76.4      27.7
+reproduction against reply_groups.csv (MDST-Net: same saved models; MC-CNN-GRU, ProtoNet retrained):
+                     reported                          now                         max_abs_dev                       
+condition                   B    F XG-cross XG-within    B    F XG-cross XG-within           B   F XG-cross XG-within
+dataset     model                                                                                                    
+HHAR        mccnngru     87.9 74.2     85.8      91.4 90.8 72.1     83.9      88.1        10.6 7.3      9.3       9.4
+            mldsta       94.3 83.8     93.1      93.5 94.3 84.0     93.1      93.6         0.0 2.0      0.4       0.9
+            protonet     87.1 71.7     80.4      83.8 87.5 72.6     78.6      83.1         6.2 4.3      5.9       1.9
+MotionSense mccnngru     95.3 84.8     92.7      95.6 95.3 85.5     92.9      95.5         3.7 3.8      1.6       0.2
+            mldsta       95.2 83.4     93.9      95.1 95.2 83.4     93.9      95.1         0.0 1.0      0.8       0.4
+            protonet     89.1 76.6     83.0      88.4 89.7 77.6     88.6      89.2        12.3 6.5     15.7       9.4
+RealWorld   mccnngru     68.3 35.1     25.8      92.6 67.7 37.7     25.9      91.9         7.4 4.6      5.1       2.2
+            mldsta       64.8 31.3     26.5      86.9 64.8 31.3     26.5      87.0         0.0 1.0      1.3       0.8
+            protonet     68.7 31.4     24.9      76.1 68.2 34.1     27.7      76.4         6.8 5.4      8.4       5.7
+    dataset                 name      model  n   diff  ahead  behind        p
+       HHAR          F-strat - F MC-CNN-GRU  9  0.133      2       1    0.781
+       HHAR          F-strat - F   MDST-Net  9 -0.837      0       3    0.199
+       HHAR          F-strat - F   ProtoNet  9 -0.322      2       1    0.551
+MotionSense          F-strat - F MC-CNN-GRU 24   6.94      3       0    0.346
+MotionSense          F-strat - F   MDST-Net 24   4.99      3       0    0.306
+MotionSense          F-strat - F   ProtoNet 24   1.36      2       1    0.752
+  RealWorld          F-strat - F MC-CNN-GRU 15  -6.25      0       3    0.149
+  RealWorld          F-strat - F   MDST-Net 15  -2.62      0       3    0.254
+  RealWorld          F-strat - F   ProtoNet 15   -1.9      0       3   0.0473
+       HHAR         F-gstrat - F MC-CNN-GRU  9   12.2      3       0    0.132
+       HHAR         F-gstrat - F   MDST-Net  9  0.307      1       2    0.836
+       HHAR         F-gstrat - F   ProtoNet  9  0.511      2       1     0.63
+MotionSense         F-gstrat - F MC-CNN-GRU 24    6.8      3       0    0.347
+MotionSense         F-gstrat - F   MDST-Net 24   4.99      3       0    0.328
+MotionSense         F-gstrat - F   ProtoNet 24  0.784      2       1    0.846
+  RealWorld         F-gstrat - F MC-CNN-GRU 15   7.47      3       0  0.00485
+  RealWorld         F-gstrat - F   MDST-Net 15      5      3       0   0.0418
+  RealWorld         F-gstrat - F   ProtoNet 15   2.39      3       0    0.164
+       HHAR XG-within - F-gstrat MC-CNN-GRU  9   3.75      1       2     0.53
+       HHAR XG-within - F-gstrat   MDST-Net  9   9.28      3       0    0.172
+       HHAR XG-within - F-gstrat   ProtoNet  9   9.99      3       0  0.00426
+MotionSense XG-within - F-gstrat MC-CNN-GRU 24    3.2      2       1    0.462
+MotionSense XG-within - F-gstrat   MDST-Net 24   6.74      3       0    0.206
+MotionSense XG-within - F-gstrat   ProtoNet 24   10.8      3       0   0.0546
+  RealWorld XG-within - F-gstrat MC-CNN-GRU 15   46.7      3       0  0.00109
+  RealWorld XG-within - F-gstrat   MDST-Net 15   50.8      3       0  0.00111
+  RealWorld XG-within - F-gstrat   ProtoNet 15   39.9      3       0 0.000812
+  (3 folds: p-values are descriptive)
+
+== R8 static postures: 95% interval and one-sided fold-level t-test against 20% (Holm over the methods) ==
+dataset      condition         model  n  mean   lo   hi  folds  fold_min       p   holm
+UCI HAR       C-static       AMC-CNN 30  40.1 35.5 44.6      5      22.5  0.0139  0.125
+UCI HAR       C-static       Bi-LSTM 30  39.5 35.5 43.5      5      24.8  0.0103  0.114
+UCI HAR       C-static      CNN-LSTM 30  33.7 29.5   38      5        19  0.0345  0.125
+UCI HAR       C-static  DeepConvLSTM 30  32.7 30.3 35.2      5      26.8 0.00802 0.0963
+UCI HAR       C-static     Hybrid DL 30  35.1 31.2 39.1      5        23  0.0217  0.125
+UCI HAR       C-static         IDNet 30  31.7 27.7 35.7      5      15.5   0.045  0.125
+UCI HAR       C-static Matching Net. 30  35.6 31.8 39.4      5        22  0.0176  0.125
+UCI HAR       C-static    MC-CNN-GRU 30  38.4 34.5 42.3      5      24.8  0.0113  0.114
+UCI HAR       C-static      MDST-Net 30  30.6 27.5 33.7      5      22.1  0.0304  0.125
+UCI HAR       C-static      ProtoNet 30  25.7 24.4   27      5      20.1  0.0144  0.125
+UCI HAR       C-static       SMO-DNN 30  35.9 30.7 41.1      5      20.5  0.0406  0.125
+UCI HAR       C-static        WISNet 30  39.5   35 43.9      5      23.7  0.0144  0.125
+UCI HAR C-static-strat       AMC-CNN 30  41.6 37.3 45.9      5      25.9 0.00942 0.0871
+UCI HAR C-static-strat       Bi-LSTM 30  40.1 36.2   44      5      25.4 0.00871 0.0871
+UCI HAR C-static-strat      CNN-LSTM 30  35.7 32.4   39      5      24.6  0.0111 0.0891
+UCI HAR C-static-strat  DeepConvLSTM 30  33.6   31 36.1      5      27.4 0.00721 0.0865
+UCI HAR C-static-strat     Hybrid DL 30  36.7 32.7 40.8      5        26  0.0175 0.0891
+UCI HAR C-static-strat         IDNet 30    33 29.3 36.7      5        20  0.0271 0.0891
+UCI HAR C-static-strat Matching Net. 30  37.6 33.7 41.6      5      23.7  0.0135 0.0891
+UCI HAR C-static-strat    MC-CNN-GRU 30  39.5 35.4 43.6      5        26  0.0113 0.0891
+UCI HAR C-static-strat      MDST-Net 30    31 27.8 34.2      5        22  0.0287 0.0891
+UCI HAR C-static-strat      ProtoNet 30  26.7 25.4   28      5      21.2 0.00748 0.0865
+UCI HAR C-static-strat       SMO-DNN 30  38.1 33.3 42.9      5        28  0.0229 0.0891
+UCI HAR C-static-strat        WISNet 30  40.6 36.2 44.9      5      26.2  0.0113 0.0891
+  WISDM       C-static       AMC-CNN  5  61.3 60.2 62.3      1      61.3     NaN      1
+  WISDM       C-static       Bi-LSTM  5  60.9 59.8   62      1      60.9     NaN      1
+  WISDM       C-static      CNN-LSTM  5  54.7 53.8 55.6      1      54.7     NaN      1
+  WISDM       C-static  DeepConvLSTM  5  59.3 57.8 60.7      1      59.3     NaN      1
+  WISDM       C-static     Hybrid DL  5  61.6   60 63.2      1      61.6     NaN      1
+  WISDM       C-static         IDNet  5  35.3   35 35.6      1      35.3     NaN      1
+  WISDM       C-static Matching Net.  5  45.8 44.6   47      1      45.8     NaN      1
+  WISDM       C-static    MC-CNN-GRU  5  66.4 65.3 67.5      1      66.4     NaN      1
+  WISDM       C-static      MDST-Net  5  42.4 41.6 43.2      1      42.4     NaN      1
+  WISDM       C-static      ProtoNet  5  41.2 40.7 41.6      1      41.2     NaN      1
+  WISDM       C-static       SMO-DNN  5  43.7 42.3   45      1      43.7     NaN      1
+  WISDM       C-static        WISNet  5  56.7 55.8 57.7      1      56.7     NaN      1
+  WISDM C-static-strat       AMC-CNN 11  92.7 90.3 95.1      2      89.7  0.0148 0.0519
+  WISDM C-static-strat       Bi-LSTM 11    95 93.2 96.7      2      92.7  0.0105 0.0519
+  WISDM C-static-strat      CNN-LSTM 11  92.2 91.5   93      2      91.1 0.00455 0.0455
+  WISDM C-static-strat  DeepConvLSTM 11  89.8 88.1 91.5      2      87.7  0.0105 0.0519
+  WISDM C-static-strat     Hybrid DL 11  95.7 94.5   97      2      94.1 0.00742 0.0519
+  WISDM C-static-strat         IDNet 11  95.8 94.4 97.3      2        94  0.0087 0.0519
+  WISDM C-static-strat Matching Net. 11  94.6 93.7 95.6      2      93.2 0.00549 0.0457
+  WISDM C-static-strat    MC-CNN-GRU 11  97.4 96.1 98.7      2      95.8 0.00744 0.0519
+  WISDM C-static-strat      MDST-Net 11    85 84.5 85.6      2      84.5 0.00243 0.0291
+  WISDM C-static-strat      ProtoNet 11  66.2 65.5 66.9      2      65.8 0.00246 0.0291
+  WISDM C-static-strat       SMO-DNN 11  93.2 91.8 94.5      2      91.1  0.0081 0.0519
+  WISDM C-static-strat        WISNet 11  95.9   95 96.8      2      94.5 0.00508 0.0457
+
+== R9 gravity removed (nograv) and gravity-aligned frame (gframe) ==
+condition                         B    C  D-strat    E  F-strat  C - F-strat
+dataset     model      variant                                              
+MotionSense AMC-CNN    full    95.0 99.1     98.8 94.4     91.9          7.3
+                       gframe  91.8 99.2     99.0 93.7     91.8          7.4
+                       nograv  90.6 98.7     98.6 92.5     90.0          8.7
+            MC-CNN-GRU full    95.3 99.2     98.9 94.7     92.5          6.7
+                       gframe  94.6 99.2     98.9 94.1     91.6          7.6
+                       nograv  92.5 99.2     98.9 93.6     90.8          8.4
+            MDST-Net   full    95.2 98.5     98.3 90.5     88.4         10.1
+                       gframe  93.2 98.5     98.2 91.4     89.2          9.3
+                       nograv  91.1 98.1     97.8 87.8     86.4         11.7
+UCI HAR     AMC-CNN    full    94.4 99.6     86.3 97.8     63.0         36.6
+                       gframe  92.3 99.6     96.0 94.4     66.0         33.6
+                       nograv  82.9 99.2     93.5 94.0     67.0         32.2
+            MC-CNN-GRU full    93.2 99.6     93.3 96.3     68.2         31.3
+                       gframe  92.0 99.4     95.8 94.4     74.0         25.4
+                       nograv  88.2 99.5     95.1 95.5     71.7         27.8
+            MDST-Net   full    94.1 98.9     94.9 90.5     65.7         33.3
+                       gframe  86.7 98.2     93.7 85.4     57.8         40.4
+                       nograv  87.3 98.3     94.0 83.9     58.1         40.2
+    dataset                       name      model  n    diff     lo     hi  ahead  behind       p    holm  established
+MotionSense           nograv - full, B    AMC-CNN 24   -4.36  -13.7   4.98      0       3   0.183   0.292        False
+MotionSense           nograv - full, B MC-CNN-GRU 24   -2.75  -7.85   2.35      0       3   0.146   0.292        False
+MotionSense           nograv - full, B   MDST-Net 24   -4.06  -6.79  -1.33      0       3  0.0236  0.0708        False
+    UCI HAR           nograv - full, B    AMC-CNN 30   -11.5  -16.1  -6.91      0       5 0.00227 0.00681         True
+    UCI HAR           nograv - full, B MC-CNN-GRU 30   -5.06  -11.3   1.22      1       4  0.0888  0.0888        False
+    UCI HAR           nograv - full, B   MDST-Net 30   -6.81  -10.3  -3.29      0       5 0.00581  0.0116         True
+MotionSense     nograv - full, F-strat    AMC-CNN 24   -1.83  -8.29   4.63      1       2   0.347   0.694        False
+MotionSense     nograv - full, F-strat MC-CNN-GRU 24   -1.67  -3.96  0.615      0       3  0.0879   0.264        False
+MotionSense     nograv - full, F-strat   MDST-Net 24   -2.06  -10.8    6.7      1       2   0.419   0.694        False
+    UCI HAR     nograv - full, F-strat    AMC-CNN 30       4  -10.5   18.5      3       2   0.486   0.486        False
+    UCI HAR     nograv - full, F-strat MC-CNN-GRU 30     3.5 -0.283   7.27      4       1  0.0621   0.144        False
+    UCI HAR     nograv - full, F-strat   MDST-Net 30   -7.55    -15 -0.105      0       5  0.0481   0.144        False
+MotionSense nograv - full, C - F-strat    AMC-CNN 24    1.41  -5.08   7.89      2       1   0.449   0.899        False
+MotionSense nograv - full, C - F-strat MC-CNN-GRU 24    1.68 -0.374   3.73      3       0  0.0721   0.216        False
+MotionSense nograv - full, C - F-strat   MDST-Net 24    1.59  -6.71   9.89      2       1   0.497   0.899        False
+    UCI HAR nograv - full, C - F-strat    AMC-CNN 30   -4.41  -18.7   9.92      2       3   0.441   0.441        False
+    UCI HAR nograv - full, C - F-strat MC-CNN-GRU 30   -3.58  -7.33  0.176      1       4  0.0572   0.172        False
+    UCI HAR nograv - full, C - F-strat   MDST-Net 30    6.93 -0.948   14.8      4       1  0.0711   0.172        False
+MotionSense           gframe - full, B    AMC-CNN 24   -3.25  -15.4   8.86      1       2   0.368   0.735        False
+MotionSense           gframe - full, B MC-CNN-GRU 24  -0.657  -7.28   5.97      1       2   0.711   0.735        False
+MotionSense           gframe - full, B   MDST-Net 24   -2.03  -5.54   1.49      0       3   0.131   0.394        False
+    UCI HAR           gframe - full, B    AMC-CNN 30   -2.06   -6.8   2.68      2       3   0.294   0.588        False
+    UCI HAR           gframe - full, B MC-CNN-GRU 30   -1.18  -8.51   6.15      2       3   0.678   0.678        False
+    UCI HAR           gframe - full, B   MDST-Net 30   -7.39  -11.1  -3.68      0       5  0.0052  0.0156         True
+MotionSense     gframe - full, F-strat    AMC-CNN 24 -0.0933  -5.13   4.94      1       2   0.944       1        False
+MotionSense     gframe - full, F-strat MC-CNN-GRU 24  -0.854  -5.63   3.92      1       2   0.522       1        False
+MotionSense     gframe - full, F-strat   MDST-Net 24   0.806  -3.18   4.79      2       1   0.476       1        False
+    UCI HAR     gframe - full, F-strat    AMC-CNN 30    3.02  -4.17   10.2      3       2   0.309   0.315        False
+    UCI HAR     gframe - full, F-strat MC-CNN-GRU 30    5.73  -2.59   14.1      4       1   0.128   0.315        False
+    UCI HAR     gframe - full, F-strat   MDST-Net 30   -7.86  -18.3   2.59      1       4   0.105   0.315        False
+MotionSense gframe - full, C - F-strat    AMC-CNN 24   0.144  -4.68   4.97      2       1   0.909       1        False
+MotionSense gframe - full, C - F-strat MC-CNN-GRU 24   0.887  -3.85   5.62      2       1   0.505       1        False
+MotionSense gframe - full, C - F-strat   MDST-Net 24  -0.871   -4.1   2.35      1       2   0.365       1        False
+    UCI HAR gframe - full, C - F-strat    AMC-CNN 30   -3.02    -10   3.97      2       3   0.296   0.347        False
+    UCI HAR gframe - full, C - F-strat MC-CNN-GRU 30    -5.9  -14.1   2.28      1       4   0.116   0.347        False
+    UCI HAR gframe - full, C - F-strat   MDST-Net 30     7.1   -2.8     17      4       1   0.117   0.347        False
+  (MotionSense: 3 folds, p-values descriptive)

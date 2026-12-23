@@ -7,6 +7,9 @@ Wisdm/
 results_audit/**/*.npz
 *.pt
 *.log
+# logs that the budget and epoch analyses read
+!rev_kaggle_results/part1/rev_out/results_audit/rv_sg1_*.log
+!results_audit/kaggle_fusion_s1/results_audit/fusion_fullseed*.log
 __pycache__/
 *.pyc
 

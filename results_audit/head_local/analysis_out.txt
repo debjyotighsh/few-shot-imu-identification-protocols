@@ -1,0 +1,261 @@
+0. rows 52248
+dataset   condition      
+SGRD-390  S-5                390
+          S-5-k1             390
+          S-50               390
+          S-conv             351
+UCI HAR   B                   30
+          C                   30
+          D                   30
+          D-strat             30
+          E                   30
+          F                   30
+          F-strat             30
+          H-gait-k1           30
+          H-gait-k1-strat     30
+          H-har-k1            30
+WISDM     B                   34
+          C                   36
+          D                   36
+          D-strat             36
+          E                   36
+          F                   36
+          F-strat             36
+          H-gait-k1           36
+          H-gait-k1-strat     36
+          H-har-k1            34
+
+Tuned lambda (median over folds; values per fold in lambda files)
+dataset                  SGRD-390                     UCIHAR                                     WISDM                    
+task                           id                        act                   id                  act                  id
+model                                                                                                                     
+amccnn_full          5/50/5/50/50       50/50/0.0005/5/0.005   50/0.05/500/500/50        0.5/5/5/5/0.5  0.5/0.5/500/50/500
+blstm         500/500/500/500/500    0.5/5/0.005/0.005/0.005        5/50/500/50/5  5/0.5/0.05/0.5/0.05  500/0.5/0.05/500/5
+cnnlstm                 5/5/5/5/5        5/500/0.5/0.05/0.05       50/5/0.05/50/5  0.5/0.05/0.5/0.5/50      5/0.05/5/5/500
+deepconvlstm       50/50/50/50/50  0.0005/0.05/0.05/0.05/0.5  0.5/500/0.05/50/500    5/0.5/0.5/0.5/500      500/5/5/50/500
+hdl_full            5/50/50/50/50         5/0.05/500/500/0.5        5/5/50/50/0.5     0.5/0.05/5/5/0.5   0.5/5/0.05/50/0.5
+mccnngru           50/50/50/50/50       500/50/0.0005/5/0.05       500/50/5/50/50    0.5/0.05/5/0.05/5   0.5/5/0.5/50/0.05
+smodnn_full        50/50/50/50/50       0.05/50/0.5/0.05/500       0.5/50/500/5/5     0.5/0.5/0.5/50/5    50/0.5/0.5/5/500
+wisnet             50/50/50/50/50          500/5/0.05/50/0.5      5/5/500/500/500      50/0.005/5/5/50    0.5/0.5/50/50/50
+choices at the edge of the grid: 33 of 200 (low 3, high 30)
+
+######## split: halves
+check SGRD-390  matched 12168 of 12168, fold equal True, differ > 0.006: 5, largest 0.020, largest cell-mean difference 0.000
+check UCI HAR   matched 1200 of 1200, fold equal True, differ > 0.006: 0, largest 0.000, largest cell-mean difference 0.000
+check WISDM     matched 1408 of 1408, fold equal True, differ > 0.006: 23, largest 0.120, largest cell-mean difference 0.006
+
+1. cos minus ridge 0.5
+model               MC-CNN-GRU  WISNet  Hybrid DL  Bi-LSTM  AMC-CNN  CNN-LSTM  DeepConvLSTM  SMO-DNN
+dataset  condition                                                                                  
+SGRD-390 S-5               3.2     2.8        2.8      4.8      2.1       2.3           3.5      0.1
+         S-5-k1            0.2     0.5        0.3      1.2      0.4       0.9           0.8      0.5
+         S-50              1.5    -1.3       -2.4      4.3      0.6      -2.4          -0.4     -1.6
+         S-conv            0.1    -0.2       -0.3      0.4      0.2      -0.2           0.1     -0.8
+UCI HAR  B                -1.1    -1.0       -0.5     -0.4     -1.0      -0.7          -0.6      0.1
+         C                -1.6    -1.8       -3.1     -2.2     -2.6      -3.7          -3.1     -4.8
+         F                 0.6     0.1       -0.5     -0.8     -1.9      -3.1           1.0     -1.3
+         H-gait-k1         3.5     0.3        1.0      0.7      1.4       1.6           0.9      3.0
+         H-har-k1         -0.1    -0.1        0.1      0.1     -0.1      -0.5          -0.6      0.3
+WISDM    B                -2.3    -1.7       -1.0     -2.4     -1.1      -2.5          -1.1     -2.6
+         C                -1.8    -1.6       -2.5     -1.4     -1.4      -2.0          -1.1     -3.5
+         F                -2.2    -6.0       -3.3     -1.0     -3.5      -6.9          -2.4     -5.2
+         H-gait-k1         1.3     0.7        1.1      1.1      2.5       1.0           1.1      1.2
+         H-har-k1          0.4     0.3        0.4     -0.2     -0.2      -0.8          -0.6     -0.9
+   SGRD-390  median +0.4, range -2.4 to +4.8, higher 23 of 32
+   UCI HAR   median -0.5, range -4.8 to +3.5, higher 15 of 40
+   WISDM     median -1.1, range -6.9 to +2.5, higher 11 of 40
+2. rankings against ridge 0.5
+   SGRD-390  S-5       rho8 +0.95 rho12 +0.96 | MDST-Net 97.3, AMC-CNN 96.2, MC-CNN-GRU 95.9 | MC-CNN-GRU 99.2, AMC-CNN 98.3, MDST-Net 97.3
+   SGRD-390  S-5-k1    rho8 +1.00 rho12 +1.00 | MC-CNN-GRU 95.0, AMC-CNN 92.1, MDST-Net 90.0 | MC-CNN-GRU 95.2, AMC-CNN 92.5, MDST-Net 90.0
+   SGRD-390  S-50      rho8 +0.98 rho12 +0.99 | MC-CNN-GRU 95.0, AMC-CNN 91.1, MDST-Net 86.3 | MC-CNN-GRU 96.5, AMC-CNN 91.7, MDST-Net 86.3
+   SGRD-390  S-conv    rho8 +0.79 rho12 +0.91 | WISNet 99.9, MC-CNN-GRU 99.8, Hybrid DL 99.5 | MC-CNN-GRU 99.9, AMC-CNN 99.7, WISNet 99.7  TOP3 CHANGED
+   UCI HAR   B         rho8 +0.98 rho12 +0.95 | AMC-CNN 94.4, MDST-Net 94.1, WISNet 93.6 | MDST-Net 94.1, AMC-CNN 93.4, WISNet 92.7
+   UCI HAR   C         rho8 +0.93 rho12 +0.91 | WISNet 99.7, AMC-CNN 99.6, MC-CNN-GRU 99.6 | MDST-Net 98.9, MC-CNN-GRU 98.0, WISNet 97.9  TOP3 CHANGED
+   UCI HAR   F         rho8 +0.98 rho12 +0.97 | MC-CNN-GRU 68.6, MDST-Net 65.8, AMC-CNN 63.1 | MC-CNN-GRU 69.2, MDST-Net 65.8, WISNet 62.9  TOP3 CHANGED
+   UCI HAR   H-gait-k1 rho8 +0.90 rho12 +0.96 | WISNet 54.5, MC-CNN-GRU 54.4, AMC-CNN 53.1 | MC-CNN-GRU 57.9, WISNet 54.8, AMC-CNN 54.6
+   UCI HAR   H-har-k1  rho8 +0.98 rho12 +0.99 | MDST-Net 93.3, AMC-CNN 92.8, WISNet 92.2 | MDST-Net 93.3, AMC-CNN 92.7, Hybrid DL 92.2  TOP3 CHANGED
+   WISDM     B         rho8 +0.98 rho12 +0.88 | AMC-CNN 94.8, MC-CNN-GRU 94.5, WISNet 91.4 | AMC-CNN 93.7, MC-CNN-GRU 92.2, Matching Net. 90.7  TOP3 CHANGED
+   WISDM     C         rho8 +0.95 rho12 +0.95 | MC-CNN-GRU 99.1, WISNet 99.0, AMC-CNN 98.4 | WISNet 97.4, MDST-Net 97.3, MC-CNN-GRU 97.2  TOP3 CHANGED
+   WISDM     F         rho8 +0.86 rho12 +0.83 | AMC-CNN 59.8, MC-CNN-GRU 58.5, Matching Net. 55.6 | AMC-CNN 56.3, MC-CNN-GRU 56.2, Matching Net. 55.6
+   WISDM     H-gait-k1 rho8 +0.98 rho12 +0.94 | AMC-CNN 46.2, MC-CNN-GRU 45.7, ProtoNet 43.7 | AMC-CNN 48.7, MC-CNN-GRU 47.0, ProtoNet 43.7
+   WISDM     H-har-k1  rho8 +1.00 rho12 +1.00 | AMC-CNN 92.1, MC-CNN-GRU 90.7, WISNet 88.0 | AMC-CNN 91.9, MC-CNN-GRU 91.0, WISNet 88.3
+3. changes
+      ds      c         b   d0   d1  est0  cor0  est1  cor1
+SGRD-390    S-5    WISNet 4.87 2.07  True False False False
+SGRD-390    S-5 Hybrid DL 7.24 4.48  True  True  True False
+SGRD-390    S-5   Bi-LSTM 5.89 1.06  True  True False False
+SGRD-390 S-5-k1   Bi-LSTM 5.02 3.79  True False False False
+SGRD-390   S-50   Bi-LSTM 8.23 3.89  True False False False
+   sign of mean difference changes in 6 of 121
+
+1. tuned minus ridge 0.5
+model               MC-CNN-GRU  WISNet  Hybrid DL  Bi-LSTM  AMC-CNN  CNN-LSTM  DeepConvLSTM  SMO-DNN
+dataset  condition                                                                                  
+SGRD-390 S-5               3.3     3.4        3.4      4.9      2.0       2.0           4.4      2.1
+         S-5-k1            0.2     0.2        0.1      1.1      0.2       0.2           0.6      0.5
+         S-50              0.3    -0.1        0.1      0.6     -0.4      -0.6          -0.7      1.1
+         S-conv            0.1     0.1        0.2      0.5      0.3       0.4           0.7      0.1
+UCI HAR  B                 0.2    -0.5       -0.0     -0.2     -0.7      -0.0          -0.3     -1.3
+         C                -0.4    -1.0       -0.3     -0.9     -1.8      -1.0          -1.4     -1.4
+         F                 1.3     0.3       -0.0      0.8     -0.9      -0.9           0.1      0.2
+         H-gait-k1         2.1    -0.4        0.2      0.4      0.5       0.5           0.6      2.3
+         H-har-k1          0.0     0.1        0.1     -0.0     -0.1       0.1          -0.1     -0.5
+WISDM    B                -0.3    -1.1       -0.3     -0.4     -0.3       0.0          -0.3     -0.1
+         C                -0.1    -0.0       -0.1     -1.1     -1.1      -0.6          -0.3     -0.5
+         F                -0.5     0.3       -0.7     -2.5      0.6      -2.6          -1.2     -1.9
+         H-gait-k1         0.4     0.3        0.2      0.3      1.3       0.6           0.9      0.4
+         H-har-k1          0.0    -0.0        0.1      0.1     -0.2      -0.4          -0.0     -0.2
+   SGRD-390  median +0.4, range -0.7 to +4.9, higher 28 of 32
+   UCI HAR   median -0.0, range -1.8 to +2.3, higher 17 of 40
+   WISDM     median -0.1, range -2.6 to +1.3, higher 14 of 40
+2. rankings against ridge 0.5
+   SGRD-390  S-5       rho8 +0.93 rho12 +0.95 | MDST-Net 97.3, AMC-CNN 96.2, MC-CNN-GRU 95.9 | MC-CNN-GRU 99.2, AMC-CNN 98.2, MDST-Net 97.3
+   SGRD-390  S-5-k1    rho8 +1.00 rho12 +1.00 | MC-CNN-GRU 95.0, AMC-CNN 92.1, MDST-Net 90.0 | MC-CNN-GRU 95.1, AMC-CNN 92.3, MDST-Net 90.0
+   SGRD-390  S-50      rho8 +1.00 rho12 +1.00 | MC-CNN-GRU 95.0, AMC-CNN 91.1, MDST-Net 86.3 | MC-CNN-GRU 95.3, AMC-CNN 90.7, MDST-Net 86.3
+   SGRD-390  S-conv    rho8 +0.93 rho12 +0.97 | WISNet 99.9, MC-CNN-GRU 99.8, Hybrid DL 99.5 | MC-CNN-GRU 100.0, WISNet 99.9, AMC-CNN 99.8  TOP3 CHANGED
+   UCI HAR   B         rho8 +0.98 rho12 +0.98 | AMC-CNN 94.4, MDST-Net 94.1, WISNet 93.6 | MDST-Net 94.1, AMC-CNN 93.7, MC-CNN-GRU 93.4  TOP3 CHANGED
+   UCI HAR   C         rho8 +0.83 rho12 +0.90 | WISNet 99.7, AMC-CNN 99.6, MC-CNN-GRU 99.6 | MC-CNN-GRU 99.2, MDST-Net 98.9, WISNet 98.7  TOP3 CHANGED
+   UCI HAR   F         rho8 +0.98 rho12 +0.99 | MC-CNN-GRU 68.6, MDST-Net 65.8, AMC-CNN 63.1 | MC-CNN-GRU 69.9, MDST-Net 65.8, WISNet 63.1  TOP3 CHANGED
+   UCI HAR   H-gait-k1 rho8 +0.95 rho12 +0.97 | WISNet 54.5, MC-CNN-GRU 54.4, AMC-CNN 53.1 | MC-CNN-GRU 56.4, WISNet 54.1, AMC-CNN 53.6
+   UCI HAR   H-har-k1  rho8 +1.00 rho12 +0.99 | MDST-Net 93.3, AMC-CNN 92.8, WISNet 92.2 | MDST-Net 93.3, AMC-CNN 92.7, WISNet 92.3
+   WISDM     B         rho8 +0.98 rho12 +0.96 | AMC-CNN 94.8, MC-CNN-GRU 94.5, WISNet 91.4 | AMC-CNN 94.5, MC-CNN-GRU 94.2, Matching Net. 90.7  TOP3 CHANGED
+   WISDM     C         rho8 +1.00 rho12 +1.00 | MC-CNN-GRU 99.1, WISNet 99.0, AMC-CNN 98.4 | MC-CNN-GRU 99.0, WISNet 98.9, AMC-CNN 97.3
+   WISDM     F         rho8 +0.98 rho12 +0.94 | AMC-CNN 59.8, MC-CNN-GRU 58.5, Matching Net. 55.6 | AMC-CNN 60.4, MC-CNN-GRU 57.9, Matching Net. 55.6
+   WISDM     H-gait-k1 rho8 +1.00 rho12 +0.97 | AMC-CNN 46.2, MC-CNN-GRU 45.7, ProtoNet 43.7 | AMC-CNN 47.5, MC-CNN-GRU 46.1, ProtoNet 43.7
+   WISDM     H-har-k1  rho8 +1.00 rho12 +1.00 | AMC-CNN 92.1, MC-CNN-GRU 90.7, WISNet 88.0 | AMC-CNN 91.9, MC-CNN-GRU 90.7, WISNet 88.0
+3. changes
+      ds      c         b   d0   d1  est0  cor0  est1  cor1
+SGRD-390    S-5    WISNet 4.87 1.46  True False False False
+SGRD-390    S-5 Hybrid DL 7.24 3.85  True  True  True False
+SGRD-390    S-5   Bi-LSTM 5.89 0.98  True  True False False
+SGRD-390 S-5-k1   Bi-LSTM 5.02 3.94  True False False False
+SGRD-390   S-50   Bi-LSTM 8.23 7.67  True False False False
+   sign of mean difference changes in 4 of 121
+3. counts criterion/corrected
+          ridge    cos  tuned reported
+dataset                               
+SGRD-390  25/12  21/10  21/10    25/12
+UCI HAR     0/0    0/0    0/0      0/0
+WISDM       0/0    0/0    0/0      0/0
+4. protocol cost
+   UCI HAR  ridge  C-F eight 31.0-45.8 (median 39.0), twelve 31.0-45.8; F eight 46.9-68.6
+   UCI HAR  cos    C-F eight 28.8-44.4 (median 36.3), twelve 28.8-44.4; F eight 47.9-69.2
+   UCI HAR  tuned  C-F eight 29.3-44.2 (median 37.5), twelve 29.3-44.2; F eight 47.0-69.9
+   WISDM    ridge  C-F eight 38.6-48.4 (median 42.6), twelve 38.1-48.4; F eight 48.6-59.8
+   WISDM    cos    C-F eight 40.6-49.3 (median 44.8), twelve 38.1-49.3; F eight 44.9-56.3
+   WISDM    tuned  C-F eight 36.9-49.1 (median 43.4), twelve 36.9-49.1; F eight 47.8-60.4
+   SGRD-390 ridge  S-conv 92.7-99.9, S-5 80.6-97.3
+   SGRD-390 cos    S-conv 92.7-99.9, S-5 80.6-99.2
+   SGRD-390 tuned  S-conv 92.7-100.0, S-5 80.6-99.2
+   2x2 UCI HAR  ridge  interaction negative in every fold 5 of 8, in 4+ 8; share median 41%
+   2x2 WISDM    ridge  interaction negative in every fold 8 of 8, in 4+ 8; share median 56%
+   2x2 UCI HAR  cos    interaction negative in every fold 5 of 8, in 4+ 7; share median 58%
+   2x2 WISDM    cos    interaction negative in every fold 8 of 8, in 4+ 8; share median 68%
+   2x2 UCI HAR  tuned  interaction negative in every fold 5 of 8, in 4+ 7; share median 48%
+   2x2 WISDM    tuned  interaction negative in every fold 8 of 8, in 4+ 8; share median 60%
+
+######## split: matched
+check SGRD-390  matched 12168 of 12168, fold equal True, differ > 0.006: 5, largest 0.020, largest cell-mean difference 0.000
+check UCI HAR   matched 1200 of 1200, fold equal True, differ > 0.006: 0, largest 0.000, largest cell-mean difference 0.000
+check WISDM     matched 1408 of 1408, fold equal True, differ > 0.006: 43, largest 0.160, largest cell-mean difference 0.006
+
+1. cos minus ridge 0.5
+model               MC-CNN-GRU  WISNet  Hybrid DL  Bi-LSTM  AMC-CNN  CNN-LSTM  DeepConvLSTM  SMO-DNN
+dataset  condition                                                                                  
+SGRD-390 S-5               3.2     2.8        2.8      4.8      2.1       2.3           3.5      0.1
+         S-5-k1            0.2     0.5        0.3      1.2      0.4       0.9           0.8      0.5
+         S-50              1.5    -1.3       -2.4      4.3      0.6      -2.4          -0.4     -1.6
+         S-conv            0.1    -0.2       -0.3      0.4      0.2      -0.2           0.1     -0.8
+UCI HAR  B                -1.1    -1.0       -0.5     -0.4     -1.0      -0.7          -0.6      0.1
+         C                -1.6    -1.8       -3.1     -2.2     -2.6      -3.7          -3.1     -4.8
+         F                 0.6     0.5       -0.4     -1.1     -2.1      -3.3           1.1     -1.1
+         H-gait-k1         3.3     0.1        1.0      0.7      1.5       2.0           1.1      3.4
+         H-har-k1         -0.1    -0.1        0.1      0.1     -0.1      -0.5          -0.6      0.3
+WISDM    B                -2.3    -1.7       -1.0     -2.4     -1.1      -2.5          -1.1     -2.6
+         C                -1.8    -1.6       -2.5     -1.4     -1.4      -2.0          -1.1     -3.5
+         F                -4.4    -7.4       -5.3     -3.2     -6.3      -7.1          -3.1     -5.8
+         H-gait-k1         1.4     0.6        1.3      0.8      1.9       1.1           1.1      0.9
+         H-har-k1          0.4     0.3        0.4     -0.2     -0.2      -0.8          -0.6     -0.9
+   SGRD-390  median +0.4, range -2.4 to +4.8, higher 23 of 32
+   UCI HAR   median -0.5, range -4.8 to +3.4, higher 15 of 40
+   WISDM     median -1.3, range -7.4 to +1.9, higher 11 of 40
+2. rankings against ridge 0.5
+   SGRD-390  S-5       rho8 +0.95 rho12 +0.96 | MDST-Net 97.3, AMC-CNN 96.2, MC-CNN-GRU 95.9 | MC-CNN-GRU 99.2, AMC-CNN 98.3, MDST-Net 97.3
+   SGRD-390  S-5-k1    rho8 +1.00 rho12 +1.00 | MC-CNN-GRU 95.0, AMC-CNN 92.1, MDST-Net 90.0 | MC-CNN-GRU 95.2, AMC-CNN 92.5, MDST-Net 90.0
+   SGRD-390  S-50      rho8 +0.98 rho12 +0.99 | MC-CNN-GRU 95.0, AMC-CNN 91.1, MDST-Net 86.3 | MC-CNN-GRU 96.5, AMC-CNN 91.7, MDST-Net 86.3
+   SGRD-390  S-conv    rho8 +0.79 rho12 +0.91 | WISNet 99.9, MC-CNN-GRU 99.8, Hybrid DL 99.5 | MC-CNN-GRU 99.9, AMC-CNN 99.7, WISNet 99.7  TOP3 CHANGED
+   UCI HAR   B         rho8 +0.98 rho12 +0.95 | AMC-CNN 94.4, MDST-Net 94.1, WISNet 93.6 | MDST-Net 94.1, AMC-CNN 93.4, WISNet 92.7
+   UCI HAR   C         rho8 +0.93 rho12 +0.91 | WISNet 99.7, AMC-CNN 99.6, MC-CNN-GRU 99.6 | MDST-Net 98.9, MC-CNN-GRU 98.0, WISNet 97.9  TOP3 CHANGED
+   UCI HAR   F         rho8 +0.98 rho12 +0.97 | MC-CNN-GRU 68.2, MDST-Net 65.7, AMC-CNN 63.0 | MC-CNN-GRU 68.9, MDST-Net 65.7, WISNet 62.7  TOP3 CHANGED
+   UCI HAR   H-gait-k1 rho8 +0.90 rho12 +0.96 | MC-CNN-GRU 54.7, WISNet 54.6, AMC-CNN 53.3 | MC-CNN-GRU 58.1, AMC-CNN 54.8, WISNet 54.7
+   UCI HAR   H-har-k1  rho8 +0.98 rho12 +0.99 | MDST-Net 93.3, AMC-CNN 92.8, WISNet 92.2 | MDST-Net 93.3, AMC-CNN 92.7, Hybrid DL 92.2  TOP3 CHANGED
+   WISDM     B         rho8 +0.98 rho12 +0.88 | AMC-CNN 94.8, MC-CNN-GRU 94.5, WISNet 91.4 | AMC-CNN 93.7, MC-CNN-GRU 92.2, Matching Net. 90.7  TOP3 CHANGED
+   WISDM     C         rho8 +0.95 rho12 +0.95 | MC-CNN-GRU 99.1, WISNet 99.0, AMC-CNN 98.4 | WISNet 97.4, MDST-Net 97.3, MC-CNN-GRU 97.2  TOP3 CHANGED
+   WISDM     F         rho8 +0.95 rho12 +0.90 | AMC-CNN 82.7, MC-CNN-GRU 81.2, WISNet 77.2 | MC-CNN-GRU 76.8, AMC-CNN 76.4, MDST-Net 74.7  TOP3 CHANGED
+   WISDM     H-gait-k1 rho8 +0.98 rho12 +0.98 | AMC-CNN 55.8, MC-CNN-GRU 54.3, ProtoNet 49.5 | AMC-CNN 57.7, MC-CNN-GRU 55.6, WISNet 50.1  TOP3 CHANGED
+   WISDM     H-har-k1  rho8 +1.00 rho12 +1.00 | AMC-CNN 92.1, MC-CNN-GRU 90.7, WISNet 88.0 | AMC-CNN 91.9, MC-CNN-GRU 91.0, WISNet 88.3
+3. changes
+      ds      c         b   d0   d1  est0  cor0  est1  cor1
+SGRD-390    S-5    WISNet 4.87 2.07  True False False False
+SGRD-390    S-5 Hybrid DL 7.24 4.48  True  True  True False
+SGRD-390    S-5   Bi-LSTM 5.89 1.06  True  True False False
+SGRD-390 S-5-k1   Bi-LSTM 5.02 3.79  True False False False
+SGRD-390   S-50   Bi-LSTM 8.23 3.89  True False False False
+   sign of mean difference changes in 5 of 121
+
+1. tuned minus ridge 0.5
+model               MC-CNN-GRU  WISNet  Hybrid DL  Bi-LSTM  AMC-CNN  CNN-LSTM  DeepConvLSTM  SMO-DNN
+dataset  condition                                                                                  
+SGRD-390 S-5               3.3     3.4        3.4      4.9      2.0       2.0           4.4      2.1
+         S-5-k1            0.2     0.2        0.1      1.1      0.2       0.2           0.6      0.5
+         S-50              0.3    -0.1        0.1      0.6     -0.4      -0.6          -0.7      1.1
+         S-conv            0.1     0.1        0.2      0.5      0.3       0.4           0.7      0.1
+UCI HAR  B                 0.2    -0.5       -0.0     -0.2     -0.7      -0.0          -0.3     -1.3
+         C                -0.4    -1.0       -0.3     -0.9     -1.8      -1.0          -1.4     -1.4
+         F                 1.1     0.6        0.0      0.6     -1.3      -0.8           0.3      0.3
+         H-gait-k1         1.9    -0.4        0.1      0.5      0.6       0.7           0.7      2.4
+         H-har-k1          0.0     0.1        0.1     -0.0     -0.1       0.1          -0.1     -0.5
+WISDM    B                -0.3    -1.1       -0.3     -0.4     -0.3       0.0          -0.3     -0.1
+         C                -0.1    -0.0       -0.1     -1.1     -1.1      -0.6          -0.3     -0.5
+         F                -1.4     0.3       -1.2     -1.7     -1.1      -2.0          -0.3     -1.1
+         H-gait-k1         0.2     0.2        0.2      0.3      0.9       0.5           0.9      0.4
+         H-har-k1          0.0    -0.0        0.1      0.1     -0.2      -0.4          -0.0     -0.2
+   SGRD-390  median +0.4, range -0.7 to +4.9, higher 28 of 32
+   UCI HAR   median -0.0, range -1.8 to +2.4, higher 18 of 40
+   WISDM     median -0.2, range -2.0 to +0.9, higher 13 of 40
+2. rankings against ridge 0.5
+   SGRD-390  S-5       rho8 +0.93 rho12 +0.95 | MDST-Net 97.3, AMC-CNN 96.2, MC-CNN-GRU 95.9 | MC-CNN-GRU 99.2, AMC-CNN 98.2, MDST-Net 97.3
+   SGRD-390  S-5-k1    rho8 +1.00 rho12 +1.00 | MC-CNN-GRU 95.0, AMC-CNN 92.1, MDST-Net 90.0 | MC-CNN-GRU 95.1, AMC-CNN 92.3, MDST-Net 90.0
+   SGRD-390  S-50      rho8 +1.00 rho12 +1.00 | MC-CNN-GRU 95.0, AMC-CNN 91.1, MDST-Net 86.3 | MC-CNN-GRU 95.3, AMC-CNN 90.7, MDST-Net 86.3
+   SGRD-390  S-conv    rho8 +0.93 rho12 +0.97 | WISNet 99.9, MC-CNN-GRU 99.8, Hybrid DL 99.5 | MC-CNN-GRU 100.0, WISNet 99.9, AMC-CNN 99.8  TOP3 CHANGED
+   UCI HAR   B         rho8 +0.98 rho12 +0.98 | AMC-CNN 94.4, MDST-Net 94.1, WISNet 93.6 | MDST-Net 94.1, AMC-CNN 93.7, MC-CNN-GRU 93.4  TOP3 CHANGED
+   UCI HAR   C         rho8 +0.83 rho12 +0.90 | WISNet 99.7, AMC-CNN 99.6, MC-CNN-GRU 99.6 | MC-CNN-GRU 99.2, MDST-Net 98.9, WISNet 98.7  TOP3 CHANGED
+   UCI HAR   F         rho8 +0.98 rho12 +0.99 | MC-CNN-GRU 68.2, MDST-Net 65.7, AMC-CNN 63.0 | MC-CNN-GRU 69.3, MDST-Net 65.7, WISNet 62.8  TOP3 CHANGED
+   UCI HAR   H-gait-k1 rho8 +0.98 rho12 +0.98 | MC-CNN-GRU 54.7, WISNet 54.6, AMC-CNN 53.3 | MC-CNN-GRU 56.7, WISNet 54.2, AMC-CNN 53.9
+   UCI HAR   H-har-k1  rho8 +1.00 rho12 +0.99 | MDST-Net 93.3, AMC-CNN 92.8, WISNet 92.2 | MDST-Net 93.3, AMC-CNN 92.7, WISNet 92.3
+   WISDM     B         rho8 +0.98 rho12 +0.96 | AMC-CNN 94.8, MC-CNN-GRU 94.5, WISNet 91.4 | AMC-CNN 94.5, MC-CNN-GRU 94.2, Matching Net. 90.7  TOP3 CHANGED
+   WISDM     C         rho8 +1.00 rho12 +1.00 | MC-CNN-GRU 99.1, WISNet 99.0, AMC-CNN 98.4 | MC-CNN-GRU 99.0, WISNet 98.9, AMC-CNN 97.3
+   WISDM     F         rho8 +1.00 rho12 +0.99 | AMC-CNN 82.7, MC-CNN-GRU 81.2, WISNet 77.2 | AMC-CNN 81.6, MC-CNN-GRU 79.8, WISNet 77.4
+   WISDM     H-gait-k1 rho8 +1.00 rho12 +0.99 | AMC-CNN 55.8, MC-CNN-GRU 54.3, ProtoNet 49.5 | AMC-CNN 56.7, MC-CNN-GRU 54.5, WISNet 49.7  TOP3 CHANGED
+   WISDM     H-har-k1  rho8 +1.00 rho12 +1.00 | AMC-CNN 92.1, MC-CNN-GRU 90.7, WISNet 88.0 | AMC-CNN 91.9, MC-CNN-GRU 90.7, WISNet 88.0
+3. changes
+      ds      c         b   d0   d1  est0  cor0  est1  cor1
+SGRD-390    S-5    WISNet 4.87 1.46  True False False False
+SGRD-390    S-5 Hybrid DL 7.24 3.85  True  True  True False
+SGRD-390    S-5   Bi-LSTM 5.89 0.98  True  True False False
+SGRD-390 S-5-k1   Bi-LSTM 5.02 3.94  True False False False
+SGRD-390   S-50   Bi-LSTM 8.23 7.67  True False False False
+   sign of mean difference changes in 3 of 121
+3. counts criterion/corrected
+          ridge    cos  tuned reported
+dataset                               
+SGRD-390  25/12  21/10  21/10    25/12
+UCI HAR     0/0    0/0    0/0      0/0
+WISDM       1/0    1/0    1/0      1/0
+4. protocol cost
+   UCI HAR  ridge  C-F eight 31.3-46.0 (median 39.3), twelve 31.3-46.0; F eight 46.6-68.2
+   UCI HAR  cos    C-F eight 29.1-44.8 (median 36.5), twelve 29.1-44.8; F eight 47.7-68.9
+   UCI HAR  tuned  C-F eight 29.9-44.4 (median 37.7), twelve 29.9-44.4; F eight 46.8-69.3
+   WISDM    ridge  C-F eight 15.7-31.6 (median 24.7), twelve 15.7-31.6; F eight 62.4-82.7
+   WISDM    cos    C-F eight 20.4-34.5 (median 28.2), twelve 20.1-34.5; F eight 59.2-76.8
+   WISDM    tuned  C-F eight 15.7-32.7 (median 25.7), twelve 15.7-32.7; F eight 62.1-81.6

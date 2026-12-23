@@ -1,0 +1,859 @@
+dataset,subject,model,condition,acc,episodes
+UCI HAR,30,wisnet,C,0.9982,100
+UCI HAR,30,wisnet,E,0.9412,100
+UCI HAR,30,wisnet,D-strat,0.9782,100
+UCI HAR,30,wisnet,F-strat,0.657,100
+UCI HAR,17,wisnet,C,0.988,100
+UCI HAR,17,wisnet,E,0.9502,100
+UCI HAR,17,wisnet,D-strat,0.8738,100
+UCI HAR,17,wisnet,F-strat,0.6586,100
+UCI HAR,8,wisnet,C,0.9902,100
+UCI HAR,8,wisnet,E,0.941,100
+UCI HAR,8,wisnet,D-strat,0.904,100
+UCI HAR,8,wisnet,F-strat,0.6118,100
+UCI HAR,26,wisnet,C,0.9974,100
+UCI HAR,26,wisnet,E,0.9502,100
+UCI HAR,26,wisnet,D-strat,0.9862,100
+UCI HAR,26,wisnet,F-strat,0.6404,100
+UCI HAR,25,wisnet,C,0.9978,100
+UCI HAR,25,wisnet,E,0.946,100
+UCI HAR,25,wisnet,D-strat,0.979,100
+UCI HAR,25,wisnet,F-strat,0.6382,100
+UCI HAR,23,wisnet,C,0.9964,100
+UCI HAR,23,wisnet,E,0.94,100
+UCI HAR,23,wisnet,D-strat,0.9808,100
+UCI HAR,23,wisnet,F-strat,0.663,100
+UCI HAR,30,wisnet,C-tr,0.9984,100
+UCI HAR,30,wisnet,D-tr-strat,0.9952,100
+UCI HAR,30,wisnet,C-ho,0.9956,100
+UCI HAR,30,wisnet,D-ho-strat,0.992,100
+UCI HAR,30,wisnet,E-ho,0.9742,100
+UCI HAR,30,wisnet,F-ho-strat,0.9738,100
+UCI HAR,30,wisnet,CS-ho,0.9986,100
+UCI HAR,30,wisnet,CS-ho-strat,0.9964,100
+UCI HAR,17,wisnet,C-tr,0.9992,100
+UCI HAR,17,wisnet,D-tr-strat,0.9982,100
+UCI HAR,17,wisnet,C-ho,0.9954,100
+UCI HAR,17,wisnet,D-ho-strat,0.9888,100
+UCI HAR,17,wisnet,E-ho,0.98,100
+UCI HAR,17,wisnet,F-ho-strat,0.9802,100
+UCI HAR,17,wisnet,CS-ho,0.9986,100
+UCI HAR,17,wisnet,CS-ho-strat,0.997,100
+UCI HAR,8,wisnet,C-tr,0.9984,100
+UCI HAR,8,wisnet,D-tr-strat,0.998,100
+UCI HAR,8,wisnet,C-ho,0.9992,100
+UCI HAR,8,wisnet,D-ho-strat,0.9964,100
+UCI HAR,8,wisnet,E-ho,0.9684,100
+UCI HAR,8,wisnet,F-ho-strat,0.9738,100
+UCI HAR,8,wisnet,CS-ho,0.9986,100
+UCI HAR,8,wisnet,CS-ho-strat,0.9966,100
+UCI HAR,26,wisnet,C-tr,1.0,100
+UCI HAR,26,wisnet,D-tr-strat,0.9972,100
+UCI HAR,26,wisnet,C-ho,0.9976,100
+UCI HAR,26,wisnet,D-ho-strat,0.9936,100
+UCI HAR,26,wisnet,E-ho,0.97,100
+UCI HAR,26,wisnet,F-ho-strat,0.9694,100
+UCI HAR,26,wisnet,CS-ho,0.9982,100
+UCI HAR,26,wisnet,CS-ho-strat,0.9976,100
+UCI HAR,25,wisnet,C-tr,1.0,100
+UCI HAR,25,wisnet,D-tr-strat,0.9978,100
+UCI HAR,25,wisnet,C-ho,0.999,100
+UCI HAR,25,wisnet,D-ho-strat,0.9968,100
+UCI HAR,25,wisnet,E-ho,0.975,100
+UCI HAR,25,wisnet,F-ho-strat,0.9724,100
+UCI HAR,25,wisnet,CS-ho,0.9994,100
+UCI HAR,25,wisnet,CS-ho-strat,0.9958,100
+UCI HAR,23,wisnet,C-tr,0.9984,100
+UCI HAR,23,wisnet,D-tr-strat,0.999,100
+UCI HAR,23,wisnet,C-ho,0.9986,100
+UCI HAR,23,wisnet,D-ho-strat,0.9964,100
+UCI HAR,23,wisnet,E-ho,0.9718,100
+UCI HAR,23,wisnet,F-ho-strat,0.9672,100
+UCI HAR,23,wisnet,CS-ho,0.9976,100
+UCI HAR,23,wisnet,CS-ho-strat,0.9928,100
+UCI HAR,30,wisnet,_done,0.0,1
+UCI HAR,17,wisnet,_done,0.0,1
+UCI HAR,8,wisnet,_done,0.0,1
+UCI HAR,26,wisnet,_done,0.0,1
+UCI HAR,25,wisnet,_done,0.0,1
+UCI HAR,23,wisnet,_done,0.0,1
+UCI HAR,6,wisnet,C,0.9836,100
+UCI HAR,6,wisnet,E,0.9444,100
+UCI HAR,6,wisnet,D-strat,0.9266,100
+UCI HAR,6,wisnet,F-strat,0.6422,100
+UCI HAR,22,wisnet,C,0.9898,100
+UCI HAR,22,wisnet,E,0.9412,100
+UCI HAR,22,wisnet,D-strat,0.9292,100
+UCI HAR,22,wisnet,F-strat,0.6352,100
+UCI HAR,27,wisnet,C,0.9874,100
+UCI HAR,27,wisnet,E,0.9474,100
+UCI HAR,27,wisnet,D-strat,0.8854,100
+UCI HAR,27,wisnet,F-strat,0.6412,100
+UCI HAR,11,wisnet,C,0.9898,100
+UCI HAR,11,wisnet,E,0.945,100
+UCI HAR,11,wisnet,D-strat,0.9768,100
+UCI HAR,11,wisnet,F-strat,0.6574,100
+UCI HAR,20,wisnet,C,0.9912,100
+UCI HAR,20,wisnet,E,0.9426,100
+UCI HAR,20,wisnet,D-strat,0.9516,100
+UCI HAR,20,wisnet,F-strat,0.6554,100
+UCI HAR,21,wisnet,C,0.994,100
+UCI HAR,21,wisnet,E,0.946,100
+UCI HAR,21,wisnet,D-strat,0.977,100
+UCI HAR,21,wisnet,F-strat,0.6552,100
+UCI HAR,6,wisnet,C-tr,0.9992,100
+UCI HAR,6,wisnet,D-tr-strat,0.9904,100
+UCI HAR,6,wisnet,C-ho,0.9928,100
+UCI HAR,6,wisnet,D-ho-strat,0.9872,100
+UCI HAR,6,wisnet,E-ho,0.9866,100
+UCI HAR,6,wisnet,F-ho-strat,0.9876,100
+UCI HAR,6,wisnet,CS-ho,0.9988,100
+UCI HAR,6,wisnet,CS-ho-strat,0.9956,100
+UCI HAR,22,wisnet,C-tr,0.999,100
+UCI HAR,22,wisnet,D-tr-strat,0.9962,100
+UCI HAR,22,wisnet,C-ho,0.9964,100
+UCI HAR,22,wisnet,D-ho-strat,0.9876,100
+UCI HAR,22,wisnet,E-ho,0.988,100
+UCI HAR,22,wisnet,F-ho-strat,0.9842,100
+UCI HAR,22,wisnet,CS-ho,0.999,100
+UCI HAR,22,wisnet,CS-ho-strat,0.9956,100
+UCI HAR,27,wisnet,C-tr,0.9982,100
+UCI HAR,27,wisnet,D-tr-strat,0.9962,100
+UCI HAR,27,wisnet,C-ho,0.9928,100
+UCI HAR,27,wisnet,D-ho-strat,0.9946,100
+UCI HAR,27,wisnet,E-ho,0.9856,100
+UCI HAR,27,wisnet,F-ho-strat,0.9898,100
+UCI HAR,27,wisnet,CS-ho,0.9986,100
+UCI HAR,27,wisnet,CS-ho-strat,0.9954,100
+UCI HAR,11,wisnet,C-tr,0.9948,100
+UCI HAR,11,wisnet,D-tr-strat,0.9976,100
+UCI HAR,11,wisnet,C-ho,0.9894,100
+UCI HAR,11,wisnet,D-ho-strat,0.9894,100
+UCI HAR,11,wisnet,E-ho,0.991,100
+UCI HAR,11,wisnet,F-ho-strat,0.9892,100
+UCI HAR,11,wisnet,CS-ho,0.9986,100
+UCI HAR,11,wisnet,CS-ho-strat,0.9968,100
+UCI HAR,20,wisnet,C-tr,0.9996,100
+UCI HAR,20,wisnet,D-tr-strat,0.9978,100
+UCI HAR,20,wisnet,C-ho,0.9954,100
+UCI HAR,20,wisnet,D-ho-strat,0.9886,100
+UCI HAR,20,wisnet,E-ho,0.9886,100
+UCI HAR,20,wisnet,F-ho-strat,0.9884,100
+UCI HAR,20,wisnet,CS-ho,0.9978,100
+UCI HAR,20,wisnet,CS-ho-strat,0.9934,100
+UCI HAR,21,wisnet,C-tr,0.9992,100
+UCI HAR,21,wisnet,D-tr-strat,0.9982,100
+UCI HAR,21,wisnet,C-ho,0.996,100
+UCI HAR,21,wisnet,D-ho-strat,0.9918,100
+UCI HAR,21,wisnet,E-ho,0.9806,100
+UCI HAR,21,wisnet,F-ho-strat,0.985,100
+UCI HAR,21,wisnet,CS-ho,0.9976,100
+UCI HAR,21,wisnet,CS-ho-strat,0.9952,100
+UCI HAR,6,wisnet,_done,0.0,1
+UCI HAR,22,wisnet,_done,0.0,1
+UCI HAR,27,wisnet,_done,0.0,1
+UCI HAR,11,wisnet,_done,0.0,1
+UCI HAR,20,wisnet,_done,0.0,1
+UCI HAR,21,wisnet,_done,0.0,1
+UCI HAR,10,wisnet,C,0.9926,100
+UCI HAR,10,wisnet,E,0.9414,100
+UCI HAR,10,wisnet,D-strat,0.9242,100
+UCI HAR,10,wisnet,F-strat,0.5344,100
+UCI HAR,7,wisnet,C,0.99,100
+UCI HAR,7,wisnet,E,0.9338,100
+UCI HAR,7,wisnet,D-strat,0.9062,100
+UCI HAR,7,wisnet,F-strat,0.5102,100
+UCI HAR,19,wisnet,C,0.9864,100
+UCI HAR,19,wisnet,E,0.938,100
+UCI HAR,19,wisnet,D-strat,0.9322,100
+UCI HAR,19,wisnet,F-strat,0.5544,100
+UCI HAR,4,wisnet,C,0.9948,100
+UCI HAR,4,wisnet,E,0.939,100
+UCI HAR,4,wisnet,D-strat,0.9704,100
+UCI HAR,4,wisnet,F-strat,0.5348,100
+UCI HAR,1,wisnet,C,0.9956,100
+UCI HAR,1,wisnet,E,0.9408,100
+UCI HAR,1,wisnet,D-strat,0.976,100
+UCI HAR,1,wisnet,F-strat,0.5486,100
+UCI HAR,16,wisnet,C,0.9898,100
+UCI HAR,16,wisnet,E,0.9342,100
+UCI HAR,16,wisnet,D-strat,0.846,100
+UCI HAR,16,wisnet,F-strat,0.5204,100
+UCI HAR,10,wisnet,C-tr,0.9996,100
+UCI HAR,10,wisnet,D-tr-strat,0.9992,100
+UCI HAR,10,wisnet,C-ho,0.9976,100
+UCI HAR,10,wisnet,D-ho-strat,0.9986,100
+UCI HAR,10,wisnet,E-ho,0.9938,100
+UCI HAR,10,wisnet,F-ho-strat,0.998,100
+UCI HAR,10,wisnet,CS-ho,0.9982,100
+UCI HAR,10,wisnet,CS-ho-strat,0.9978,100
+UCI HAR,7,wisnet,C-tr,0.9988,100
+UCI HAR,7,wisnet,D-tr-strat,0.9968,100
+UCI HAR,7,wisnet,C-ho,0.9934,100
+UCI HAR,7,wisnet,D-ho-strat,0.993,100
+UCI HAR,7,wisnet,E-ho,0.9924,100
+UCI HAR,7,wisnet,F-ho-strat,0.9982,100
+UCI HAR,7,wisnet,CS-ho,0.9986,100
+UCI HAR,7,wisnet,CS-ho-strat,0.997,100
+UCI HAR,19,wisnet,C-tr,0.9976,100
+UCI HAR,19,wisnet,D-tr-strat,0.9942,100
+UCI HAR,19,wisnet,C-ho,0.994,100
+UCI HAR,19,wisnet,D-ho-strat,0.9918,100
+UCI HAR,19,wisnet,E-ho,0.9928,100
+UCI HAR,19,wisnet,F-ho-strat,0.9986,100
+UCI HAR,19,wisnet,CS-ho,0.9948,100
+UCI HAR,19,wisnet,CS-ho-strat,0.9956,100
+UCI HAR,4,wisnet,C-tr,0.9998,100
+UCI HAR,4,wisnet,D-tr-strat,0.9984,100
+UCI HAR,4,wisnet,C-ho,0.9984,100
+UCI HAR,4,wisnet,D-ho-strat,0.997,100
+UCI HAR,4,wisnet,E-ho,0.9924,100
+UCI HAR,4,wisnet,F-ho-strat,0.9986,100
+UCI HAR,4,wisnet,CS-ho,0.9984,100
+UCI HAR,4,wisnet,CS-ho-strat,0.9912,100
+UCI HAR,1,wisnet,C-tr,0.9986,100
+UCI HAR,1,wisnet,D-tr-strat,0.9988,100
+UCI HAR,1,wisnet,C-ho,0.9964,100
+UCI HAR,1,wisnet,D-ho-strat,0.9922,100
+UCI HAR,1,wisnet,E-ho,0.9932,100
+UCI HAR,1,wisnet,F-ho-strat,0.9998,100
+UCI HAR,1,wisnet,CS-ho,0.9982,100
+UCI HAR,1,wisnet,CS-ho-strat,0.9968,100
+UCI HAR,16,wisnet,C-tr,1.0,100
+UCI HAR,16,wisnet,D-tr-strat,0.998,100
+UCI HAR,16,wisnet,C-ho,0.9958,100
+UCI HAR,16,wisnet,D-ho-strat,0.9972,100
+UCI HAR,16,wisnet,E-ho,0.993,100
+UCI HAR,16,wisnet,F-ho-strat,0.9988,100
+UCI HAR,16,wisnet,CS-ho,0.999,100
+UCI HAR,16,wisnet,CS-ho-strat,0.9972,100
+UCI HAR,10,wisnet,_done,0.0,1
+UCI HAR,7,wisnet,_done,0.0,1
+UCI HAR,19,wisnet,_done,0.0,1
+UCI HAR,4,wisnet,_done,0.0,1
+UCI HAR,1,wisnet,_done,0.0,1
+UCI HAR,16,wisnet,_done,0.0,1
+UCI HAR,18,wisnet,C,0.9926,100
+UCI HAR,18,wisnet,E,0.9206,100
+UCI HAR,18,wisnet,D-strat,0.805,100
+UCI HAR,18,wisnet,F-strat,0.4072,100
+UCI HAR,24,wisnet,C,0.9966,100
+UCI HAR,24,wisnet,E,0.912,100
+UCI HAR,24,wisnet,D-strat,0.972,100
+UCI HAR,24,wisnet,F-strat,0.444,100
+UCI HAR,13,wisnet,C,0.9914,100
+UCI HAR,13,wisnet,E,0.9158,100
+UCI HAR,13,wisnet,D-strat,0.8576,100
+UCI HAR,13,wisnet,F-strat,0.4048,100
+UCI HAR,12,wisnet,C,0.9946,100
+UCI HAR,12,wisnet,E,0.912,100
+UCI HAR,12,wisnet,D-strat,0.8948,100
+UCI HAR,12,wisnet,F-strat,0.3952,100
+UCI HAR,15,wisnet,C,0.9946,100
+UCI HAR,15,wisnet,E,0.9158,100
+UCI HAR,15,wisnet,D-strat,0.9736,100
+UCI HAR,15,wisnet,F-strat,0.4254,100
+UCI HAR,29,wisnet,C,0.9984,100
+UCI HAR,29,wisnet,E,0.922,100
+UCI HAR,29,wisnet,D-strat,0.9922,100
+UCI HAR,29,wisnet,F-strat,0.428,100
+UCI HAR,18,wisnet,C-tr,0.9984,100
+UCI HAR,18,wisnet,D-tr-strat,0.9994,100
+UCI HAR,18,wisnet,C-ho,0.9982,100
+UCI HAR,18,wisnet,D-ho-strat,0.9934,100
+UCI HAR,18,wisnet,E-ho,0.9608,100
+UCI HAR,18,wisnet,F-ho-strat,0.9434,100
+UCI HAR,18,wisnet,CS-ho,0.9942,100
+UCI HAR,18,wisnet,CS-ho-strat,0.9914,100
+UCI HAR,24,wisnet,C-tr,0.9992,100
+UCI HAR,24,wisnet,D-tr-strat,0.9962,100
+UCI HAR,24,wisnet,C-ho,0.9952,100
+UCI HAR,24,wisnet,D-ho-strat,0.993,100
+UCI HAR,24,wisnet,E-ho,0.9512,100
+UCI HAR,24,wisnet,F-ho-strat,0.9402,100
+UCI HAR,24,wisnet,CS-ho,0.9992,100
+UCI HAR,24,wisnet,CS-ho-strat,0.9982,100
+UCI HAR,13,wisnet,C-tr,0.998,100
+UCI HAR,13,wisnet,D-tr-strat,0.9994,100
+UCI HAR,13,wisnet,C-ho,0.9974,100
+UCI HAR,13,wisnet,D-ho-strat,0.9976,100
+UCI HAR,13,wisnet,E-ho,0.946,100
+UCI HAR,13,wisnet,F-ho-strat,0.9386,100
+UCI HAR,13,wisnet,CS-ho,0.9986,100
+UCI HAR,13,wisnet,CS-ho-strat,0.9952,100
+UCI HAR,12,wisnet,C-tr,0.9978,100
+UCI HAR,12,wisnet,D-tr-strat,0.9972,100
+UCI HAR,12,wisnet,C-ho,0.9974,100
+UCI HAR,12,wisnet,D-ho-strat,0.9948,100
+UCI HAR,12,wisnet,E-ho,0.952,100
+UCI HAR,12,wisnet,F-ho-strat,0.9374,100
+UCI HAR,12,wisnet,CS-ho,0.9996,100
+UCI HAR,12,wisnet,CS-ho-strat,0.997,100
+UCI HAR,15,wisnet,C-tr,0.9962,100
+UCI HAR,15,wisnet,D-tr-strat,0.9982,100
+UCI HAR,15,wisnet,C-ho,0.9962,100
+UCI HAR,15,wisnet,D-ho-strat,0.9968,100
+UCI HAR,15,wisnet,E-ho,0.9492,100
+UCI HAR,15,wisnet,F-ho-strat,0.9366,100
+UCI HAR,15,wisnet,CS-ho,0.9992,100
+UCI HAR,15,wisnet,CS-ho-strat,0.9972,100
+UCI HAR,29,wisnet,C-tr,0.999,100
+UCI HAR,29,wisnet,D-tr-strat,1.0,100
+UCI HAR,29,wisnet,C-ho,0.9988,100
+UCI HAR,29,wisnet,D-ho-strat,0.998,100
+UCI HAR,29,wisnet,E-ho,0.9594,100
+UCI HAR,29,wisnet,F-ho-strat,0.9444,100
+UCI HAR,29,wisnet,CS-ho,0.9988,100
+UCI HAR,29,wisnet,CS-ho-strat,0.9978,100
+UCI HAR,18,wisnet,_done,0.0,1
+UCI HAR,24,wisnet,_done,0.0,1
+UCI HAR,13,wisnet,_done,0.0,1
+UCI HAR,12,wisnet,_done,0.0,1
+UCI HAR,15,wisnet,_done,0.0,1
+UCI HAR,29,wisnet,_done,0.0,1
+UCI HAR,3,wisnet,C,0.993,100
+UCI HAR,3,wisnet,E,0.9394,100
+UCI HAR,3,wisnet,D-strat,0.9456,100
+UCI HAR,3,wisnet,F-strat,0.803,100
+UCI HAR,5,wisnet,C,0.9934,100
+UCI HAR,5,wisnet,E,0.9482,100
+UCI HAR,5,wisnet,D-strat,0.9596,100
+UCI HAR,5,wisnet,F-strat,0.8066,100
+UCI HAR,28,wisnet,C,0.99,100
+UCI HAR,28,wisnet,E,0.9412,100
+UCI HAR,28,wisnet,D-strat,0.9456,100
+UCI HAR,28,wisnet,F-strat,0.8036,100
+UCI HAR,2,wisnet,C,0.9918,100
+UCI HAR,2,wisnet,E,0.94,100
+UCI HAR,2,wisnet,D-strat,0.9332,100
+UCI HAR,2,wisnet,F-strat,0.8058,100
+UCI HAR,14,wisnet,C,0.9916,100
+UCI HAR,14,wisnet,E,0.9476,100
+UCI HAR,14,wisnet,D-strat,0.9438,100
+UCI HAR,14,wisnet,F-strat,0.8084,100
+UCI HAR,9,wisnet,C,0.9916,100
+UCI HAR,9,wisnet,E,0.9464,100
+UCI HAR,9,wisnet,D-strat,0.9468,100
+UCI HAR,9,wisnet,F-strat,0.7902,100
+UCI HAR,3,wisnet,C-tr,0.999,100
+UCI HAR,3,wisnet,D-tr-strat,0.9972,100
+UCI HAR,3,wisnet,C-ho,0.995,100
+UCI HAR,3,wisnet,D-ho-strat,0.9942,100
+UCI HAR,3,wisnet,E-ho,0.9946,100
+UCI HAR,3,wisnet,F-ho-strat,0.9974,100
+UCI HAR,3,wisnet,CS-ho,0.9952,100
+UCI HAR,3,wisnet,CS-ho-strat,0.9958,100
+UCI HAR,5,wisnet,C-tr,0.9978,100
+UCI HAR,5,wisnet,D-tr-strat,0.9748,100
+UCI HAR,5,wisnet,C-ho,0.9884,100
+UCI HAR,5,wisnet,D-ho-strat,0.9878,100
+UCI HAR,5,wisnet,E-ho,0.9952,100
+UCI HAR,5,wisnet,F-ho-strat,0.9948,100
+UCI HAR,5,wisnet,CS-ho,0.9948,100
+UCI HAR,5,wisnet,CS-ho-strat,0.986,100
+UCI HAR,28,wisnet,C-tr,0.9968,100
+UCI HAR,28,wisnet,D-tr-strat,0.984,100
+UCI HAR,28,wisnet,C-ho,0.9946,100
+UCI HAR,28,wisnet,D-ho-strat,0.9878,100
+UCI HAR,28,wisnet,E-ho,0.992,100
+UCI HAR,28,wisnet,F-ho-strat,0.9944,100
+UCI HAR,28,wisnet,CS-ho,0.9988,100
+UCI HAR,28,wisnet,CS-ho-strat,0.9964,100
+UCI HAR,2,wisnet,C-tr,0.9988,100
+UCI HAR,2,wisnet,D-tr-strat,0.994,100
+UCI HAR,2,wisnet,C-ho,0.9954,100
+UCI HAR,2,wisnet,D-ho-strat,0.9898,100
+UCI HAR,2,wisnet,E-ho,0.9954,100
+UCI HAR,2,wisnet,F-ho-strat,0.9944,100
+UCI HAR,2,wisnet,CS-ho,0.9982,100
+UCI HAR,2,wisnet,CS-ho-strat,0.9942,100
+UCI HAR,14,wisnet,C-tr,0.9964,100
+UCI HAR,14,wisnet,D-tr-strat,0.9886,100
+UCI HAR,14,wisnet,C-ho,0.995,100
+UCI HAR,14,wisnet,D-ho-strat,0.9946,100
+UCI HAR,14,wisnet,E-ho,0.9954,100
+UCI HAR,14,wisnet,F-ho-strat,0.9968,100
+UCI HAR,14,wisnet,CS-ho,0.997,100
+UCI HAR,14,wisnet,CS-ho-strat,0.9948,100
+UCI HAR,9,wisnet,C-tr,0.9996,100
+UCI HAR,9,wisnet,D-tr-strat,0.9916,100
+UCI HAR,9,wisnet,C-ho,0.9982,100
+UCI HAR,9,wisnet,D-ho-strat,0.9972,100
+UCI HAR,9,wisnet,E-ho,0.9948,100
+UCI HAR,9,wisnet,F-ho-strat,0.9944,100
+UCI HAR,9,wisnet,CS-ho,0.9982,100
+UCI HAR,9,wisnet,CS-ho-strat,0.996,100
+UCI HAR,3,wisnet,_done,0.0,1
+UCI HAR,5,wisnet,_done,0.0,1
+UCI HAR,28,wisnet,_done,0.0,1
+UCI HAR,2,wisnet,_done,0.0,1
+UCI HAR,14,wisnet,_done,0.0,1
+UCI HAR,9,wisnet,_done,0.0,1
+WISDM,28,wisnet,C,0.9794,100
+WISDM,28,wisnet,E,0.8806,100
+WISDM,28,wisnet,D-strat,0.9578,100
+WISDM,28,wisnet,F-strat,0.7818,100
+WISDM,19,wisnet,C,0.9688,100
+WISDM,19,wisnet,E,0.8618,100
+WISDM,19,wisnet,D-strat,0.9384,100
+WISDM,19,wisnet,F-strat,0.7926,100
+WISDM,27,wisnet,C,0.9576,100
+WISDM,27,wisnet,E,0.8572,100
+WISDM,27,wisnet,D-strat,0.9178,100
+WISDM,27,wisnet,F-strat,0.7568,100
+WISDM,6,wisnet,C,0.9646,100
+WISDM,6,wisnet,E,0.8644,100
+WISDM,6,wisnet,D-strat,0.9202,100
+WISDM,6,wisnet,F-strat,0.7538,100
+WISDM,5,wisnet,C,0.9826,100
+WISDM,5,wisnet,E,0.8808,100
+WISDM,5,wisnet,D-strat,0.9454,100
+WISDM,5,wisnet,F-strat,0.7964,100
+WISDM,24,wisnet,C,0.964,100
+WISDM,24,wisnet,E,0.8666,100
+WISDM,24,wisnet,D-strat,0.9294,100
+WISDM,24,wisnet,F-strat,0.7714,100
+WISDM,36,wisnet,C,0.976,100
+WISDM,36,wisnet,E,0.8724,100
+WISDM,36,wisnet,D-strat,0.9496,100
+WISDM,36,wisnet,F-strat,0.7974,100
+WISDM,8,wisnet,C,0.9726,100
+WISDM,8,wisnet,E,0.8708,100
+WISDM,8,wisnet,D-strat,0.9146,100
+WISDM,8,wisnet,F-strat,0.7412,100
+WISDM,28,wisnet,C-tr,0.9972,100
+WISDM,28,wisnet,D-tr-strat,0.9942,100
+WISDM,28,wisnet,C-ho,0.984,100
+WISDM,28,wisnet,D-ho-strat,0.9528,100
+WISDM,28,wisnet,E-ho,0.932,100
+WISDM,28,wisnet,F-ho-strat,0.9158,100
+WISDM,28,wisnet,CS-ho,0.9886,100
+WISDM,28,wisnet,CS-ho-strat,0.962,100
+WISDM,19,wisnet,C-tr,0.9898,100
+WISDM,19,wisnet,D-tr-strat,0.983,100
+WISDM,19,wisnet,C-ho,0.9764,100
+WISDM,19,wisnet,D-ho-strat,0.9332,100
+WISDM,19,wisnet,E-ho,0.927,100
+WISDM,19,wisnet,F-ho-strat,0.9186,100
+WISDM,19,wisnet,CS-ho,0.9874,100
+WISDM,19,wisnet,CS-ho-strat,0.9488,100
+WISDM,27,wisnet,C-tr,0.9904,100
+WISDM,27,wisnet,D-tr-strat,0.9886,100
+WISDM,27,wisnet,C-ho,0.9702,100
+WISDM,27,wisnet,D-ho-strat,0.9352,100
+WISDM,27,wisnet,E-ho,0.9158,100
+WISDM,27,wisnet,F-ho-strat,0.8982,100
+WISDM,27,wisnet,CS-ho,0.9854,100
+WISDM,27,wisnet,CS-ho-strat,0.956,100
+WISDM,6,wisnet,C-tr,0.9924,100
+WISDM,6,wisnet,D-tr-strat,0.9864,100
+WISDM,6,wisnet,C-ho,0.9784,100
+WISDM,6,wisnet,D-ho-strat,0.9452,100
+WISDM,6,wisnet,E-ho,0.9304,100
+WISDM,6,wisnet,F-ho-strat,0.91,100
+WISDM,6,wisnet,CS-ho,0.9924,100
+WISDM,6,wisnet,CS-ho-strat,0.957,100
+WISDM,5,wisnet,C-tr,0.9966,100
+WISDM,5,wisnet,D-tr-strat,0.9926,100
+WISDM,5,wisnet,C-ho,0.9836,100
+WISDM,5,wisnet,D-ho-strat,0.941,100
+WISDM,5,wisnet,E-ho,0.9294,100
+WISDM,5,wisnet,F-ho-strat,0.9034,100
+WISDM,5,wisnet,CS-ho,0.9866,100
+WISDM,5,wisnet,CS-ho-strat,0.9506,100
+WISDM,24,wisnet,C-tr,0.9912,100
+WISDM,24,wisnet,D-tr-strat,0.9808,100
+WISDM,24,wisnet,C-ho,0.978,100
+WISDM,24,wisnet,D-ho-strat,0.9304,100
+WISDM,24,wisnet,E-ho,0.9278,100
+WISDM,24,wisnet,F-ho-strat,0.9102,100
+WISDM,24,wisnet,CS-ho,0.9876,100
+WISDM,24,wisnet,CS-ho-strat,0.9504,100
+WISDM,36,wisnet,C-tr,0.9924,100
+WISDM,36,wisnet,D-tr-strat,0.9942,100
+WISDM,36,wisnet,C-ho,0.9834,100
+WISDM,36,wisnet,D-ho-strat,0.9504,100
+WISDM,36,wisnet,E-ho,0.9306,100
+WISDM,36,wisnet,F-ho-strat,0.9152,100
+WISDM,36,wisnet,CS-ho,0.9848,100
+WISDM,36,wisnet,CS-ho-strat,0.9426,100
+WISDM,8,wisnet,C-tr,0.9904,100
+WISDM,8,wisnet,D-tr-strat,0.9888,100
+WISDM,8,wisnet,C-ho,0.9794,100
+WISDM,8,wisnet,D-ho-strat,0.947,100
+WISDM,8,wisnet,E-ho,0.9332,100
+WISDM,8,wisnet,F-ho-strat,0.9226,100
+WISDM,8,wisnet,CS-ho,0.99,100
+WISDM,8,wisnet,CS-ho-strat,0.9646,100
+WISDM,28,wisnet,_done,0.0,1
+WISDM,19,wisnet,_done,0.0,1
+WISDM,27,wisnet,_done,0.0,1
+WISDM,6,wisnet,_done,0.0,1
+WISDM,5,wisnet,_done,0.0,1
+WISDM,24,wisnet,_done,0.0,1
+WISDM,36,wisnet,_done,0.0,1
+WISDM,8,wisnet,_done,0.0,1
+WISDM,26,wisnet,C,0.9746,100
+WISDM,26,wisnet,E,0.9026,100
+WISDM,26,wisnet,D-strat,0.9428,100
+WISDM,26,wisnet,F-strat,0.7326,100
+WISDM,33,wisnet,C,0.9688,100
+WISDM,33,wisnet,E,0.8864,100
+WISDM,33,wisnet,D-strat,0.9366,100
+WISDM,33,wisnet,F-strat,0.7192,100
+WISDM,11,wisnet,C,0.9632,100
+WISDM,11,wisnet,E,0.8956,100
+WISDM,11,wisnet,D-strat,0.9132,100
+WISDM,11,wisnet,F-strat,0.7472,100
+WISDM,23,wisnet,C,0.9804,100
+WISDM,23,wisnet,E,0.9038,100
+WISDM,23,wisnet,D-strat,0.9432,100
+WISDM,23,wisnet,F-strat,0.7438,100
+WISDM,21,wisnet,C,0.9864,100
+WISDM,21,wisnet,E,0.8972,100
+WISDM,21,wisnet,D-strat,0.9542,100
+WISDM,21,wisnet,F-strat,0.7402,100
+WISDM,34,wisnet,C,0.975,100
+WISDM,34,wisnet,E,0.8962,100
+WISDM,34,wisnet,D-strat,0.9294,100
+WISDM,34,wisnet,F-strat,0.6962,100
+WISDM,17,wisnet,C,0.9812,100
+WISDM,17,wisnet,E,0.8978,100
+WISDM,17,wisnet,D-strat,0.9384,100
+WISDM,17,wisnet,F-strat,0.748,100
+WISDM,26,wisnet,C-tr,0.9962,100
+WISDM,26,wisnet,D-tr-strat,0.997,100
+WISDM,26,wisnet,C-ho,0.979,100
+WISDM,26,wisnet,D-ho-strat,0.9604,100
+WISDM,26,wisnet,E-ho,0.9298,100
+WISDM,26,wisnet,F-ho-strat,0.8836,100
+WISDM,26,wisnet,CS-ho,0.9844,100
+WISDM,26,wisnet,CS-ho-strat,0.9644,100
+WISDM,33,wisnet,C-tr,0.9936,100
+WISDM,33,wisnet,D-tr-strat,0.9742,100
+WISDM,33,wisnet,C-ho,0.973,100
+WISDM,33,wisnet,D-ho-strat,0.9044,100
+WISDM,33,wisnet,E-ho,0.929,100
+WISDM,33,wisnet,F-ho-strat,0.8618,100
+WISDM,33,wisnet,CS-ho,0.988,100
+WISDM,33,wisnet,CS-ho-strat,0.9644,100
+WISDM,11,wisnet,C-tr,0.9924,100
+WISDM,11,wisnet,D-tr-strat,0.9768,100
+WISDM,11,wisnet,C-ho,0.9682,100
+WISDM,11,wisnet,D-ho-strat,0.9186,100
+WISDM,11,wisnet,E-ho,0.9356,100
+WISDM,11,wisnet,F-ho-strat,0.8878,100
+WISDM,11,wisnet,CS-ho,0.9816,100
+WISDM,11,wisnet,CS-ho-strat,0.9674,100
+WISDM,23,wisnet,C-tr,0.9974,100
+WISDM,23,wisnet,D-tr-strat,0.9924,100
+WISDM,23,wisnet,C-ho,0.981,100
+WISDM,23,wisnet,D-ho-strat,0.9436,100
+WISDM,23,wisnet,E-ho,0.9312,100
+WISDM,23,wisnet,F-ho-strat,0.882,100
+WISDM,23,wisnet,CS-ho,0.9886,100
+WISDM,23,wisnet,CS-ho-strat,0.9634,100
+WISDM,21,wisnet,C-tr,0.9988,100
+WISDM,21,wisnet,D-tr-strat,0.9978,100
+WISDM,21,wisnet,C-ho,0.9832,100
+WISDM,21,wisnet,D-ho-strat,0.9634,100
+WISDM,21,wisnet,E-ho,0.9314,100
+WISDM,21,wisnet,F-ho-strat,0.8944,100
+WISDM,21,wisnet,CS-ho,0.977,100
+WISDM,21,wisnet,CS-ho-strat,0.9636,100
+WISDM,34,wisnet,C-tr,0.9966,100
+WISDM,34,wisnet,D-tr-strat,0.9968,100
+WISDM,34,wisnet,C-ho,0.9856,100
+WISDM,34,wisnet,D-ho-strat,0.9648,100
+WISDM,34,wisnet,E-ho,0.9352,100
+WISDM,34,wisnet,F-ho-strat,0.8752,100
+WISDM,34,wisnet,CS-ho,0.979,100
+WISDM,34,wisnet,CS-ho-strat,0.9514,100
+WISDM,17,wisnet,C-tr,0.9954,100
+WISDM,17,wisnet,D-tr-strat,0.9956,100
+WISDM,17,wisnet,C-ho,0.982,100
+WISDM,17,wisnet,D-ho-strat,0.9654,100
+WISDM,17,wisnet,E-ho,0.9334,100
+WISDM,17,wisnet,F-ho-strat,0.8994,100
+WISDM,17,wisnet,CS-ho,0.984,100
+WISDM,17,wisnet,CS-ho-strat,0.9602,100
+WISDM,26,wisnet,_done,0.0,1
+WISDM,33,wisnet,_done,0.0,1
+WISDM,11,wisnet,_done,0.0,1
+WISDM,23,wisnet,_done,0.0,1
+WISDM,21,wisnet,_done,0.0,1
+WISDM,34,wisnet,_done,0.0,1
+WISDM,17,wisnet,_done,0.0,1
+WISDM,7,wisnet,C,0.962,100
+WISDM,7,wisnet,E,0.8732,100
+WISDM,7,wisnet,D-strat,0.9268,100
+WISDM,7,wisnet,F-strat,0.737,100
+WISDM,25,wisnet,C,0.9848,100
+WISDM,25,wisnet,E,0.8802,100
+WISDM,25,wisnet,D-strat,0.961,100
+WISDM,25,wisnet,F-strat,0.7682,100
+WISDM,30,wisnet,C,0.9788,100
+WISDM,30,wisnet,E,0.8852,100
+WISDM,30,wisnet,D-strat,0.9472,100
+WISDM,30,wisnet,F-strat,0.7628,100
+WISDM,29,wisnet,C,0.9708,100
+WISDM,29,wisnet,E,0.885,100
+WISDM,29,wisnet,D-strat,0.9406,100
+WISDM,29,wisnet,F-strat,0.7656,100
+WISDM,10,wisnet,C,0.9794,100
+WISDM,10,wisnet,E,0.8924,100
+WISDM,10,wisnet,D-strat,0.9468,100
+WISDM,10,wisnet,F-strat,0.764,100
+WISDM,31,wisnet,C,0.974,100
+WISDM,31,wisnet,E,0.876,100
+WISDM,31,wisnet,D-strat,0.9404,100
+WISDM,31,wisnet,F-strat,0.7226,100
+WISDM,20,wisnet,C,0.97,100
+WISDM,20,wisnet,E,0.874,100
+WISDM,20,wisnet,D-strat,0.9462,100
+WISDM,20,wisnet,F-strat,0.744,100
+WISDM,7,wisnet,C-tr,0.9894,100
+WISDM,7,wisnet,D-tr-strat,0.9812,100
+WISDM,7,wisnet,C-ho,0.9656,100
+WISDM,7,wisnet,D-ho-strat,0.9228,100
+WISDM,7,wisnet,E-ho,0.9326,100
+WISDM,7,wisnet,F-ho-strat,0.9226,100
+WISDM,7,wisnet,CS-ho,0.9774,100
+WISDM,7,wisnet,CS-ho-strat,0.937,100
+WISDM,25,wisnet,C-tr,0.9974,100
+WISDM,25,wisnet,D-tr-strat,0.9952,100
+WISDM,25,wisnet,C-ho,0.9834,100
+WISDM,25,wisnet,D-ho-strat,0.9562,100
+WISDM,25,wisnet,E-ho,0.9324,100
+WISDM,25,wisnet,F-ho-strat,0.936,100
+WISDM,25,wisnet,CS-ho,0.9872,100
+WISDM,25,wisnet,CS-ho-strat,0.9572,100
+WISDM,30,wisnet,C-tr,0.9964,100
+WISDM,30,wisnet,D-tr-strat,0.997,100
+WISDM,30,wisnet,C-ho,0.9802,100
+WISDM,30,wisnet,D-ho-strat,0.9496,100
+WISDM,30,wisnet,E-ho,0.9364,100
+WISDM,30,wisnet,F-ho-strat,0.9328,100
+WISDM,30,wisnet,CS-ho,0.9838,100
+WISDM,30,wisnet,CS-ho-strat,0.8968,100
+WISDM,29,wisnet,C-tr,0.9946,100
+WISDM,29,wisnet,D-tr-strat,0.9954,100
+WISDM,29,wisnet,C-ho,0.9758,100
+WISDM,29,wisnet,D-ho-strat,0.9446,100
+WISDM,29,wisnet,E-ho,0.9454,100
+WISDM,29,wisnet,F-ho-strat,0.9342,100
+WISDM,29,wisnet,CS-ho,0.9888,100
+WISDM,29,wisnet,CS-ho-strat,0.9524,100
+WISDM,10,wisnet,C-tr,0.9948,100
+WISDM,10,wisnet,D-tr-strat,0.9964,100
+WISDM,10,wisnet,C-ho,0.9824,100
+WISDM,10,wisnet,D-ho-strat,0.953,100
+WISDM,10,wisnet,E-ho,0.9388,100
+WISDM,10,wisnet,F-ho-strat,0.9302,100
+WISDM,10,wisnet,CS-ho,0.9872,100
+WISDM,10,wisnet,CS-ho-strat,0.9588,100
+WISDM,31,wisnet,C-tr,0.9936,100
+WISDM,31,wisnet,D-tr-strat,0.9948,100
+WISDM,31,wisnet,C-ho,0.9722,100
+WISDM,31,wisnet,D-ho-strat,0.9418,100
+WISDM,31,wisnet,E-ho,0.934,100
+WISDM,31,wisnet,F-ho-strat,0.912,100
+WISDM,31,wisnet,CS-ho,0.9792,100
+WISDM,31,wisnet,CS-ho-strat,0.9492,100
+WISDM,20,wisnet,C-tr,0.9938,100
+WISDM,20,wisnet,D-tr-strat,0.997,100
+WISDM,20,wisnet,C-ho,0.976,100
+WISDM,20,wisnet,D-ho-strat,0.9482,100
+WISDM,20,wisnet,E-ho,0.94,100
+WISDM,20,wisnet,F-ho-strat,0.9314,100
+WISDM,20,wisnet,CS-ho,0.9886,100
+WISDM,20,wisnet,CS-ho-strat,0.9606,100
+WISDM,7,wisnet,_done,0.0,1
+WISDM,25,wisnet,_done,0.0,1
+WISDM,30,wisnet,_done,0.0,1
+WISDM,29,wisnet,_done,0.0,1
+WISDM,10,wisnet,_done,0.0,1
+WISDM,31,wisnet,_done,0.0,1
+WISDM,20,wisnet,_done,0.0,1
+WISDM,4,wisnet,C,0.9788,100
+WISDM,4,wisnet,E,0.897,100
+WISDM,4,wisnet,D-strat,0.944,100
+WISDM,4,wisnet,F-strat,0.8404,100
+WISDM,1,wisnet,C,0.9706,100
+WISDM,1,wisnet,E,0.904,100
+WISDM,1,wisnet,D-strat,0.9136,100
+WISDM,1,wisnet,F-strat,0.8504,100
+WISDM,16,wisnet,C,0.9736,100
+WISDM,16,wisnet,E,0.9064,100
+WISDM,16,wisnet,D-strat,0.9388,100
+WISDM,16,wisnet,F-strat,0.8526,100
+WISDM,18,wisnet,C,0.9724,100
+WISDM,18,wisnet,E,0.9008,100
+WISDM,18,wisnet,D-strat,0.9548,100
+WISDM,18,wisnet,F-strat,0.863,100
+WISDM,32,wisnet,C,0.9726,100
+WISDM,32,wisnet,E,0.896,100
+WISDM,32,wisnet,D-strat,0.9448,100
+WISDM,32,wisnet,F-strat,0.8308,100
+WISDM,13,wisnet,C,0.9738,100
+WISDM,13,wisnet,E,0.9142,100
+WISDM,13,wisnet,D-strat,0.948,100
+WISDM,13,wisnet,F-strat,0.866,100
+WISDM,22,wisnet,C,0.9836,100
+WISDM,22,wisnet,E,0.917,100
+WISDM,22,wisnet,D-strat,0.9532,100
+WISDM,22,wisnet,F-strat,0.8592,100
+WISDM,4,wisnet,C-tr,0.9984,100
+WISDM,4,wisnet,D-tr-strat,0.9956,100
+WISDM,4,wisnet,C-ho,0.9732,100
+WISDM,4,wisnet,D-ho-strat,0.951,100
+WISDM,4,wisnet,E-ho,0.925,100
+WISDM,4,wisnet,F-ho-strat,0.9102,100
+WISDM,4,wisnet,CS-ho,0.9776,100
+WISDM,4,wisnet,CS-ho-strat,0.947,100
+WISDM,1,wisnet,C-tr,0.992,100
+WISDM,1,wisnet,D-tr-strat,0.991,100
+WISDM,1,wisnet,C-ho,0.9644,100
+WISDM,1,wisnet,D-ho-strat,0.921,100
+WISDM,1,wisnet,E-ho,0.932,100
+WISDM,1,wisnet,F-ho-strat,0.9172,100
+WISDM,1,wisnet,CS-ho,0.9792,100
+WISDM,1,wisnet,CS-ho-strat,0.951,100
+WISDM,16,wisnet,C-tr,0.9984,100
+WISDM,16,wisnet,D-tr-strat,0.9976,100
+WISDM,16,wisnet,C-ho,0.9688,100
+WISDM,16,wisnet,D-ho-strat,0.9474,100
+WISDM,16,wisnet,E-ho,0.9386,100
+WISDM,16,wisnet,F-ho-strat,0.9258,100
+WISDM,16,wisnet,CS-ho,0.9796,100
+WISDM,16,wisnet,CS-ho-strat,0.9602,100
+WISDM,18,wisnet,C-tr,0.999,100
+WISDM,18,wisnet,D-tr-strat,0.9986,100
+WISDM,18,wisnet,C-ho,0.9758,100
+WISDM,18,wisnet,D-ho-strat,0.957,100
+WISDM,18,wisnet,E-ho,0.9286,100
+WISDM,18,wisnet,F-ho-strat,0.9084,100
+WISDM,18,wisnet,CS-ho,0.9876,100
+WISDM,18,wisnet,CS-ho-strat,0.9656,100
+WISDM,32,wisnet,C-tr,0.9968,100
+WISDM,32,wisnet,D-tr-strat,0.9976,100
+WISDM,32,wisnet,C-ho,0.9716,100
+WISDM,32,wisnet,D-ho-strat,0.9508,100
+WISDM,32,wisnet,E-ho,0.9308,100
+WISDM,32,wisnet,F-ho-strat,0.9192,100
+WISDM,32,wisnet,CS-ho,0.985,100
+WISDM,32,wisnet,CS-ho-strat,0.9664,100
+WISDM,13,wisnet,C-tr,0.9992,100
+WISDM,13,wisnet,D-tr-strat,0.9978,100
+WISDM,13,wisnet,C-ho,0.9812,100
+WISDM,13,wisnet,D-ho-strat,0.9644,100
+WISDM,13,wisnet,E-ho,0.9398,100
+WISDM,13,wisnet,F-ho-strat,0.9374,100
+WISDM,13,wisnet,CS-ho,0.9766,100
+WISDM,13,wisnet,CS-ho-strat,0.9488,100
+WISDM,22,wisnet,C-tr,0.9972,100
+WISDM,22,wisnet,D-tr-strat,0.999,100
+WISDM,22,wisnet,C-ho,0.9818,100
+WISDM,22,wisnet,D-ho-strat,0.9548,100
+WISDM,22,wisnet,E-ho,0.933,100
+WISDM,22,wisnet,F-ho-strat,0.9272,100
+WISDM,22,wisnet,CS-ho,0.9866,100
+WISDM,22,wisnet,CS-ho-strat,0.9644,100
+WISDM,4,wisnet,_done,0.0,1
+WISDM,1,wisnet,_done,0.0,1
+WISDM,16,wisnet,_done,0.0,1
+WISDM,18,wisnet,_done,0.0,1
+WISDM,32,wisnet,_done,0.0,1
+WISDM,13,wisnet,_done,0.0,1
+WISDM,22,wisnet,_done,0.0,1
+WISDM,12,wisnet,C,0.9774,100
+WISDM,12,wisnet,E,0.8914,100
+WISDM,12,wisnet,D-strat,0.953,100
+WISDM,12,wisnet,F-strat,0.632,100
+WISDM,15,wisnet,C,0.9686,100
+WISDM,15,wisnet,E,0.8894,100
+WISDM,15,wisnet,D-strat,0.952,100
+WISDM,15,wisnet,F-strat,0.6162,100
+WISDM,35,wisnet,C,0.971,100
+WISDM,35,wisnet,E,0.9064,100
+WISDM,35,wisnet,D-strat,0.9434,100
+WISDM,35,wisnet,F-strat,0.6614,100
+WISDM,3,wisnet,C,0.9778,100
+WISDM,3,wisnet,E,0.88,100
+WISDM,3,wisnet,D-strat,0.9356,100
+WISDM,3,wisnet,F-strat,0.5654,100
+WISDM,2,wisnet,C,0.9758,100
+WISDM,2,wisnet,E,0.9046,100
+WISDM,2,wisnet,D-strat,0.8978,100
+WISDM,2,wisnet,F-strat,0.5868,100
+WISDM,14,wisnet,C,0.98,100
+WISDM,14,wisnet,E,0.9026,100
+WISDM,14,wisnet,D-strat,0.9456,100
+WISDM,14,wisnet,F-strat,0.6238,100
+WISDM,9,wisnet,C,0.9792,100
+WISDM,9,wisnet,E,0.902,100
+WISDM,9,wisnet,D-strat,0.9174,100
+WISDM,9,wisnet,F-strat,0.6044,100
+WISDM,12,wisnet,C-tr,0.9984,100
+WISDM,12,wisnet,D-tr-strat,0.9968,100
+WISDM,12,wisnet,C-ho,0.979,100
+WISDM,12,wisnet,D-ho-strat,0.9546,100
+WISDM,12,wisnet,E-ho,0.9714,100
+WISDM,12,wisnet,F-ho-strat,0.9452,100
+WISDM,12,wisnet,CS-ho,0.9746,100
+WISDM,12,wisnet,CS-ho-strat,0.9568,100
+WISDM,15,wisnet,C-tr,0.9968,100
+WISDM,15,wisnet,D-tr-strat,0.994,100
+WISDM,15,wisnet,C-ho,0.9668,100
+WISDM,15,wisnet,D-ho-strat,0.9438,100
+WISDM,15,wisnet,E-ho,0.9626,100
+WISDM,15,wisnet,F-ho-strat,0.9422,100
+WISDM,15,wisnet,CS-ho,0.9834,100
+WISDM,15,wisnet,CS-ho-strat,0.9688,100
+WISDM,35,wisnet,C-tr,0.9988,100
+WISDM,35,wisnet,D-tr-strat,0.9882,100
+WISDM,35,wisnet,C-ho,0.9824,100
+WISDM,35,wisnet,D-ho-strat,0.953,100
+WISDM,35,wisnet,E-ho,0.9682,100
+WISDM,35,wisnet,F-ho-strat,0.9582,100
+WISDM,35,wisnet,CS-ho,0.9784,100
+WISDM,35,wisnet,CS-ho-strat,0.9602,100
+WISDM,3,wisnet,C-tr,0.9962,100
+WISDM,3,wisnet,D-tr-strat,0.9968,100
+WISDM,3,wisnet,C-ho,0.972,100
+WISDM,3,wisnet,D-ho-strat,0.9564,100
+WISDM,3,wisnet,E-ho,0.9668,100
+WISDM,3,wisnet,F-ho-strat,0.9476,100
+WISDM,3,wisnet,CS-ho,0.985,100
+WISDM,3,wisnet,CS-ho-strat,0.9672,100
+WISDM,2,wisnet,C-tr,0.998,100
+WISDM,2,wisnet,D-tr-strat,0.9962,100
+WISDM,2,wisnet,C-ho,0.983,100
+WISDM,2,wisnet,D-ho-strat,0.9588,100
+WISDM,2,wisnet,E-ho,0.9802,100
+WISDM,2,wisnet,F-ho-strat,0.9494,100
+WISDM,2,wisnet,CS-ho,0.9846,100
+WISDM,2,wisnet,CS-ho-strat,0.9606,100
+WISDM,14,wisnet,C-tr,0.9966,100
+WISDM,14,wisnet,D-tr-strat,0.9934,100
+WISDM,14,wisnet,C-ho,0.9696,100
+WISDM,14,wisnet,D-ho-strat,0.95,100
+WISDM,14,wisnet,E-ho,0.9658,100
+WISDM,14,wisnet,F-ho-strat,0.956,100
+WISDM,14,wisnet,CS-ho,0.9792,100
+WISDM,14,wisnet,CS-ho-strat,0.9686,100
+WISDM,9,wisnet,C-tr,0.9992,100
+WISDM,9,wisnet,D-tr-strat,0.9992,100
+WISDM,9,wisnet,C-ho,0.983,100
+WISDM,9,wisnet,D-ho-strat,0.961,100
+WISDM,9,wisnet,E-ho,0.9718,100
+WISDM,9,wisnet,F-ho-strat,0.958,100
+WISDM,9,wisnet,CS-ho,0.9722,100
+WISDM,9,wisnet,CS-ho-strat,0.949,100
+WISDM,12,wisnet,_done,0.0,1
+WISDM,15,wisnet,_done,0.0,1
+WISDM,35,wisnet,_done,0.0,1
+WISDM,3,wisnet,_done,0.0,1
+WISDM,2,wisnet,_done,0.0,1
+WISDM,14,wisnet,_done,0.0,1
+WISDM,9,wisnet,_done,0.0,1

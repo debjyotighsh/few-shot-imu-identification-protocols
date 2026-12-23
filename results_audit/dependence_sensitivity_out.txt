@@ -1,0 +1,74 @@
+Dependence sensitivity (evaluation_protocol.md, fixed 2026-12-13)
+
+UCI HAR primary                        n= 44  established  0 (reported 0)  corrected t  0  LOFO-robust  0
+    rho 0.00: better 12, worse  0, equivalent  0, undecided  32; established  0
+    rho 0.20: better  3, worse  0, equivalent  0, undecided  41; established  0
+    rho 0.33: better  1, worse  0, equivalent  0, undecided  43; established  0
+    rho 0.50: better  0, worse  0, equivalent  0, undecided  44; established  0
+WISDM primary                          n= 44  established  1 (reported 1)  corrected t  0  LOFO-robust  0
+    rho 0.00: better  7, worse  6, equivalent  0, undecided  31; established  1
+    rho 0.20: better  3, worse  3, equivalent  0, undecided  38; established  1
+    rho 0.33: better  3, worse  2, equivalent  0, undecided  39; established  1
+    rho 0.50: better  2, worse  1, equivalent  0, undecided  41; established  1
+SGRD-390 primary                       n= 33  established 24 (reported 24)  corrected t 11  LOFO-robust  6
+    rho 0.00: better 26, worse  3, equivalent  0, undecided   4; established 24
+    rho 0.20: better 25, worse  2, equivalent  0, undecided   6; established 24
+    rho 0.33: better 25, worse  2, equivalent  0, undecided   6; established 24
+    rho 0.50: better 24, worse  0, equivalent  0, undecided   9; established 24
+SGRD-390 leading pairs, single runs    n=  9  established  4 (reported 4)  corrected t  2  LOFO-robust  1
+    rho 0.00: better  5, worse  0, equivalent  1, undecided   3; established  4
+    rho 0.20: better  4, worse  0, equivalent  1, undecided   4; established  4
+    rho 0.33: better  4, worse  0, equivalent  0, undecided   5; established  4
+    rho 0.50: better  2, worse  0, equivalent  0, undecided   7; established  4
+SGRD-390 leading pairs, three seeds    n=  6  established  4 (reported 4)  corrected t  2  LOFO-robust  1
+    rho 0.00: better  2, worse  0, equivalent  1, undecided   3; established  4
+    rho 0.20: better  2, worse  0, equivalent  1, undecided   3; established  4
+    rho 0.33: better  2, worse  0, equivalent  0, undecided   4; established  4
+    rho 0.50: better  2, worse  0, equivalent  0, undecided   4; established  4
+UCI HAR leading pairs                  n= 12  established  0 (reported 0)  corrected t  0  LOFO-robust  0
+    rho 0.00: better  1, worse  0, equivalent  0, undecided  11; established  0
+    rho 0.20: better  0, worse  0, equivalent  0, undecided  12; established  0
+    rho 0.33: better  0, worse  0, equivalent  0, undecided  12; established  0
+    rho 0.50: better  0, worse  0, equivalent  0, undecided  12; established  0
+WISDM leading pairs                    n= 12  established  0 (reported 0)  corrected t  0  LOFO-robust  0
+    rho 0.00: better  7, worse  0, equivalent  0, undecided   5; established  0
+    rho 0.20: better  0, worse  0, equivalent  0, undecided  12; established  0
+    rho 0.33: better  0, worse  0, equivalent  0, undecided  12; established  0
+    rho 0.50: better  0, worse  0, equivalent  0, undecided  12; established  0
+SGRD-390 seed test                     n=  4  established  4 (reported 4)  corrected t  1  LOFO-robust  1
+    rho 0.00: better  0, worse  1, equivalent  0, undecided   3; established  4
+    rho 0.20: better  0, worse  1, equivalent  0, undecided   3; established  4
+    rho 0.33: better  0, worse  1, equivalent  0, undecided   3; established  4
+    rho 0.50: better  0, worse  1, equivalent  0, undecided   3; established  4
+
+reproduction of the reported established counts: OK
+
+established results that fail the corrected t-test or a leave-one-fold-out refit:
+  WISDM primary                          WISDM F: MDST-Net - protonet                               diff +12.54  Holm mixed 0.016  Holm corrected 0.074  LOFO 1 of 5
+  SGRD-390 primary                       SGRD-390 S-5: MDST-Net - wisnet                            diff  +4.81  Holm mixed 0.032  Holm corrected 0.138  LOFO 1 of 5
+  SGRD-390 primary                       SGRD-390 S-5: MDST-Net - hdl_full                          diff  +7.18  Holm mixed 0.008  Holm corrected 0.040  LOFO 2 of 5
+  SGRD-390 primary                       SGRD-390 S-5: MDST-Net - blstm                             diff  +5.70  Holm mixed 0.005  Holm corrected 0.024  LOFO 4 of 5
+  SGRD-390 primary                       SGRD-390 S-5: MDST-Net - cnnlstm                           diff  +6.61  Holm mixed 0.012  Holm corrected 0.056  LOFO 1 of 5
+  SGRD-390 primary                       SGRD-390 S-5: MDST-Net - deepconvlstm                      diff +12.27  Holm mixed 0.012  Holm corrected 0.056  LOFO 1 of 5
+  SGRD-390 primary                       SGRD-390 S-5: MDST-Net - smodnn_full                       diff  +7.31  Holm mixed 0.012  Holm corrected 0.056  LOFO 1 of 5
+  SGRD-390 primary                       SGRD-390 S-5: MDST-Net - protonet                          diff  +9.87  Holm mixed 0.012  Holm corrected 0.056  LOFO 3 of 5
+  SGRD-390 primary                       SGRD-390 S-5: MDST-Net - matching_full                     diff +13.54  Holm mixed 0.005  Holm corrected 0.025  LOFO 4 of 5
+  SGRD-390 primary                       SGRD-390 S-5-k1: MDST-Net - cnnlstm                        diff  +8.50  Holm mixed 0.023  Holm corrected 0.104  LOFO 1 of 5
+  SGRD-390 primary                       SGRD-390 S-5-k1: MDST-Net - deepconvlstm                   diff +16.25  Holm mixed 0.011  Holm corrected 0.053  LOFO 1 of 5
+  SGRD-390 primary                       SGRD-390 S-5-k1: MDST-Net - smodnn_full                    diff +11.01  Holm mixed 0.021  Holm corrected 0.093  LOFO 1 of 5
+  SGRD-390 primary                       SGRD-390 S-5-k1: MDST-Net - protonet                       diff +13.42  Holm mixed 0.010  Holm corrected 0.046  LOFO 3 of 5
+  SGRD-390 primary                       SGRD-390 S-50: MDST-Net - hdl_full                         diff +10.85  Holm mixed 0.039  Holm corrected 0.167  LOFO 0 of 5
+  SGRD-390 primary                       SGRD-390 S-50: MDST-Net - blstm                            diff  +7.86  Holm mixed 0.039  Holm corrected 0.167  LOFO 1 of 5
+  SGRD-390 primary                       SGRD-390 S-50: MDST-Net - cnnlstm                          diff +13.01  Holm mixed 0.032  Holm corrected 0.138  LOFO 1 of 5
+  SGRD-390 primary                       SGRD-390 S-50: MDST-Net - deepconvlstm                     diff +26.40  Holm mixed 0.012  Holm corrected 0.056  LOFO 1 of 5
+  SGRD-390 primary                       SGRD-390 S-50: MDST-Net - smodnn_full                      diff +20.57  Holm mixed 0.012  Holm corrected 0.056  LOFO 1 of 5
+  SGRD-390 primary                       SGRD-390 S-50: MDST-Net - protonet                         diff +31.65  Holm mixed 0.005  Holm corrected 0.025  LOFO 4 of 5
+  SGRD-390 leading pairs, single runs    SGRD-390 S-5-k1: MC-CNN-GRU - AMC-CNN                      diff  +2.95  Holm mixed 0.002  Holm corrected 0.009  LOFO 4 of 5
+  SGRD-390 leading pairs, single runs    SGRD-390 S-5-k1: MC-CNN-GRU - ML-DSTA                      diff  +5.54  Holm mixed 0.043  Holm corrected 0.166  LOFO 1 of 5
+  SGRD-390 leading pairs, single runs    SGRD-390 S-50: MC-CNN-GRU - ML-DSTA                        diff  +9.29  Holm mixed 0.041  Holm corrected 0.166  LOFO 1 of 5
+  SGRD-390 leading pairs, three seeds    SGRD-390 S-5: ML-DSTA - AMC-CNN                            diff  +1.13  Holm mixed 0.037  Holm corrected 0.134  LOFO 1 of 5
+  SGRD-390 leading pairs, three seeds    SGRD-390 S-5: ML-DSTA - MC-CNN-GRU                         diff  +1.28  Holm mixed 0.031  Holm corrected 0.118  LOFO 1 of 5
+  SGRD-390 leading pairs, three seeds    SGRD-390 S-5-k1: MC-CNN-GRU - ML-DSTA                      diff  +4.21  Holm mixed 0.010  Holm corrected 0.045  LOFO 4 of 5
+  SGRD-390 seed test                     SGRD-390 S-5: MDST-Net - mccnngru (three seeds)            diff  +1.28  Holm mixed 0.023  Holm corrected 0.089  LOFO 1 of 5
+  SGRD-390 seed test                     SGRD-390 S-5: MDST-Net - amccnn (three seeds)              diff  +1.13  Holm mixed 0.025  Holm corrected 0.089  LOFO 1 of 5
+  SGRD-390 seed test                     SGRD-390 S-5-k1: MDST-Net - amccnn (three seeds)           diff  -1.84  Holm mixed 0.037  Holm corrected 0.109  LOFO 0 of 5

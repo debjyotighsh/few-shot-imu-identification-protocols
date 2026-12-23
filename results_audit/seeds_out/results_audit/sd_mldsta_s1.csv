@@ -1,0 +1,327 @@
+dataset,subject,model,condition,acc,episodes
+UCI HAR,30,mldsta_seed1_separate,B,0.99422,100
+UCI HAR,30,mldsta_seed1_separate,H-har-k1,0.98756,100
+UCI HAR,30,mldsta_seed1_separate,F-strat,0.684,100
+UCI HAR,30,mldsta_seed1_separate,H-gait-k1-strat,0.5186,100
+UCI HAR,17,mldsta_seed1_separate,B,0.97644,100
+UCI HAR,17,mldsta_seed1_separate,H-har-k1,0.96778,100
+UCI HAR,17,mldsta_seed1_separate,F-strat,0.6556,100
+UCI HAR,17,mldsta_seed1_separate,H-gait-k1-strat,0.4848,100
+UCI HAR,8,mldsta_seed1_separate,B,0.961,100
+UCI HAR,8,mldsta_seed1_separate,H-har-k1,0.939,100
+UCI HAR,8,mldsta_seed1_separate,F-strat,0.6592,100
+UCI HAR,8,mldsta_seed1_separate,H-gait-k1-strat,0.481,100
+UCI HAR,26,mldsta_seed1_separate,B,0.99967,100
+UCI HAR,26,mldsta_seed1_separate,H-har-k1,0.99511,100
+UCI HAR,26,mldsta_seed1_separate,F-strat,0.695,100
+UCI HAR,26,mldsta_seed1_separate,H-gait-k1-strat,0.5098,100
+UCI HAR,25,mldsta_seed1_separate,B,0.96878,100
+UCI HAR,25,mldsta_seed1_separate,H-har-k1,0.975,100
+UCI HAR,25,mldsta_seed1_separate,F-strat,0.6636,100
+UCI HAR,25,mldsta_seed1_separate,H-gait-k1-strat,0.5148,100
+UCI HAR,23,mldsta_seed1_separate,B,0.97889,100
+UCI HAR,23,mldsta_seed1_separate,H-har-k1,0.98011,100
+UCI HAR,23,mldsta_seed1_separate,F-strat,0.6772,100
+UCI HAR,23,mldsta_seed1_separate,H-gait-k1-strat,0.5002,100
+UCI HAR,30,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,17,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,8,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,26,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,25,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,23,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,6,mldsta_seed1_separate,B,0.95222,100
+UCI HAR,6,mldsta_seed1_separate,H-har-k1,0.94033,100
+UCI HAR,6,mldsta_seed1_separate,F-strat,0.7642,100
+UCI HAR,6,mldsta_seed1_separate,H-gait-k1-strat,0.6734,100
+UCI HAR,22,mldsta_seed1_separate,B,1.0,100
+UCI HAR,22,mldsta_seed1_separate,H-har-k1,0.99973,100
+UCI HAR,22,mldsta_seed1_separate,F-strat,0.765,100
+UCI HAR,22,mldsta_seed1_separate,H-gait-k1-strat,0.7056,100
+UCI HAR,27,mldsta_seed1_separate,B,0.99967,100
+UCI HAR,27,mldsta_seed1_separate,H-har-k1,0.99744,100
+UCI HAR,27,mldsta_seed1_separate,F-strat,0.757,100
+UCI HAR,27,mldsta_seed1_separate,H-gait-k1-strat,0.669,100
+UCI HAR,11,mldsta_seed1_separate,B,0.99622,100
+UCI HAR,11,mldsta_seed1_separate,H-har-k1,0.99722,100
+UCI HAR,11,mldsta_seed1_separate,F-strat,0.7762,100
+UCI HAR,11,mldsta_seed1_separate,H-gait-k1-strat,0.719,100
+UCI HAR,20,mldsta_seed1_separate,B,0.98111,100
+UCI HAR,20,mldsta_seed1_separate,H-har-k1,0.98356,100
+UCI HAR,20,mldsta_seed1_separate,F-strat,0.7542,100
+UCI HAR,20,mldsta_seed1_separate,H-gait-k1-strat,0.681,100
+UCI HAR,21,mldsta_seed1_separate,B,0.99322,100
+UCI HAR,21,mldsta_seed1_separate,H-har-k1,0.97644,100
+UCI HAR,21,mldsta_seed1_separate,F-strat,0.765,100
+UCI HAR,21,mldsta_seed1_separate,H-gait-k1-strat,0.7014,100
+UCI HAR,6,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,22,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,27,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,11,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,20,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,21,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,10,mldsta_seed1_separate,B,0.58333,100
+UCI HAR,10,mldsta_seed1_separate,H-har-k1,0.62733,100
+UCI HAR,10,mldsta_seed1_separate,F-strat,0.5422,100
+UCI HAR,10,mldsta_seed1_separate,H-gait-k1-strat,0.4294,100
+UCI HAR,7,mldsta_seed1_separate,B,0.94733,100
+UCI HAR,7,mldsta_seed1_separate,H-har-k1,0.93889,100
+UCI HAR,7,mldsta_seed1_separate,F-strat,0.5432,100
+UCI HAR,7,mldsta_seed1_separate,H-gait-k1-strat,0.4594,100
+UCI HAR,19,mldsta_seed1_separate,B,0.995,100
+UCI HAR,19,mldsta_seed1_separate,H-har-k1,0.99283,100
+UCI HAR,19,mldsta_seed1_separate,F-strat,0.5562,100
+UCI HAR,19,mldsta_seed1_separate,H-gait-k1-strat,0.4452,100
+UCI HAR,4,mldsta_seed1_separate,B,0.94922,100
+UCI HAR,4,mldsta_seed1_separate,H-har-k1,0.95022,100
+UCI HAR,4,mldsta_seed1_separate,F-strat,0.5522,100
+UCI HAR,4,mldsta_seed1_separate,H-gait-k1-strat,0.4562,100
+UCI HAR,1,mldsta_seed1_separate,B,1.0,100
+UCI HAR,1,mldsta_seed1_separate,H-har-k1,1.0,100
+UCI HAR,1,mldsta_seed1_separate,F-strat,0.5584,100
+UCI HAR,1,mldsta_seed1_separate,H-gait-k1-strat,0.4256,100
+UCI HAR,16,mldsta_seed1_separate,B,0.75622,100
+UCI HAR,16,mldsta_seed1_separate,H-har-k1,0.76744,100
+UCI HAR,16,mldsta_seed1_separate,F-strat,0.5294,100
+UCI HAR,16,mldsta_seed1_separate,H-gait-k1-strat,0.4346,100
+UCI HAR,10,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,7,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,19,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,4,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,1,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,16,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,18,mldsta_seed1_separate,B,1.0,100
+UCI HAR,18,mldsta_seed1_separate,H-har-k1,1.0,100
+UCI HAR,18,mldsta_seed1_separate,F-strat,0.401,100
+UCI HAR,18,mldsta_seed1_separate,H-gait-k1-strat,0.3492,100
+UCI HAR,24,mldsta_seed1_separate,B,1.0,100
+UCI HAR,24,mldsta_seed1_separate,H-har-k1,1.0,100
+UCI HAR,24,mldsta_seed1_separate,F-strat,0.4264,100
+UCI HAR,24,mldsta_seed1_separate,H-gait-k1-strat,0.379,100
+UCI HAR,13,mldsta_seed1_separate,B,1.0,100
+UCI HAR,13,mldsta_seed1_separate,H-har-k1,1.0,100
+UCI HAR,13,mldsta_seed1_separate,F-strat,0.39,100
+UCI HAR,13,mldsta_seed1_separate,H-gait-k1-strat,0.3964,100
+UCI HAR,12,mldsta_seed1_separate,B,0.99644,100
+UCI HAR,12,mldsta_seed1_separate,H-har-k1,0.98967,100
+UCI HAR,12,mldsta_seed1_separate,F-strat,0.3754,100
+UCI HAR,12,mldsta_seed1_separate,H-gait-k1-strat,0.3574,100
+UCI HAR,15,mldsta_seed1_separate,B,0.97511,100
+UCI HAR,15,mldsta_seed1_separate,H-har-k1,0.97144,100
+UCI HAR,15,mldsta_seed1_separate,F-strat,0.3906,100
+UCI HAR,15,mldsta_seed1_separate,H-gait-k1-strat,0.328,100
+UCI HAR,29,mldsta_seed1_separate,B,1.0,100
+UCI HAR,29,mldsta_seed1_separate,H-har-k1,0.99689,100
+UCI HAR,29,mldsta_seed1_separate,F-strat,0.4268,100
+UCI HAR,29,mldsta_seed1_separate,H-gait-k1-strat,0.3522,100
+UCI HAR,18,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,24,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,13,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,12,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,15,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,29,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,3,mldsta_seed1_separate,B,0.993,100
+UCI HAR,3,mldsta_seed1_separate,H-har-k1,0.98922,100
+UCI HAR,3,mldsta_seed1_separate,F-strat,0.698,100
+UCI HAR,3,mldsta_seed1_separate,H-gait-k1-strat,0.465,100
+UCI HAR,5,mldsta_seed1_separate,B,0.916,100
+UCI HAR,5,mldsta_seed1_separate,H-har-k1,0.90433,100
+UCI HAR,5,mldsta_seed1_separate,F-strat,0.6754,100
+UCI HAR,5,mldsta_seed1_separate,H-gait-k1-strat,0.4856,100
+UCI HAR,28,mldsta_seed1_separate,B,0.93433,100
+UCI HAR,28,mldsta_seed1_separate,H-har-k1,0.90467,100
+UCI HAR,28,mldsta_seed1_separate,F-strat,0.69,100
+UCI HAR,28,mldsta_seed1_separate,H-gait-k1-strat,0.4982,100
+UCI HAR,2,mldsta_seed1_separate,B,0.93533,100
+UCI HAR,2,mldsta_seed1_separate,H-har-k1,0.93778,100
+UCI HAR,2,mldsta_seed1_separate,F-strat,0.6614,100
+UCI HAR,2,mldsta_seed1_separate,H-gait-k1-strat,0.4736,100
+UCI HAR,14,mldsta_seed1_separate,B,0.99078,100
+UCI HAR,14,mldsta_seed1_separate,H-har-k1,0.98333,100
+UCI HAR,14,mldsta_seed1_separate,F-strat,0.71,100
+UCI HAR,14,mldsta_seed1_separate,H-gait-k1-strat,0.511,100
+UCI HAR,9,mldsta_seed1_separate,B,0.84133,100
+UCI HAR,9,mldsta_seed1_separate,H-har-k1,0.83744,100
+UCI HAR,9,mldsta_seed1_separate,F-strat,0.6756,100
+UCI HAR,9,mldsta_seed1_separate,H-gait-k1-strat,0.491,100
+UCI HAR,3,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,5,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,28,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,2,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,14,mldsta_seed1_separate,_done,0.0,1
+UCI HAR,9,mldsta_seed1_separate,_done,0.0,1
+WISDM,28,mldsta_seed1_separate,B,0.98667,100
+WISDM,28,mldsta_seed1_separate,H-har-k1,0.94978,100
+WISDM,28,mldsta_seed1_separate,F-strat,0.7542,100
+WISDM,28,mldsta_seed1_separate,H-gait-k1-strat,0.4744,100
+WISDM,19,mldsta_seed1_separate,B,0.93578,100
+WISDM,19,mldsta_seed1_separate,H-har-k1,0.82689,100
+WISDM,19,mldsta_seed1_separate,F-strat,0.7408,100
+WISDM,19,mldsta_seed1_separate,H-gait-k1-strat,0.4462,100
+WISDM,27,mldsta_seed1_separate,B,0.74917,100
+WISDM,27,mldsta_seed1_separate,H-har-k1,0.638,100
+WISDM,27,mldsta_seed1_separate,F-strat,0.7156,100
+WISDM,27,mldsta_seed1_separate,H-gait-k1-strat,0.4626,100
+WISDM,6,mldsta_seed1_separate,B,0.98633,100
+WISDM,6,mldsta_seed1_separate,H-har-k1,0.96733,100
+WISDM,6,mldsta_seed1_separate,F-strat,0.7262,100
+WISDM,6,mldsta_seed1_separate,H-gait-k1-strat,0.4722,100
+WISDM,5,mldsta_seed1_separate,B,0.98883,100
+WISDM,5,mldsta_seed1_separate,H-har-k1,0.95933,100
+WISDM,5,mldsta_seed1_separate,F-strat,0.743,100
+WISDM,5,mldsta_seed1_separate,H-gait-k1-strat,0.483,100
+WISDM,24,mldsta_seed1_separate,B,0.67867,100
+WISDM,24,mldsta_seed1_separate,H-har-k1,0.59,100
+WISDM,24,mldsta_seed1_separate,F-strat,0.7454,100
+WISDM,24,mldsta_seed1_separate,H-gait-k1-strat,0.4666,100
+WISDM,36,mldsta_seed1_separate,B,0.9345,100
+WISDM,36,mldsta_seed1_separate,H-har-k1,0.90983,100
+WISDM,36,mldsta_seed1_separate,F-strat,0.7622,100
+WISDM,36,mldsta_seed1_separate,H-gait-k1-strat,0.476,100
+WISDM,8,mldsta_seed1_separate,B,0.96467,100
+WISDM,8,mldsta_seed1_separate,H-har-k1,0.95653,100
+WISDM,8,mldsta_seed1_separate,F-strat,0.732,100
+WISDM,8,mldsta_seed1_separate,H-gait-k1-strat,0.4646,100
+WISDM,28,mldsta_seed1_separate,_done,0.0,1
+WISDM,19,mldsta_seed1_separate,_done,0.0,1
+WISDM,27,mldsta_seed1_separate,_done,0.0,1
+WISDM,6,mldsta_seed1_separate,_done,0.0,1
+WISDM,5,mldsta_seed1_separate,_done,0.0,1
+WISDM,24,mldsta_seed1_separate,_done,0.0,1
+WISDM,36,mldsta_seed1_separate,_done,0.0,1
+WISDM,8,mldsta_seed1_separate,_done,0.0,1
+WISDM,26,mldsta_seed1_separate,B,0.71033,100
+WISDM,26,mldsta_seed1_separate,H-har-k1,0.658,100
+WISDM,26,mldsta_seed1_separate,F-strat,0.7654,100
+WISDM,26,mldsta_seed1_separate,H-gait-k1-strat,0.5118,100
+WISDM,33,mldsta_seed1_separate,B,0.94717,100
+WISDM,33,mldsta_seed1_separate,H-har-k1,0.927,100
+WISDM,33,mldsta_seed1_separate,F-strat,0.7486,100
+WISDM,33,mldsta_seed1_separate,H-gait-k1-strat,0.4916,100
+WISDM,11,mldsta_seed1_separate,B,0.72578,100
+WISDM,11,mldsta_seed1_separate,H-har-k1,0.68956,100
+WISDM,11,mldsta_seed1_separate,F-strat,0.7784,100
+WISDM,11,mldsta_seed1_separate,H-gait-k1-strat,0.4962,100
+WISDM,23,mldsta_seed1_separate,B,0.994,100
+WISDM,23,mldsta_seed1_separate,H-har-k1,0.98356,100
+WISDM,23,mldsta_seed1_separate,F-strat,0.7624,100
+WISDM,23,mldsta_seed1_separate,H-gait-k1-strat,0.4922,100
+WISDM,21,mldsta_seed1_separate,B,0.87,100
+WISDM,21,mldsta_seed1_separate,H-har-k1,0.85987,100
+WISDM,21,mldsta_seed1_separate,F-strat,0.7644,100
+WISDM,21,mldsta_seed1_separate,H-gait-k1-strat,0.4868,100
+WISDM,34,mldsta_seed1_separate,B,0.86867,100
+WISDM,34,mldsta_seed1_separate,H-har-k1,0.82017,100
+WISDM,34,mldsta_seed1_separate,F-strat,0.7406,100
+WISDM,34,mldsta_seed1_separate,H-gait-k1-strat,0.4826,100
+WISDM,17,mldsta_seed1_separate,B,0.81033,100
+WISDM,17,mldsta_seed1_separate,H-har-k1,0.63917,100
+WISDM,17,mldsta_seed1_separate,F-strat,0.76,100
+WISDM,17,mldsta_seed1_separate,H-gait-k1-strat,0.5098,100
+WISDM,26,mldsta_seed1_separate,_done,0.0,1
+WISDM,33,mldsta_seed1_separate,_done,0.0,1
+WISDM,11,mldsta_seed1_separate,_done,0.0,1
+WISDM,23,mldsta_seed1_separate,_done,0.0,1
+WISDM,21,mldsta_seed1_separate,_done,0.0,1
+WISDM,34,mldsta_seed1_separate,_done,0.0,1
+WISDM,17,mldsta_seed1_separate,_done,0.0,1
+WISDM,7,mldsta_seed1_separate,B,0.97822,100
+WISDM,7,mldsta_seed1_separate,H-har-k1,0.976,100
+WISDM,7,mldsta_seed1_separate,F-strat,0.7728,100
+WISDM,7,mldsta_seed1_separate,H-gait-k1-strat,0.5088,100
+WISDM,25,mldsta_seed1_separate,B,0.97233,100
+WISDM,25,mldsta_seed1_separate,H-har-k1,0.94933,100
+WISDM,25,mldsta_seed1_separate,F-strat,0.7594,100
+WISDM,25,mldsta_seed1_separate,H-gait-k1-strat,0.518,100
+WISDM,30,mldsta_seed1_separate,B,0.67467,100
+WISDM,30,mldsta_seed1_separate,H-har-k1,0.62567,100
+WISDM,30,mldsta_seed1_separate,F-strat,0.7732,100
+WISDM,30,mldsta_seed1_separate,H-gait-k1-strat,0.5284,100
+WISDM,29,mldsta_seed1_separate,B,0.92533,100
+WISDM,29,mldsta_seed1_separate,H-har-k1,0.91483,100
+WISDM,29,mldsta_seed1_separate,F-strat,0.7698,100
+WISDM,29,mldsta_seed1_separate,H-gait-k1-strat,0.5144,100
+WISDM,10,mldsta_seed1_separate,B,0.99033,100
+WISDM,10,mldsta_seed1_separate,H-har-k1,0.98533,100
+WISDM,10,mldsta_seed1_separate,F-strat,0.761,100
+WISDM,10,mldsta_seed1_separate,H-gait-k1-strat,0.5036,100
+WISDM,31,mldsta_seed1_separate,B,0.86917,100
+WISDM,31,mldsta_seed1_separate,H-har-k1,0.85867,100
+WISDM,31,mldsta_seed1_separate,F-strat,0.7572,100
+WISDM,31,mldsta_seed1_separate,H-gait-k1-strat,0.497,100
+WISDM,20,mldsta_seed1_separate,B,0.971,100
+WISDM,20,mldsta_seed1_separate,H-har-k1,0.95722,100
+WISDM,20,mldsta_seed1_separate,F-strat,0.7522,100
+WISDM,20,mldsta_seed1_separate,H-gait-k1-strat,0.479,100
+WISDM,7,mldsta_seed1_separate,_done,0.0,1
+WISDM,25,mldsta_seed1_separate,_done,0.0,1
+WISDM,30,mldsta_seed1_separate,_done,0.0,1
+WISDM,29,mldsta_seed1_separate,_done,0.0,1
+WISDM,10,mldsta_seed1_separate,_done,0.0,1
+WISDM,31,mldsta_seed1_separate,_done,0.0,1
+WISDM,20,mldsta_seed1_separate,_done,0.0,1
+WISDM,4,mldsta_seed1_separate,F-strat,0.8258,100
+WISDM,4,mldsta_seed1_separate,H-gait-k1-strat,0.5238,100
+WISDM,1,mldsta_seed1_separate,B,0.76133,100
+WISDM,1,mldsta_seed1_separate,H-har-k1,0.61133,100
+WISDM,1,mldsta_seed1_separate,F-strat,0.8296,100
+WISDM,1,mldsta_seed1_separate,H-gait-k1-strat,0.5376,100
+WISDM,16,mldsta_seed1_separate,B,1.0,100
+WISDM,16,mldsta_seed1_separate,H-har-k1,1.0,100
+WISDM,16,mldsta_seed1_separate,F-strat,0.844,100
+WISDM,16,mldsta_seed1_separate,H-gait-k1-strat,0.556,100
+WISDM,18,mldsta_seed1_separate,B,0.97967,100
+WISDM,18,mldsta_seed1_separate,H-har-k1,0.988,100
+WISDM,18,mldsta_seed1_separate,F-strat,0.8354,100
+WISDM,18,mldsta_seed1_separate,H-gait-k1-strat,0.5308,100
+WISDM,32,mldsta_seed1_separate,B,0.99467,100
+WISDM,32,mldsta_seed1_separate,H-har-k1,0.97683,100
+WISDM,32,mldsta_seed1_separate,F-strat,0.8288,100
+WISDM,32,mldsta_seed1_separate,H-gait-k1-strat,0.5282,100
+WISDM,13,mldsta_seed1_separate,B,1.0,100
+WISDM,13,mldsta_seed1_separate,H-har-k1,1.0,100
+WISDM,13,mldsta_seed1_separate,F-strat,0.8492,100
+WISDM,13,mldsta_seed1_separate,H-gait-k1-strat,0.5154,100
+WISDM,22,mldsta_seed1_separate,B,0.96683,100
+WISDM,22,mldsta_seed1_separate,H-har-k1,0.89983,100
+WISDM,22,mldsta_seed1_separate,F-strat,0.8516,100
+WISDM,22,mldsta_seed1_separate,H-gait-k1-strat,0.531,100
+WISDM,4,mldsta_seed1_separate,_done,0.0,1
+WISDM,1,mldsta_seed1_separate,_done,0.0,1
+WISDM,16,mldsta_seed1_separate,_done,0.0,1
+WISDM,18,mldsta_seed1_separate,_done,0.0,1
+WISDM,32,mldsta_seed1_separate,_done,0.0,1
+WISDM,13,mldsta_seed1_separate,_done,0.0,1
+WISDM,22,mldsta_seed1_separate,_done,0.0,1
+WISDM,12,mldsta_seed1_separate,B,0.75711,100
+WISDM,12,mldsta_seed1_separate,H-har-k1,0.70844,100
+WISDM,12,mldsta_seed1_separate,F-strat,0.7104,100
+WISDM,12,mldsta_seed1_separate,H-gait-k1-strat,0.4638,100
+WISDM,15,mldsta_seed1_separate,B,0.99867,100
+WISDM,15,mldsta_seed1_separate,H-har-k1,0.82233,100
+WISDM,15,mldsta_seed1_separate,F-strat,0.7282,100
+WISDM,15,mldsta_seed1_separate,H-gait-k1-strat,0.4858,100
+WISDM,35,mldsta_seed1_separate,B,0.99,100
+WISDM,35,mldsta_seed1_separate,H-har-k1,0.91567,100
+WISDM,35,mldsta_seed1_separate,F-strat,0.731,100
+WISDM,35,mldsta_seed1_separate,H-gait-k1-strat,0.4998,100
+WISDM,3,mldsta_seed1_separate,B,0.85253,100
+WISDM,3,mldsta_seed1_separate,H-har-k1,0.7296,100
+WISDM,3,mldsta_seed1_separate,F-strat,0.692,100
+WISDM,3,mldsta_seed1_separate,H-gait-k1-strat,0.4662,100
+WISDM,2,mldsta_seed1_separate,B,0.90533,100
+WISDM,2,mldsta_seed1_separate,H-har-k1,0.89067,100
+WISDM,2,mldsta_seed1_separate,F-strat,0.692,100
+WISDM,2,mldsta_seed1_separate,H-gait-k1-strat,0.4704,100
+WISDM,14,mldsta_seed1_separate,B,0.8035,100
+WISDM,14,mldsta_seed1_separate,H-har-k1,0.736,100
+WISDM,14,mldsta_seed1_separate,F-strat,0.7014,100
+WISDM,14,mldsta_seed1_separate,H-gait-k1-strat,0.4802,100
+WISDM,9,mldsta_seed1_separate,F-strat,0.703,100
+WISDM,9,mldsta_seed1_separate,H-gait-k1-strat,0.476,100
+WISDM,12,mldsta_seed1_separate,_done,0.0,1
+WISDM,15,mldsta_seed1_separate,_done,0.0,1
+WISDM,35,mldsta_seed1_separate,_done,0.0,1
+WISDM,3,mldsta_seed1_separate,_done,0.0,1
+WISDM,2,mldsta_seed1_separate,_done,0.0,1
+WISDM,14,mldsta_seed1_separate,_done,0.0,1
+WISDM,9,mldsta_seed1_separate,_done,0.0,1

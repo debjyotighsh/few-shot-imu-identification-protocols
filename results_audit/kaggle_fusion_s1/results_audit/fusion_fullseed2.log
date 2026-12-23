@@ -1,0 +1,391 @@
+torch 2.11.0+cu130, CUDA 13.0, numpy 2.1.3, scipy 1.16.3, scikit-learn 1.6.1, python 3.13.16 | GPUs: ['Tesla T4', 'Tesla T4']
+/kaggle/working/mldsta/higher/optim.py:965: SyntaxWarning: "is" with 'int' literal. Did you mean "=="?
+  replacement = v[0] if len(v) is 1 else v[group_idx]
+GPU: Tesla T4  |  14.6 GB VRAM  |  compute 7.5
+Dataset(UCI HAR: N=10299, C=9, T=128, subjects=30, activities=6)
+Parsing UCI HAR pre-windowed signals: UCI HAR Dataset
+  epoch 1: act loss 2.8091 grad 1.254 | gait loss 2.3862 grad 3.716 | val 0.9939 0.7313
+  epoch 2: act loss 2.5005 grad 1.043 | gait loss 1.8509 grad 3.188 | val 0.9928 0.8000
+  epoch 3: act loss 2.4657 grad 0.798 | gait loss 1.6837 grad 3.776 | val 0.9828 0.7588
+  epoch 4: act loss 2.4370 grad 1.166 | gait loss 1.5770 grad 3.802 | val 0.9850 0.8175
+  epoch 5: act loss 2.3508 grad 1.379 | gait loss 1.5207 grad 3.556 | val 0.9817 0.8000
+  epoch 6: act loss 2.2979 grad 1.669 | gait loss 1.5303 grad 4.422 | val 0.9728 0.8288
+  epoch 7: act loss 2.1949 grad 1.888 | gait loss 1.5289 grad 4.485 | val 0.9656 0.8038
+  epoch 8: act loss 2.1305 grad 1.909 | gait loss 1.4679 grad 3.838 | val 0.9689 0.8138
+  epoch 9: act loss 2.0786 grad 2.320 | gait loss 1.4814 grad 4.429 | val 0.9800 0.7850
+  epoch 10: act loss 2.0437 grad 2.207 | gait loss 1.4445 grad 4.239 | val 0.9644 0.8588
+  epoch 11: act loss 2.0027 grad 2.363 | gait loss 1.4385 grad 4.181 | val 0.9583 0.8763
+  epoch 12: act loss 1.9769 grad 2.459 | gait loss 1.4767 grad 4.568 | val 0.9467 0.8375
+  epoch 13: act loss 1.9331 grad 2.543 | gait loss 1.4078 grad 4.610 | val 0.9461 0.8463
+  epoch 14: act loss 1.9270 grad 2.711 | gait loss 1.3883 grad 3.790 | val 0.9650 0.8600
+  epoch 15: act loss 1.8744 grad 2.491 | gait loss 1.3603 grad 4.127 | val 0.9783 0.8538
+  epoch 16: act loss 1.8593 grad 2.217 | gait loss 1.4656 grad 5.808 | val 0.9667 0.8575
+  trained in 7.1 min
+  s30 mldsta_fullseed B           0.9983  7.2 min
+  s30 mldsta_fullseed F           0.6146  7.5 min
+  s17 mldsta_fullseed B           0.9878  7.5 min
+  s17 mldsta_fullseed F           0.5794  7.9 min
+  s8  mldsta_fullseed B           0.9585  7.9 min
+  s8  mldsta_fullseed F           0.5668  8.2 min
+  s26 mldsta_fullseed B           0.9994  8.2 min
+  s26 mldsta_fullseed F           0.6242  8.6 min
+  s25 mldsta_fullseed B           0.9786  8.6 min
+  s25 mldsta_fullseed F           0.6014  8.9 min
+  s23 mldsta_fullseed B           0.9931  8.9 min
+  s23 mldsta_fullseed F           0.5942  9.3 min
+  s30 mldsta_fullseed _done       0.0000  9.3 min
+  s17 mldsta_fullseed _done       0.0000  9.3 min
+  s8  mldsta_fullseed _done       0.0000  9.3 min
+  s26 mldsta_fullseed _done       0.0000  9.3 min
+  s25 mldsta_fullseed _done       0.0000  9.3 min
+  s23 mldsta_fullseed _done       0.0000  9.3 min
+UCI HAR fold 1 mldsta done, 9.3 min
+  epoch 1: act loss 2.8991 grad 1.453 | gait loss 2.1297 grad 3.527 | val 0.9594 0.8575
+  epoch 2: act loss 2.5118 grad 1.032 | gait loss 1.6862 grad 3.352 | val 0.9589 0.8738
+  epoch 3: act loss 2.4530 grad 1.136 | gait loss 1.5552 grad 3.844 | val 0.9606 0.8725
+  epoch 4: act loss 2.4004 grad 1.073 | gait loss 1.4735 grad 3.745 | val 0.9583 0.8600
+  epoch 5: act loss 2.3718 grad 1.234 | gait loss 1.4710 grad 3.966 | val 0.9672 0.9188
+  epoch 6: act loss 2.3104 grad 1.264 | gait loss 1.4652 grad 4.809 | val 0.9628 0.8838
+  epoch 7: act loss 2.2452 grad 1.560 | gait loss 1.4405 grad 5.140 | val 0.9539 0.9025
+  epoch 8: act loss 2.1633 grad 1.667 | gait loss 1.3994 grad 4.766 | val 0.9494 0.8750
+  epoch 9: act loss 2.0800 grad 1.723 | gait loss 1.3037 grad 3.598 | val 0.9667 0.8938
+  epoch 10: act loss 2.0556 grad 2.093 | gait loss 1.3065 grad 4.049 | val 0.9550 0.8988
+  epoch 11: act loss 2.0090 grad 2.195 | gait loss 1.3083 grad 4.215 | val 0.9506 0.9113
+  epoch 12: act loss 1.9702 grad 2.164 | gait loss 1.2528 grad 3.988 | val 0.9267 0.8938
+  epoch 13: act loss 1.9423 grad 2.336 | gait loss 1.3379 grad 5.563 | val 0.9094 0.8900
+  epoch 14: act loss 1.9058 grad 2.340 | gait loss 1.3778 grad 5.818 | val 0.9433 0.9175
+  epoch 15: act loss 1.8499 grad 2.425 | gait loss 1.3015 grad 4.546 | val 0.9450 0.9013
+  epoch 16: act loss 1.8780 grad 2.367 | gait loss 1.2161 grad 3.525 | val 0.9261 0.9350
+  epoch 17: act loss 1.8540 grad 2.365 | gait loss 1.1427 grad 2.830 | val 0.9411 0.9350
+  epoch 18: act loss 1.8112 grad 2.637 | gait loss 1.1351 grad 2.760 | val 0.9511 0.9288
+  epoch 19: act loss 1.7796 grad 2.058 | gait loss 1.1329 grad 2.989 | val 0.9550 0.8925
+  epoch 20: act loss 1.7434 grad 2.154 | gait loss 1.0950 grad 2.704 | val 0.9456 0.9000
+  trained in 8.5 min
+  s6  mldsta_fullseed B           0.9612  8.5 min
+  s6  mldsta_fullseed F           0.8590  8.8 min
+  s22 mldsta_fullseed B           0.9931  8.9 min
+  s22 mldsta_fullseed F           0.8530  9.2 min
+  s27 mldsta_fullseed B           0.9983  9.2 min
+  s27 mldsta_fullseed F           0.8428  9.5 min
+  s11 mldsta_fullseed B           1.0000  9.6 min
+  s11 mldsta_fullseed F           0.8550  9.9 min
+  s20 mldsta_fullseed B           0.8988  9.9 min
+  s20 mldsta_fullseed F           0.8506  10.2 min
+  s21 mldsta_fullseed B           0.9689  10.2 min
+  s21 mldsta_fullseed F           0.8646  10.5 min
+  s6  mldsta_fullseed _done       0.0000  10.5 min
+  s22 mldsta_fullseed _done       0.0000  10.5 min
+  s27 mldsta_fullseed _done       0.0000  10.5 min
+  s11 mldsta_fullseed _done       0.0000  10.5 min
+  s20 mldsta_fullseed _done       0.0000  10.5 min
+  s21 mldsta_fullseed _done       0.0000  10.5 min
+UCI HAR fold 2 mldsta done, 10.5 min
+  epoch 1: act loss 2.8604 grad 1.263 | gait loss 2.3810 grad 4.255 | val 0.9739 0.8863
+  epoch 2: act loss 2.5101 grad 1.084 | gait loss 1.8389 grad 3.493 | val 0.9722 0.9200
+  epoch 3: act loss 2.4724 grad 0.867 | gait loss 1.6483 grad 3.638 | val 0.9650 0.9025
+  epoch 4: act loss 2.4240 grad 1.082 | gait loss 1.5528 grad 3.675 | val 0.9744 0.9425
+  epoch 5: act loss 2.3484 grad 1.051 | gait loss 1.5842 grad 4.580 | val 0.9783 0.9313
+  epoch 6: act loss 2.2817 grad 1.504 | gait loss 1.5256 grad 4.435 | val 0.9783 0.9338
+  epoch 7: act loss 2.2192 grad 1.653 | gait loss 1.4645 grad 4.115 | val 0.9722 0.9650
+  epoch 8: act loss 2.1429 grad 1.708 | gait loss 1.4550 grad 4.357 | val 0.9789 0.9588
+  epoch 9: act loss 2.1174 grad 2.062 | gait loss 1.4552 grad 4.494 | val 0.9739 0.9375
+  epoch 10: act loss 2.0747 grad 1.983 | gait loss 1.4809 grad 5.435 | val 0.9544 0.9400
+  epoch 11: act loss 2.0396 grad 2.258 | gait loss 1.5449 grad 5.867 | val 0.9222 0.9388
+  epoch 12: act loss 1.9746 grad 2.165 | gait loss 1.4565 grad 4.696 | val 0.9400 0.9563
+  epoch 13: act loss 1.9706 grad 2.297 | gait loss 1.4105 grad 4.436 | val 0.9406 0.9313
+  epoch 14: act loss 1.9634 grad 2.420 | gait loss 1.3896 grad 3.972 | val 0.9500 0.9300
+  epoch 15: act loss 1.9267 grad 2.554 | gait loss 1.4296 grad 5.092 | val 0.9583 0.9338
+  epoch 16: act loss 1.8769 grad 2.331 | gait loss 1.4296 grad 5.848 | val 0.9556 0.9275
+  trained in 6.8 min
+  s10 mldsta_fullseed B           0.5289  6.8 min
+  s10 mldsta_fullseed F           0.6062  7.1 min
+  s7  mldsta_fullseed B           0.8659  7.1 min
+  s7  mldsta_fullseed F           0.6010  7.5 min
+  s19 mldsta_fullseed B           0.8885  7.5 min
+  s19 mldsta_fullseed F           0.6038  7.8 min
+  s4  mldsta_fullseed B           0.9663  7.8 min
+  s4  mldsta_fullseed F           0.6090  8.1 min
+  s1  mldsta_fullseed B           0.9851  8.2 min
+  s1  mldsta_fullseed F           0.6000  8.5 min
+  s16 mldsta_fullseed B           0.5818  8.5 min
+  s16 mldsta_fullseed F           0.5810  8.8 min
+  s10 mldsta_fullseed _done       0.0000  8.8 min
+  s7  mldsta_fullseed _done       0.0000  8.8 min
+  s19 mldsta_fullseed _done       0.0000  8.8 min
+  s4  mldsta_fullseed _done       0.0000  8.8 min
+  s1  mldsta_fullseed _done       0.0000  8.8 min
+  s16 mldsta_fullseed _done       0.0000  8.8 min
+UCI HAR fold 3 mldsta done, 8.8 min
+  epoch 1: act loss 2.8291 grad 1.233 | gait loss 2.2012 grad 3.589 | val 0.8983 0.8725
+  epoch 2: act loss 2.5659 grad 0.723 | gait loss 1.6861 grad 3.200 | val 0.9150 0.8675
+  epoch 3: act loss 2.4816 grad 0.935 | gait loss 1.5463 grad 3.382 | val 0.9072 0.9088
+  epoch 4: act loss 2.4174 grad 0.970 | gait loss 1.4623 grad 3.373 | val 0.9133 0.9075
+  epoch 5: act loss 2.3734 grad 1.050 | gait loss 1.4581 grad 3.827 | val 0.9022 0.9150
+  epoch 6: act loss 2.3296 grad 1.162 | gait loss 1.4950 grad 4.646 | val 0.9083 0.9188
+  epoch 7: act loss 2.2999 grad 1.633 | gait loss 1.3624 grad 3.021 | val 0.9150 0.9413
+  epoch 8: act loss 2.2422 grad 1.518 | gait loss 1.3473 grad 3.578 | val 0.9022 0.9225
+  epoch 9: act loss 2.1838 grad 1.710 | gait loss 1.3865 grad 4.376 | val 0.9028 0.9200
+  epoch 10: act loss 2.1180 grad 1.720 | gait loss 1.5684 grad 6.037 | val 0.8944 0.9350
+  epoch 11: act loss 2.0809 grad 1.987 | gait loss 1.4784 grad 5.024 | val 0.9156 0.9413
+  epoch 12: act loss 2.0212 grad 1.856 | gait loss 1.4433 grad 4.656 | val 0.8967 0.9538
+  epoch 13: act loss 1.9976 grad 2.077 | gait loss 1.2869 grad 2.386 | val 0.8733 0.9525
+  epoch 14: act loss 1.9826 grad 2.120 | gait loss 1.3903 grad 5.513 | val 0.8644 0.9200
+  epoch 15: act loss 1.9085 grad 2.109 | gait loss 1.3734 grad 4.672 | val 0.8689 0.9338
+  epoch 16: act loss 1.9811 grad 1.864 | gait loss 1.2953 grad 3.064 | val 0.8928 0.9450
+  trained in 6.8 min
+  s18 mldsta_fullseed B           0.9886  6.8 min
+  s18 mldsta_fullseed F           0.4306  7.1 min
+  s24 mldsta_fullseed B           0.9984  7.1 min
+  s24 mldsta_fullseed F           0.4486  7.4 min
+  s13 mldsta_fullseed B           0.9793  7.5 min
+  s13 mldsta_fullseed F           0.4192  7.8 min
+  s12 mldsta_fullseed B           0.9717  7.8 min
+  s12 mldsta_fullseed F           0.4072  8.1 min
+  s15 mldsta_fullseed B           0.9864  8.1 min
+  s15 mldsta_fullseed F           0.4192  8.4 min
+  s29 mldsta_fullseed B           0.9747  8.5 min
+  s29 mldsta_fullseed F           0.4390  8.8 min
+  s18 mldsta_fullseed _done       0.0000  8.8 min
+  s24 mldsta_fullseed _done       0.0000  8.8 min
+  s13 mldsta_fullseed _done       0.0000  8.8 min
+  s12 mldsta_fullseed _done       0.0000  8.8 min
+  s15 mldsta_fullseed _done       0.0000  8.8 min
+  s29 mldsta_fullseed _done       0.0000  8.8 min
+UCI HAR fold 4 mldsta done, 8.8 min
+  epoch 1: act loss 2.8467 grad 1.188 | gait loss 2.3221 grad 3.847 | val 0.9778 0.8575
+  epoch 2: act loss 2.5384 grad 0.976 | gait loss 1.8314 grad 3.324 | val 0.9906 0.8600
+  epoch 3: act loss 2.4341 grad 0.920 | gait loss 1.5970 grad 3.309 | val 0.9800 0.8525
+  epoch 4: act loss 2.4179 grad 0.966 | gait loss 1.4817 grad 3.282 | val 0.9867 0.8650
+  epoch 5: act loss 2.3841 grad 0.971 | gait loss 1.4901 grad 4.135 | val 0.9911 0.8675
+  epoch 6: act loss 2.3375 grad 1.113 | gait loss 1.4940 grad 4.814 | val 0.9750 0.8625
+  epoch 7: act loss 2.2667 grad 1.435 | gait loss 1.3981 grad 3.654 | val 0.9772 0.8788
+  epoch 8: act loss 2.1933 grad 1.535 | gait loss 1.4464 grad 4.430 | val 0.9817 0.8750
+  epoch 9: act loss 2.1454 grad 1.890 | gait loss 1.5003 grad 5.564 | val 0.9717 0.8988
+  epoch 10: act loss 2.0872 grad 2.066 | gait loss 1.4618 grad 5.517 | val 0.9689 0.8625
+  epoch 11: act loss 2.0167 grad 1.981 | gait loss 1.3741 grad 3.964 | val 0.9911 0.9063
+  epoch 12: act loss 1.9728 grad 2.187 | gait loss 1.5006 grad 6.467 | val 0.9722 0.8763
+  epoch 13: act loss 1.9319 grad 2.249 | gait loss 1.4598 grad 4.981 | val 0.9650 0.8563
+  epoch 14: act loss 1.9362 grad 2.131 | gait loss 1.3995 grad 5.451 | val 0.9328 0.8713
+  epoch 15: act loss 1.8884 grad 2.138 | gait loss 1.3340 grad 4.218 | val 0.9578 0.8750
+  epoch 16: act loss 1.8411 grad 2.002 | gait loss 1.3159 grad 4.164 | val 0.9572 0.8713
+  trained in 6.8 min
+  s3  mldsta_fullseed B           0.9563  6.8 min
+  s3  mldsta_fullseed F           0.7562  7.1 min
+  s5  mldsta_fullseed B           0.9074  7.1 min
+  s5  mldsta_fullseed F           0.7582  7.4 min
+  s28 mldsta_fullseed B           0.9159  7.5 min
+  s28 mldsta_fullseed F           0.7530  7.8 min
+  s2  mldsta_fullseed B           0.9576  7.8 min
+  s2  mldsta_fullseed F           0.7384  8.1 min
+  s14 mldsta_fullseed B           0.8751  8.2 min
+  s14 mldsta_fullseed F           0.7910  8.5 min
+  s9  mldsta_fullseed B           0.8748  8.5 min
+  s9  mldsta_fullseed F           0.7692  8.8 min
+  s3  mldsta_fullseed _done       0.0000  8.8 min
+  s5  mldsta_fullseed _done       0.0000  8.8 min
+  s28 mldsta_fullseed _done       0.0000  8.8 min
+  s2  mldsta_fullseed _done       0.0000  8.8 min
+  s14 mldsta_fullseed _done       0.0000  8.8 min
+  s9  mldsta_fullseed _done       0.0000  8.8 min
+UCI HAR fold 5 mldsta done, 8.8 min
+Dataset(WISDM: N=16890, C=4, T=128, subjects=36, activities=6)
+  epoch 1: act loss 2.8147 grad 1.047 | gait loss 2.2993 grad 4.735 | val 0.9339 0.8430
+  epoch 2: act loss 2.4607 grad 0.906 | gait loss 1.9572 grad 3.066 | val 0.9517 0.8630
+  epoch 3: act loss 2.3578 grad 1.189 | gait loss 1.7192 grad 3.495 | val 0.9228 0.8960
+  epoch 4: act loss 2.2962 grad 1.514 | gait loss 1.6228 grad 4.179 | val 0.9128 0.8850
+  epoch 5: act loss 2.2229 grad 1.745 | gait loss 1.6524 grad 4.572 | val 0.9061 0.9090
+  epoch 6: act loss 2.1476 grad 1.894 | gait loss 1.5674 grad 3.681 | val 0.9072 0.8900
+  epoch 7: act loss 2.0565 grad 1.920 | gait loss 1.5590 grad 3.933 | val 0.9100 0.8660
+  epoch 8: act loss 2.0064 grad 1.995 | gait loss 1.5129 grad 4.321 | val 0.9133 0.8910
+  epoch 9: act loss 1.9314 grad 2.032 | gait loss 1.5773 grad 5.092 | val 0.9106 0.8980
+  epoch 10: act loss 1.9201 grad 1.917 | gait loss 1.7461 grad 6.606 | val 0.8878 0.9090
+  epoch 11: act loss 1.8612 grad 2.079 | gait loss 1.7935 grad 7.212 | val 0.9139 0.8960
+  epoch 12: act loss 1.8591 grad 2.420 | gait loss 1.6852 grad 6.375 | val 0.8789 0.9130
+  epoch 13: act loss 1.7946 grad 2.157 | gait loss 1.6440 grad 5.200 | val 0.8733 0.8880
+  epoch 14: act loss 1.7805 grad 2.194 | gait loss 1.6628 grad 6.776 | val 0.9006 0.8830
+  epoch 15: act loss 1.7813 grad 2.273 | gait loss 1.5365 grad 5.587 | val 0.8800 0.8930
+  epoch 16: act loss 1.7585 grad 2.510 | gait loss 1.5452 grad 5.998 | val 0.9211 0.9050
+  epoch 17: act loss 1.7751 grad 2.276 | gait loss 1.6729 grad 6.680 | val 0.8778 0.8950
+  epoch 18: act loss 1.7338 grad 2.297 | gait loss 1.5002 grad 5.059 | val 0.8961 0.8910
+  epoch 19: act loss 1.7600 grad 2.234 | gait loss 1.5000 grad 5.276 | val 0.9089 0.8950
+  trained in 8.2 min
+  s28 mldsta_fullseed B           0.9829  8.2 min
+  s28 mldsta_fullseed F           0.4854  8.5 min
+  s19 mldsta_fullseed B           0.9247  8.5 min
+  s19 mldsta_fullseed F           0.4828  8.8 min
+  s27 mldsta_fullseed B           0.7362  8.9 min
+  s27 mldsta_fullseed F           0.4316  9.2 min
+  s6  mldsta_fullseed B           0.9893  9.2 min
+  s6  mldsta_fullseed F           0.4570  9.5 min
+  s5  mldsta_fullseed B           0.9922  9.5 min
+  s5  mldsta_fullseed F           0.4766  9.8 min
+  s24 mldsta_fullseed B           0.7270  9.9 min
+  s24 mldsta_fullseed F           0.4944  10.2 min
+  s36 mldsta_fullseed B           0.9303  10.2 min
+  s36 mldsta_fullseed F           0.4782  10.5 min
+  s8  mldsta_fullseed B           0.9807  10.5 min
+  s8  mldsta_fullseed F           0.4458  10.9 min
+  s28 mldsta_fullseed _done       0.0000  10.9 min
+  s19 mldsta_fullseed _done       0.0000  10.9 min
+  s27 mldsta_fullseed _done       0.0000  10.9 min
+  s6  mldsta_fullseed _done       0.0000  10.9 min
+  s5  mldsta_fullseed _done       0.0000  10.9 min
+  s24 mldsta_fullseed _done       0.0000  10.9 min
+  s36 mldsta_fullseed _done       0.0000  10.9 min
+  s8  mldsta_fullseed _done       0.0000  10.9 min
+WISDM fold 1 mldsta done, 10.9 min
+  epoch 1: act loss 3.0605 grad 1.195 | gait loss 2.2331 grad 2.989 | val 0.9089 0.8020
+  epoch 2: act loss 2.5704 grad 0.909 | gait loss 1.7840 grad 3.339 | val 0.9117 0.8450
+  epoch 3: act loss 2.4669 grad 0.958 | gait loss 1.6255 grad 3.246 | val 0.9106 0.8200
+  epoch 4: act loss 2.4042 grad 0.982 | gait loss 1.5491 grad 3.459 | val 0.9050 0.8430
+  epoch 5: act loss 2.3361 grad 1.350 | gait loss 1.5319 grad 3.821 | val 0.9272 0.8000
+  epoch 6: act loss 2.2555 grad 1.599 | gait loss 1.5729 grad 4.411 | val 0.8822 0.7930
+  epoch 7: act loss 2.2094 grad 1.686 | gait loss 1.5167 grad 4.377 | val 0.8689 0.8170
+  epoch 8: act loss 2.1287 grad 1.863 | gait loss 1.6053 grad 5.118 | val 0.8850 0.8030
+  epoch 9: act loss 2.0988 grad 1.946 | gait loss 1.7116 grad 6.466 | val 0.8644 0.8230
+  epoch 10: act loss 2.0663 grad 2.050 | gait loss 1.6619 grad 6.684 | val 0.8844 0.7950
+  epoch 11: act loss 2.0358 grad 2.084 | gait loss 1.6560 grad 6.420 | val 0.8561 0.8030
+  epoch 12: act loss 1.9873 grad 2.197 | gait loss 1.7181 grad 6.528 | val 0.8517 0.8080
+  epoch 13: act loss 1.9458 grad 2.078 | gait loss 1.8120 grad 8.153 | val 0.8450 0.8440
+  epoch 14: act loss 1.9416 grad 2.268 | gait loss 1.7453 grad 7.299 | val 0.9133 0.8410
+  epoch 15: act loss 1.8985 grad 1.911 | gait loss 1.7105 grad 7.903 | val 0.8806 0.8120
+  epoch 16: act loss 1.8724 grad 2.071 | gait loss 1.6109 grad 6.552 | val 0.8539 0.8340
+  trained in 7.1 min
+  s26 mldsta_fullseed B           0.8818  7.1 min
+  s26 mldsta_fullseed F           0.5850  7.4 min
+  s33 mldsta_fullseed B           0.9625  7.5 min
+  s33 mldsta_fullseed F           0.5478  7.8 min
+  s11 mldsta_fullseed B           0.7578  7.8 min
+  s11 mldsta_fullseed F           0.5426  8.1 min
+  s23 mldsta_fullseed B           0.9760  8.1 min
+  s23 mldsta_fullseed F           0.5786  8.4 min
+  s21 mldsta_fullseed B           0.7237  8.5 min
+  s21 mldsta_fullseed F           0.5936  8.8 min
+  s34 mldsta_fullseed B           0.8275  8.8 min
+  s34 mldsta_fullseed F           0.5468  9.1 min
+  s17 mldsta_fullseed B           0.8262  9.1 min
+  s17 mldsta_fullseed F           0.5796  9.4 min
+  s26 mldsta_fullseed _done       0.0000  9.4 min
+  s33 mldsta_fullseed _done       0.0000  9.4 min
+  s11 mldsta_fullseed _done       0.0000  9.4 min
+  s23 mldsta_fullseed _done       0.0000  9.4 min
+  s21 mldsta_fullseed _done       0.0000  9.4 min
+  s34 mldsta_fullseed _done       0.0000  9.4 min
+  s17 mldsta_fullseed _done       0.0000  9.4 min
+WISDM fold 2 mldsta done, 9.4 min
+  epoch 1: act loss 2.8523 grad 1.225 | gait loss 2.1119 grad 3.613 | val 0.9017 0.8930
+  epoch 2: act loss 2.5486 grad 0.810 | gait loss 1.7233 grad 3.061 | val 0.8600 0.8940
+  epoch 3: act loss 2.4208 grad 1.057 | gait loss 1.5914 grad 3.133 | val 0.9006 0.8980
+  epoch 4: act loss 2.3368 grad 1.206 | gait loss 1.4889 grad 3.339 | val 0.9000 0.9110
+  epoch 5: act loss 2.2689 grad 1.269 | gait loss 1.5802 grad 4.896 | val 0.8789 0.8570
+  epoch 6: act loss 2.2079 grad 1.393 | gait loss 1.5855 grad 4.459 | val 0.8694 0.8880
+  epoch 7: act loss 2.1723 grad 1.719 | gait loss 1.4757 grad 4.556 | val 0.8900 0.8770
+  epoch 8: act loss 2.0940 grad 1.818 | gait loss 1.5800 grad 6.344 | val 0.8917 0.8480
+  epoch 9: act loss 2.0772 grad 2.040 | gait loss 1.8156 grad 7.448 | val 0.8450 0.8930
+  epoch 10: act loss 2.0105 grad 2.215 | gait loss 1.5844 grad 5.457 | val 0.8606 0.8670
+  epoch 11: act loss 1.9727 grad 1.958 | gait loss 1.5459 grad 5.758 | val 0.8617 0.8910
+  epoch 12: act loss 1.9201 grad 2.394 | gait loss 1.5777 grad 6.196 | val 0.8417 0.8770
+  epoch 13: act loss 1.9201 grad 2.137 | gait loss 1.5203 grad 5.201 | val 0.8567 0.8910
+  epoch 14: act loss 1.8920 grad 2.602 | gait loss 1.6285 grad 6.507 | val 0.8489 0.8630
+  epoch 15: act loss 1.8536 grad 2.378 | gait loss 1.6165 grad 6.905 | val 0.8439 0.8800
+  epoch 16: act loss 1.8373 grad 2.277 | gait loss 1.6553 grad 7.792 | val 0.8406 0.8970
+  trained in 7.1 min
+  s7  mldsta_fullseed B           0.9091  7.1 min
+  s7  mldsta_fullseed F           0.5138  7.4 min
+  s25 mldsta_fullseed B           0.9397  7.5 min
+  s25 mldsta_fullseed F           0.4672  7.8 min
+  s30 mldsta_fullseed B           0.6667  7.8 min
+  s30 mldsta_fullseed F           0.4868  8.1 min
+  s29 mldsta_fullseed B           0.9612  8.1 min
+  s29 mldsta_fullseed F           0.5086  8.4 min
+  s10 mldsta_fullseed B           0.9968  8.5 min
+  s10 mldsta_fullseed F           0.4832  8.8 min
+  s31 mldsta_fullseed B           0.9717  8.8 min
+  s31 mldsta_fullseed F           0.4834  9.1 min
+  s20 mldsta_fullseed B           0.9861  9.1 min
+  s20 mldsta_fullseed F           0.4658  9.4 min
+  s7  mldsta_fullseed _done       0.0000  9.4 min
+  s25 mldsta_fullseed _done       0.0000  9.4 min
+  s30 mldsta_fullseed _done       0.0000  9.4 min
+  s29 mldsta_fullseed _done       0.0000  9.4 min
+  s10 mldsta_fullseed _done       0.0000  9.4 min
+  s31 mldsta_fullseed _done       0.0000  9.4 min
+  s20 mldsta_fullseed _done       0.0000  9.4 min
+WISDM fold 3 mldsta done, 9.4 min
+  epoch 1: act loss 2.7960 grad 0.918 | gait loss 2.3264 grad 3.585 | val 0.8406 0.8350
+  epoch 2: act loss 2.4462 grad 0.857 | gait loss 1.9842 grad 3.767 | val 0.8417 0.8780
+  epoch 3: act loss 2.3454 grad 1.149 | gait loss 1.7652 grad 3.527 | val 0.8539 0.9020
+  epoch 4: act loss 2.2714 grad 1.476 | gait loss 1.6623 grad 4.364 | val 0.8356 0.8950
+  epoch 5: act loss 2.1859 grad 1.681 | gait loss 1.6393 grad 4.553 | val 0.7944 0.9000
+  epoch 6: act loss 2.1009 grad 1.905 | gait loss 1.6782 grad 4.858 | val 0.8044 0.9140
+  epoch 7: act loss 2.0238 grad 1.926 | gait loss 1.6046 grad 4.793 | val 0.7883 0.8980
+  epoch 8: act loss 2.0006 grad 2.054 | gait loss 1.7417 grad 6.387 | val 0.7439 0.9140
+  epoch 9: act loss 1.9148 grad 1.991 | gait loss 1.7119 grad 6.107 | val 0.7878 0.9010
+  epoch 10: act loss 1.8987 grad 2.083 | gait loss 1.5923 grad 5.527 | val 0.7794 0.8970
+  epoch 11: act loss 1.8648 grad 2.134 | gait loss 1.7676 grad 7.384 | val 0.7889 0.9040
+  epoch 12: act loss 1.8392 grad 2.220 | gait loss 1.7398 grad 7.006 | val 0.7906 0.9110
+  epoch 13: act loss 1.8342 grad 2.413 | gait loss 1.9451 grad 8.205 | val 0.7700 0.9080
+  epoch 14: act loss 1.8191 grad 2.221 | gait loss 1.8915 grad 8.416 | val 0.7544 0.9060
+  epoch 15: act loss 1.7951 grad 2.384 | gait loss 1.7723 grad 8.417 | val 0.7639 0.8960
+  epoch 16: act loss 1.7751 grad 2.734 | gait loss 1.7996 grad 8.246 | val 0.7606 0.8930
+  trained in 7.0 min
+  s4  mldsta_fullseed F           0.5482  7.3 min
+  s1  mldsta_fullseed B           0.7492  7.4 min
+  s1  mldsta_fullseed F           0.5482  7.7 min
+  s16 mldsta_fullseed B           1.0000  7.7 min
+  s16 mldsta_fullseed F           0.5914  8.0 min
+  s18 mldsta_fullseed B           0.9723  8.0 min
+  s18 mldsta_fullseed F           0.5586  8.4 min
+  s32 mldsta_fullseed B           0.9988  8.4 min
+  s32 mldsta_fullseed F           0.5590  8.7 min
+  s13 mldsta_fullseed B           0.9907  8.7 min
+  s13 mldsta_fullseed F           0.5702  9.1 min
+  s22 mldsta_fullseed B           0.9720  9.1 min
+  s22 mldsta_fullseed F           0.5438  9.4 min
+  s4  mldsta_fullseed _done       0.0000  9.4 min
+  s1  mldsta_fullseed _done       0.0000  9.4 min
+  s16 mldsta_fullseed _done       0.0000  9.4 min
+  s18 mldsta_fullseed _done       0.0000  9.4 min
+  s32 mldsta_fullseed _done       0.0000  9.4 min
+  s13 mldsta_fullseed _done       0.0000  9.4 min
+  s22 mldsta_fullseed _done       0.0000  9.4 min
+WISDM fold 4 mldsta done, 9.4 min
+  epoch 1: act loss 3.0355 grad 1.180 | gait loss 2.2569 grad 3.585 | val 0.8989 0.9160
+  epoch 2: act loss 2.5674 grad 0.942 | gait loss 1.8161 grad 3.164 | val 0.9239 0.9140
+  epoch 3: act loss 2.4392 grad 0.936 | gait loss 1.7024 grad 3.688 | val 0.9317 0.9150
+  epoch 4: act loss 2.3878 grad 1.187 | gait loss 1.6020 grad 3.659 | val 0.9144 0.9020
+  epoch 5: act loss 2.3209 grad 1.336 | gait loss 1.5888 grad 4.154 | val 0.9044 0.9070
+  epoch 6: act loss 2.2640 grad 1.588 | gait loss 1.6254 grad 4.510 | val 0.9250 0.9190
+  epoch 7: act loss 2.1859 grad 1.773 | gait loss 1.6487 grad 5.626 | val 0.8972 0.9170
+  epoch 8: act loss 2.1092 grad 1.971 | gait loss 1.7367 grad 6.030 | val 0.8922 0.9160
+  epoch 9: act loss 2.0772 grad 2.077 | gait loss 1.8268 grad 7.272 | val 0.8922 0.9420
+  epoch 10: act loss 2.0093 grad 2.184 | gait loss 1.7320 grad 6.507 | val 0.8800 0.9270
+  epoch 11: act loss 1.9841 grad 2.503 | gait loss 1.7700 grad 8.425 | val 0.8994 0.9030
+  epoch 12: act loss 1.9534 grad 2.545 | gait loss 1.7452 grad 7.313 | val 0.8922 0.8590
+  epoch 13: act loss 1.9248 grad 2.956 | gait loss 1.8842 grad 8.664 | val 0.8939 0.9130
+  epoch 14: act loss 1.9098 grad 2.489 | gait loss 1.8733 grad 7.733 | val 0.8750 0.9450
+  epoch 15: act loss 1.8637 grad 2.384 | gait loss 1.7282 grad 7.615 | val 0.9083 0.9270
+  epoch 16: act loss 1.8398 grad 2.572 | gait loss 1.8240 grad 8.781 | val 0.9028 0.9290
+  epoch 17: act loss 1.8150 grad 2.853 | gait loss 1.6210 grad 6.415 | val 0.8911 0.9170
+  trained in 7.5 min
+  s12 mldsta_fullseed B           0.7578  7.5 min
+  s12 mldsta_fullseed F           0.5794  7.8 min
+  s15 mldsta_fullseed B           1.0000  7.8 min
+  s15 mldsta_fullseed F           0.5576  8.1 min
+  s35 mldsta_fullseed B           1.0000  8.2 min
+  s35 mldsta_fullseed F           0.5934  8.5 min
+  s3  mldsta_fullseed B           0.8505  8.5 min
+  s3  mldsta_fullseed F           0.5656  8.8 min
+  s2  mldsta_fullseed B           0.9667  8.8 min
+  s2  mldsta_fullseed F           0.5368  9.2 min
+  s14 mldsta_fullseed B           0.9063  9.2 min
+  s14 mldsta_fullseed F           0.5618  9.5 min
+  s9  mldsta_fullseed F           0.5600  9.8 min
+  s12 mldsta_fullseed _done       0.0000  9.8 min
+  s15 mldsta_fullseed _done       0.0000  9.8 min
+  s35 mldsta_fullseed _done       0.0000  9.8 min
+  s3  mldsta_fullseed _done       0.0000  9.8 min
+  s2  mldsta_fullseed _done       0.0000  9.8 min
+  s14 mldsta_fullseed _done       0.0000  9.8 min
+  s9  mldsta_fullseed _done       0.0000  9.8 min
+WISDM fold 5 mldsta done, 9.8 min

@@ -1,0 +1,90 @@
+Correlation range (evaluation_protocol.md, fixed 2026-12-20)
+
+UCI HAR primary                        n= 44  reported rule  0  corrected at rho 0.2:  0  (paper (0, 0))
+    rho 0.0: Bayesian better 12, worse  0, equivalent  0, undecided  32; corrected test established  0
+    rho 0.2: Bayesian better  3, worse  0, equivalent  0, undecided  41; corrected test established  0
+    rho 0.4: Bayesian better  0, worse  0, equivalent  0, undecided  44; corrected test established  0
+    rho 0.6: Bayesian better  0, worse  0, equivalent  0, undecided  44; corrected test established  0
+    rho 0.8: Bayesian better  0, worse  0, equivalent  0, undecided  44; corrected test established  0
+WISDM primary                          n= 44  reported rule  1  corrected at rho 0.2:  0  (paper (1, 0))
+    rho 0.0: Bayesian better  7, worse  6, equivalent  0, undecided  31; corrected test established  1
+    rho 0.2: Bayesian better  3, worse  3, equivalent  0, undecided  38; corrected test established  0
+    rho 0.4: Bayesian better  2, worse  1, equivalent  0, undecided  41; corrected test established  0
+    rho 0.6: Bayesian better  2, worse  1, equivalent  0, undecided  41; corrected test established  0
+    rho 0.8: Bayesian better  1, worse  0, equivalent  0, undecided  43; corrected test established  0
+SGRD-390 leading pairs, three seeds    n=  6  reported rule  4  corrected at rho 0.2:  2  (paper -)
+    rho 0.0: Bayesian better  2, worse  0, equivalent  1, undecided   3; corrected test established  4
+    rho 0.2: Bayesian better  2, worse  0, equivalent  1, undecided   3; corrected test established  2
+    rho 0.4: Bayesian better  2, worse  0, equivalent  0, undecided   4; corrected test established  1
+    rho 0.6: Bayesian better  0, worse  0, equivalent  0, undecided   6; corrected test established  0
+    rho 0.8: Bayesian better  0, worse  0, equivalent  0, undecided   6; corrected test established  0
+UCI HAR leading pairs                  n= 12  reported rule  0  corrected at rho 0.2:  0  (paper -)
+    rho 0.0: Bayesian better  1, worse  0, equivalent  0, undecided  11; corrected test established  0
+    rho 0.2: Bayesian better  0, worse  0, equivalent  0, undecided  12; corrected test established  0
+    rho 0.4: Bayesian better  0, worse  0, equivalent  0, undecided  12; corrected test established  0
+    rho 0.6: Bayesian better  0, worse  0, equivalent  0, undecided  12; corrected test established  0
+    rho 0.8: Bayesian better  0, worse  0, equivalent  0, undecided  12; corrected test established  0
+WISDM leading pairs                    n= 12  reported rule  0  corrected at rho 0.2:  0  (paper -)
+    rho 0.0: Bayesian better  7, worse  0, equivalent  0, undecided   5; corrected test established  0
+    rho 0.2: Bayesian better  0, worse  0, equivalent  0, undecided  12; corrected test established  0
+    rho 0.4: Bayesian better  0, worse  0, equivalent  0, undecided  12; corrected test established  0
+    rho 0.6: Bayesian better  0, worse  0, equivalent  0, undecided  12; corrected test established  0
+    rho 0.8: Bayesian better  0, worse  0, equivalent  0, undecided  12; corrected test established  0
+SGRD-390 seed test                     n=  4  reported rule  4  corrected at rho 0.2:  1  (paper -)
+    rho 0.0: Bayesian better  0, worse  1, equivalent  0, undecided   3; corrected test established  4
+    rho 0.2: Bayesian better  0, worse  1, equivalent  0, undecided   3; corrected test established  1
+    rho 0.4: Bayesian better  0, worse  1, equivalent  0, undecided   3; corrected test established  0
+    rho 0.6: Bayesian better  0, worse  0, equivalent  0, undecided   4; corrected test established  0
+    rho 0.8: Bayesian better  0, worse  0, equivalent  0, undecided   4; corrected test established  0
+SGRD-390 primary                       n= 33  reported rule 25  corrected at rho 0.2: 12  (paper (25, 12))
+    rho 0.0: Bayesian better 26, worse  2, equivalent  0, undecided   5; corrected test established 25
+    rho 0.2: Bayesian better 25, worse  1, equivalent  0, undecided   7; corrected test established 12
+    rho 0.4: Bayesian better 25, worse  0, equivalent  0, undecided   8; corrected test established  6
+    rho 0.6: Bayesian better 20, worse  0, equivalent  0, undecided  13; corrected test established  0
+    rho 0.8: Bayesian better 12, worse  0, equivalent  0, undecided  21; corrected test established  0
+SGRD-390 leading pairs, single runs    n=  9  reported rule  2  corrected at rho 0.2:  2  (paper -)
+    rho 0.0: Bayesian better  4, worse  0, equivalent  1, undecided   4; corrected test established  2
+    rho 0.2: Bayesian better  3, worse  0, equivalent  1, undecided   5; corrected test established  2
+    rho 0.4: Bayesian better  2, worse  0, equivalent  0, undecided   7; corrected test established  1
+    rho 0.6: Bayesian better  2, worse  0, equivalent  0, undecided   7; corrected test established  0
+    rho 0.8: Bayesian better  0, worse  0, equivalent  0, undecided   9; corrected test established  0
+
+reproduction: OK
+
+claimed differences (established under the reported rule): corrected test at rho 0 / 0.2 / 0.4 / 0.6 / 0.8, Bayesian decision at the same, fold differences
+  WISDM primary                        WISDM F: MDST-Net - protonet                         +12.54  [Y . . . .]  [bet bet bet bet bet]   +15.0   +8.8  +11.3  +14.3  +12.9
+  SGRD-390 leading pairs, three seeds  SGRD-390 S-5: ML-DSTA - AMC-CNN                       +1.13  [Y . . . .]  [und und und und und]    +1.8   +0.3   +0.9   +1.2   +1.4
+  SGRD-390 leading pairs, three seeds  SGRD-390 S-5: ML-DSTA - MC-CNN-GRU                    +1.28  [Y . . . .]  [und und und und und]    +2.0   +0.5   +1.4   +1.6   +0.9
+  SGRD-390 leading pairs, three seeds  SGRD-390 S-5-k1: MC-CNN-GRU - AMC-CNN                 +2.37  [Y Y Y . .]  [bet bet bet und und]    +2.4   +1.8   +2.2   +3.2   +2.3
+  SGRD-390 leading pairs, three seeds  SGRD-390 S-5-k1: MC-CNN-GRU - ML-DSTA                 +4.21  [Y Y . . .]  [bet bet bet und und]    +2.4   +4.7   +3.2   +5.3   +5.4
+  SGRD-390 seed test                   SGRD-390 S-5: MDST-Net - mccnngru (three seeds)       +1.28  [Y . . . .]  [und und und und und]    +2.0   +0.5   +1.4   +1.6   +0.9
+  SGRD-390 seed test                   SGRD-390 S-5: MDST-Net - amccnn (three seeds)         +1.13  [Y . . . .]  [und und und und und]    +1.8   +0.3   +0.9   +1.2   +1.4
+  SGRD-390 seed test                   SGRD-390 S-5-k1: MDST-Net - mccnngru (three seeds)    -4.21  [Y Y . . .]  [wor wor wor und und]    -2.4   -4.7   -3.2   -5.3   -5.4
+  SGRD-390 seed test                   SGRD-390 S-5-k1: MDST-Net - amccnn (three seeds)      -1.84  [Y . . . .]  [und und und und und]    +0.0   -3.0   -1.0   -2.1   -3.1
+  SGRD-390 primary                     SGRD-390 S-5: MDST-Net - WISNet                       +4.87  [Y . . . .]  [bet bet bet und und]    +5.6   +2.0   +5.5   +6.0   +5.3
+  SGRD-390 primary                     SGRD-390 S-5: MDST-Net - Hybrid DL                    +7.24  [Y Y . . .]  [bet bet bet bet bet]    +6.8   +7.3   +5.2   +8.4   +8.6
+  SGRD-390 primary                     SGRD-390 S-5: MDST-Net - Bi-LSTM                      +5.89  [Y Y . . .]  [bet bet bet bet bet]    +6.6   +4.2   +5.9   +6.8   +6.0
+  SGRD-390 primary                     SGRD-390 S-5: MDST-Net - CNN-LSTM                     +6.73  [Y . . . .]  [bet bet bet bet und]    +7.3   +4.1   +7.1   +8.5   +6.6
+  SGRD-390 primary                     SGRD-390 S-5: MDST-Net - DeepConvLSTM                +12.17  [Y . . . .]  [bet bet bet bet und]   +12.9   +7.6  +11.8  +13.8  +14.7
+  SGRD-390 primary                     SGRD-390 S-5: MDST-Net - IDNet                       +16.70  [Y Y Y . .]  [bet bet bet bet bet]   +18.0  +14.6  +15.8  +19.3  +15.8
+  SGRD-390 primary                     SGRD-390 S-5: MDST-Net - SMO-DNN                      +7.75  [Y . . . .]  [bet bet bet bet und]    +9.5   +4.4   +8.0   +8.6   +8.2
+  SGRD-390 primary                     SGRD-390 S-5: MDST-Net - ProtoNet                    +10.93  [Y Y . . .]  [bet bet bet bet bet]   +12.9  +10.1   +9.0  +13.5   +9.1
+  SGRD-390 primary                     SGRD-390 S-5: MDST-Net - Matching Net.               +13.60  [Y Y . . .]  [bet bet bet bet bet]   +13.4  +10.3  +12.8  +16.2  +15.3
+  SGRD-390 primary                     SGRD-390 S-5-k1: MDST-Net - Hybrid DL                +10.73  [Y Y Y . .]  [bet bet bet bet bet]   +11.4   +9.6   +9.9  +10.4  +12.4
+  SGRD-390 primary                     SGRD-390 S-5-k1: MDST-Net - Bi-LSTM                   +5.02  [Y . . . .]  [bet bet bet und und]    +6.2   +2.2   +7.0   +5.5   +4.2
+  SGRD-390 primary                     SGRD-390 S-5-k1: MDST-Net - CNN-LSTM                  +9.09  [Y . . . .]  [bet bet bet bet und]   +11.7   +4.8   +9.9  +11.5   +7.6
+  SGRD-390 primary                     SGRD-390 S-5-k1: MDST-Net - DeepConvLSTM             +16.72  [Y . . . .]  [bet bet bet bet und]   +19.8  +10.0  +17.8  +18.9  +17.2
+  SGRD-390 primary                     SGRD-390 S-5-k1: MDST-Net - IDNet                    +22.79  [Y Y Y . .]  [bet bet bet bet bet]   +26.7  +19.0  +24.0  +22.6  +21.7
+  SGRD-390 primary                     SGRD-390 S-5-k1: MDST-Net - SMO-DNN                  +11.70  [Y . . . .]  [bet bet bet bet und]   +14.6   +5.8  +14.0  +12.5  +11.6
+  SGRD-390 primary                     SGRD-390 S-5-k1: MDST-Net - ProtoNet                 +15.24  [Y Y . . .]  [bet bet bet bet bet]   +19.3  +12.9  +15.5  +17.0  +11.5
+  SGRD-390 primary                     SGRD-390 S-5-k1: MDST-Net - Matching Net.            +20.40  [Y Y Y . .]  [bet bet bet bet bet]   +20.1  +15.7  +23.5  +21.7  +21.0
+  SGRD-390 primary                     SGRD-390 S-50: MDST-Net - Hybrid DL                  +10.79  [Y . . . .]  [bet bet bet und und]   +15.1   +6.7   +7.4  +14.4  +10.4
+  SGRD-390 primary                     SGRD-390 S-50: MDST-Net - Bi-LSTM                     +8.23  [Y . . . .]  [bet bet bet und und]   +12.0   +2.9   +9.3   +9.4   +7.5
+  SGRD-390 primary                     SGRD-390 S-50: MDST-Net - CNN-LSTM                   +13.90  [Y . . . .]  [bet bet bet und und]   +18.9   +5.5  +15.1  +16.7  +13.2
+  SGRD-390 primary                     SGRD-390 S-50: MDST-Net - DeepConvLSTM               +26.65  [Y . . . .]  [bet bet bet bet und]   +31.2  +16.0  +27.3  +29.4  +29.4
+  SGRD-390 primary                     SGRD-390 S-50: MDST-Net - IDNet                      +41.98  [Y Y Y . .]  [bet bet bet bet bet]   +47.4  +36.3  +41.1  +45.2  +39.9
+  SGRD-390 primary                     SGRD-390 S-50: MDST-Net - SMO-DNN                    +21.76  [Y . . . .]  [bet bet bet bet und]   +28.7  +12.0  +23.4  +23.3  +21.3
+  SGRD-390 primary                     SGRD-390 S-50: MDST-Net - ProtoNet                   +34.27  [Y Y . . .]  [bet bet bet bet bet]   +41.3  +30.4  +30.5  +41.1  +28.0
+  SGRD-390 primary                     SGRD-390 S-50: MDST-Net - Matching Net.              +38.97  [Y Y Y . .]  [bet bet bet bet bet]   +42.3  +31.9  +39.0  +43.2  +38.4
+  SGRD-390 leading pairs, single runs  SGRD-390 S-5-k1: MC-CNN-GRU - AMC-CNN                 +2.86  [Y Y Y . .]  [bet bet bet bet und]    +2.6   +2.1   +3.0   +3.5   +3.0
+  SGRD-390 leading pairs, single runs  SGRD-390 S-50: MC-CNN-GRU - AMC-CNN                   +3.91  [Y Y . . .]  [bet bet bet bet und]    +3.5   +2.7   +4.1   +4.5   +4.8

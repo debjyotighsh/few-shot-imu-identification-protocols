@@ -1,0 +1,169 @@
+dataset,condition,model,acc,split,head
+SGRD-390,S-5,amccnn_full,98.27338461538463,matched,cos
+SGRD-390,S-5,blstm,96.28405128205128,matched,cos
+SGRD-390,S-5,cnnlstm,92.8837435897436,matched,cos
+SGRD-390,S-5,deepconvlstm,88.70410256410256,matched,cos
+SGRD-390,S-5,hdl_full,92.86092307692309,matched,cos
+SGRD-390,S-5,idnet_full,80.63707692307692,matched,cos
+SGRD-390,S-5,matching_full,83.73717948717949,matched,cos
+SGRD-390,S-5,mccnngru,99.17271794871795,matched,cos
+SGRD-390,S-5,mldsta_separate,97.33958974358976,matched,cos
+SGRD-390,S-5,protonet,86.412,matched,cos
+SGRD-390,S-5,smodnn_full,89.72189743589743,matched,cos
+SGRD-390,S-5,wisnet,95.26841025641026,matched,cos
+SGRD-390,S-5-k1,amccnn_full,92.52420512820514,matched,cos
+SGRD-390,S-5-k1,blstm,86.21010256410257,matched,cos
+SGRD-390,S-5-k1,cnnlstm,81.84020512820513,matched,cos
+SGRD-390,S-5-k1,deepconvlstm,74.10897435897436,matched,cos
+SGRD-390,S-5-k1,hdl_full,79.56892307692308,matched,cos
+SGRD-390,S-5-k1,idnet_full,67.21369230769231,matched,cos
+SGRD-390,S-5-k1,matching_full,69.60461538461539,matched,cos
+SGRD-390,S-5-k1,mccnngru,95.15076923076924,matched,cos
+SGRD-390,S-5-k1,mldsta_separate,90.00138461538462,matched,cos
+SGRD-390,S-5-k1,protonet,74.75856410256411,matched,cos
+SGRD-390,S-5-k1,smodnn_full,78.82076923076923,matched,cos
+SGRD-390,S-5-k1,wisnet,85.18415384615385,matched,cos
+SGRD-390,S-50,amccnn_full,91.70644102564103,matched,cos
+SGRD-390,S-50,blstm,82.40012307692308,matched,cos
+SGRD-390,S-50,cnnlstm,69.99835384615385,matched,cos
+SGRD-390,S-50,deepconvlstm,59.23620512820513,matched,cos
+SGRD-390,S-50,hdl_full,73.07004102564102,matched,cos
+SGRD-390,S-50,idnet_full,44.31823076923077,matched,cos
+SGRD-390,S-50,matching_full,47.32517435897436,matched,cos
+SGRD-390,S-50,mccnngru,96.54581538461537,matched,cos
+SGRD-390,S-50,mldsta_separate,86.29504615384616,matched,cos
+SGRD-390,S-50,protonet,52.02520512820513,matched,cos
+SGRD-390,S-50,smodnn_full,62.98585641025641,matched,cos
+SGRD-390,S-50,wisnet,80.33687692307693,matched,cos
+SGRD-390,S-conv,amccnn_full,99.7265527065527,matched,cos
+SGRD-390,S-conv,blstm,99.54450142450143,matched,cos
+SGRD-390,S-conv,cnnlstm,98.314301994302,matched,cos
+SGRD-390,S-conv,deepconvlstm,98.09925925925927,matched,cos
+SGRD-390,S-conv,hdl_full,99.25435897435896,matched,cos
+SGRD-390,S-conv,idnet_full,94.70849002849003,matched,cos
+SGRD-390,S-conv,matching_full,92.90997150997151,matched,cos
+SGRD-390,S-conv,mccnngru,99.91988603988604,matched,cos
+SGRD-390,S-conv,mldsta_separate,99.18222222222222,matched,cos
+SGRD-390,S-conv,protonet,92.68649572649572,matched,cos
+SGRD-390,S-conv,smodnn_full,98.46991452991453,matched,cos
+SGRD-390,S-conv,wisnet,99.68558404558405,matched,cos
+UCI HAR,B,amccnn_full,93.40333333333334,matched,cos
+UCI HAR,B,blstm,91.95844444444445,matched,cos
+UCI HAR,B,cnnlstm,89.1157037037037,matched,cos
+UCI HAR,B,deepconvlstm,89.06148148148148,matched,cos
+UCI HAR,B,hdl_full,92.46562962962963,matched,cos
+UCI HAR,B,idnet_full,89.41266666666667,matched,cos
+UCI HAR,B,matching_full,92.42553333333333,matched,cos
+UCI HAR,B,mccnngru,92.08055555555555,matched,cos
+UCI HAR,B,mldsta_separate,94.10466666666666,matched,cos
+UCI HAR,B,protonet,91.63353333333333,matched,cos
+UCI HAR,B,smodnn_full,91.57711111111112,matched,cos
+UCI HAR,B,wisnet,92.66440740740741,matched,cos
+UCI HAR,C,amccnn_full,97.00866666666667,matched,cos
+UCI HAR,C,blstm,96.26933333333334,matched,cos
+UCI HAR,C,cnnlstm,90.27199999999999,matched,cos
+UCI HAR,C,deepconvlstm,81.45266666666666,matched,cos
+UCI HAR,C,hdl_full,95.26666666666667,matched,cos
+UCI HAR,C,idnet_full,91.54266666666668,matched,cos
+UCI HAR,C,matching_full,96.00333333333333,matched,cos
+UCI HAR,C,mccnngru,97.99,matched,cos
+UCI HAR,C,mldsta_separate,98.94133333333335,matched,cos
+UCI HAR,C,protonet,93.94466666666668,matched,cos
+UCI HAR,C,smodnn_full,85.68066666666667,matched,cos
+UCI HAR,C,wisnet,97.92133333333332,matched,cos
+UCI HAR,F,amccnn_full,60.942,matched,cos
+UCI HAR,F,blstm,51.44733333333333,matched,cos
+UCI HAR,F,cnnlstm,49.14866666666667,matched,cos
+UCI HAR,F,deepconvlstm,47.698,matched,cos
+UCI HAR,F,hdl_full,56.294000000000004,matched,cos
+UCI HAR,F,idnet_full,52.018,matched,cos
+UCI HAR,F,matching_full,57.782000000000004,matched,cos
+UCI HAR,F,mccnngru,68.868,matched,cos
+UCI HAR,F,mldsta_separate,65.712,matched,cos
+UCI HAR,F,protonet,57.80466666666667,matched,cos
+UCI HAR,F,smodnn_full,48.66133333333333,matched,cos
+UCI HAR,F,wisnet,62.710666666666675,matched,cos
+UCI HAR,H-gait-k1,amccnn_full,54.79266666666667,matched,cos
+UCI HAR,H-gait-k1,blstm,46.612,matched,cos
+UCI HAR,H-gait-k1,cnnlstm,42.69533333333334,matched,cos
+UCI HAR,H-gait-k1,deepconvlstm,42.071333333333335,matched,cos
+UCI HAR,H-gait-k1,hdl_full,45.112,matched,cos
+UCI HAR,H-gait-k1,idnet_full,39.44533333333333,matched,cos
+UCI HAR,H-gait-k1,matching_full,51.056000000000004,matched,cos
+UCI HAR,H-gait-k1,mccnngru,58.08400000000001,matched,cos
+UCI HAR,H-gait-k1,mldsta_separate,52.914,matched,cos
+UCI HAR,H-gait-k1,protonet,49.501999999999995,matched,cos
+UCI HAR,H-gait-k1,smodnn_full,42.51533333333334,matched,cos
+UCI HAR,H-gait-k1,wisnet,54.70933333333333,matched,cos
+UCI HAR,H-har-k1,amccnn_full,92.66862962962962,matched,cos
+UCI HAR,H-har-k1,blstm,91.29692592592593,matched,cos
+UCI HAR,H-har-k1,cnnlstm,88.4222962962963,matched,cos
+UCI HAR,H-har-k1,deepconvlstm,88.00055555555556,matched,cos
+UCI HAR,H-har-k1,hdl_full,92.19551851851853,matched,cos
+UCI HAR,H-har-k1,idnet_full,83.3192,matched,cos
+UCI HAR,H-har-k1,matching_full,91.36566666666667,matched,cos
+UCI HAR,H-har-k1,mccnngru,91.5228888888889,matched,cos
+UCI HAR,H-har-k1,mldsta_separate,93.32626666666667,matched,cos
+UCI HAR,H-har-k1,protonet,91.17916666666666,matched,cos
+UCI HAR,H-har-k1,smodnn_full,90.9975925925926,matched,cos
+UCI HAR,H-har-k1,wisnet,92.05162962962963,matched,cos
+WISDM,B,amccnn_full,93.68480392156863,matched,cos
+WISDM,B,blstm,84.56212418300653,matched,cos
+WISDM,B,cnnlstm,86.41166666666668,matched,cos
+WISDM,B,deepconvlstm,87.87369281045753,matched,cos
+WISDM,B,hdl_full,88.56388888888888,matched,cos
+WISDM,B,idnet_full,88.7540588235294,matched,cos
+WISDM,B,matching_full,90.68608823529412,matched,cos
+WISDM,B,mccnngru,92.20614379084968,matched,cos
+WISDM,B,mldsta_separate,89.76470588235294,matched,cos
+WISDM,B,protonet,90.38364705882353,matched,cos
+WISDM,B,smodnn_full,86.54444444444444,matched,cos
+WISDM,B,wisnet,89.7040522875817,matched,cos
+WISDM,C,amccnn_full,96.97,matched,cos
+WISDM,C,blstm,95.04611111111112,matched,cos
+WISDM,C,cnnlstm,93.49555555555555,matched,cos
+WISDM,C,deepconvlstm,91.4238888888889,matched,cos
+WISDM,C,hdl_full,94.54555555555555,matched,cos
+WISDM,C,idnet_full,92.92333333333333,matched,cos
+WISDM,C,matching_full,93.64944444444444,matched,cos
+WISDM,C,mccnngru,97.24888888888889,matched,cos
+WISDM,C,mldsta_separate,97.29166666666667,matched,cos
+WISDM,C,protonet,88.08222222222223,matched,cos
+WISDM,C,smodnn_full,88.3238888888889,matched,cos
+WISDM,C,wisnet,97.36444444444444,matched,cos
+WISDM,F,amccnn_full,76.39222222222222,matched,cos
+WISDM,F,blstm,66.385,matched,cos
+WISDM,F,cnnlstm,64.45833333333333,matched,cos
+WISDM,F,deepconvlstm,59.21055555555555,matched,cos
+WISDM,F,hdl_full,60.065000000000005,matched,cos
+WISDM,F,idnet_full,67.32444444444444,matched,cos
+WISDM,F,matching_full,73.57166666666666,matched,cos
+WISDM,F,mccnngru,76.82777777777778,matched,cos
+WISDM,F,mldsta_separate,74.74055555555555,matched,cos
+WISDM,F,protonet,62.20166666666666,matched,cos
+WISDM,F,smodnn_full,60.638888888888886,matched,cos
+WISDM,F,wisnet,69.765,matched,cos
+WISDM,H-gait-k1,amccnn_full,57.71611111111112,matched,cos
+WISDM,H-gait-k1,blstm,48.51444444444444,matched,cos
+WISDM,H-gait-k1,cnnlstm,48.25833333333333,matched,cos
+WISDM,H-gait-k1,deepconvlstm,43.635555555555555,matched,cos
+WISDM,H-gait-k1,hdl_full,43.668888888888894,matched,cos
+WISDM,H-gait-k1,idnet_full,48.26777777777778,matched,cos
+WISDM,H-gait-k1,matching_full,49.23111111111111,matched,cos
+WISDM,H-gait-k1,mccnngru,55.62166666666667,matched,cos
+WISDM,H-gait-k1,mldsta_separate,48.85722222222223,matched,cos
+WISDM,H-gait-k1,protonet,49.46111111111111,matched,cos
+WISDM,H-gait-k1,smodnn_full,46.943333333333335,matched,cos
+WISDM,H-gait-k1,wisnet,50.074444444444445,matched,cos
+WISDM,H-har-k1,amccnn_full,91.8518954248366,matched,cos
+WISDM,H-har-k1,blstm,81.25996732026144,matched,cos
+WISDM,H-har-k1,cnnlstm,83.93075163398693,matched,cos
+WISDM,H-har-k1,deepconvlstm,85.22627450980391,matched,cos
+WISDM,H-har-k1,hdl_full,86.40333333333334,matched,cos
+WISDM,H-har-k1,idnet_full,83.77305882352941,matched,cos
+WISDM,H-har-k1,matching_full,87.81011764705882,matched,cos
+WISDM,H-har-k1,mccnngru,91.04032679738562,matched,cos
+WISDM,H-har-k1,mldsta_separate,83.622,matched,cos
+WISDM,H-har-k1,protonet,87.457,matched,cos
+WISDM,H-har-k1,smodnn_full,83.95571895424837,matched,cos
+WISDM,H-har-k1,wisnet,88.26493464052288,matched,cos

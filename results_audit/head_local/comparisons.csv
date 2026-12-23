@@ -1,0 +1,969 @@
+dataset,condition,baseline,diff,n,holm_mixed,holm_corrected,established,corrected,split,head
+UCI HAR,B,mccnngru,0.8899629629629603,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,B,wisnet,0.46151851851851283,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,B,hdl_full,1.1194444444444425,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,B,blstm,1.760703703703701,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,B,amccnn_full,-0.3007037037037103,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,B,cnnlstm,4.277296296296294,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,B,deepconvlstm,4.478370370370367,30,0.8649438118785275,1.0,False,False,halves,ridge
+UCI HAR,B,smodnn_full,2.6329259259259152,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,B,idnet_full,4.691999999999998,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,B,protonet,2.471133333333331,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,B,matching_full,1.6791333333333343,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,F,mccnngru,-2.8606666666666674,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,F,wisnet,2.963999999999997,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,F,hdl_full,8.988666666666665,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,F,blstm,13.12133333333333,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,F,amccnn_full,2.6866666666666665,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,F,cnnlstm,13.21133333333333,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,F,deepconvlstm,18.906,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,F,smodnn_full,15.58733333333333,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,F,idnet_full,13.613999999999999,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,F,protonet,7.977333333333332,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,F,matching_full,7.476000000000001,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-har-k1,mccnngru,1.7020814814814775,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-har-k1,wisnet,1.1444888888888836,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-har-k1,hdl_full,1.1957111111111065,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-har-k1,blstm,2.1128962962962894,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-har-k1,amccnn_full,0.5164888888888828,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-har-k1,cnnlstm,4.3800814814814775,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-har-k1,deepconvlstm,4.715896296296296,30,0.7524034696940962,1.0,False,False,halves,ridge
+UCI HAR,H-har-k1,smodnn_full,2.648303703703698,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-har-k1,idnet_full,10.007066666666667,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-har-k1,protonet,2.147099999999999,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-har-k1,matching_full,1.9605999999999975,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-gait-k1,mccnngru,-1.338000000000002,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-gait-k1,wisnet,-1.4220000000000015,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-gait-k1,hdl_full,8.794666666666666,30,0.24860838997664592,0.9948659531996781,False,False,halves,ridge
+UCI HAR,H-gait-k1,blstm,6.815999999999997,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-gait-k1,amccnn_full,-0.10533333333333535,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-gait-k1,cnnlstm,11.987333333333332,30,0.47014019207580976,1.0,False,False,halves,ridge
+UCI HAR,H-gait-k1,deepconvlstm,11.641999999999998,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-gait-k1,smodnn_full,13.606666666666662,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-gait-k1,idnet_full,13.373999999999997,30,0.47014019207580976,1.0,False,False,halves,ridge
+UCI HAR,H-gait-k1,protonet,3.3319999999999994,30,1.0,1.0,False,False,halves,ridge
+UCI HAR,H-gait-k1,matching_full,1.7886666666666657,30,1.0,1.0,False,False,halves,ridge
+WISDM,B,mccnngru,-4.748692810457514,34,1.0,1.0,False,False,halves,ridge
+WISDM,B,wisnet,-1.618333333333334,34,1.0,1.0,False,False,halves,ridge
+WISDM,B,hdl_full,0.20545751633987017,34,1.0,1.0,False,False,halves,ridge
+WISDM,B,blstm,2.8029411764705867,34,1.0,1.0,False,False,halves,ridge
+WISDM,B,amccnn_full,-5.065588235294117,34,1.0,1.0,False,False,halves,ridge
+WISDM,B,cnnlstm,0.9018300653594762,34,1.0,1.0,False,False,halves,ridge
+WISDM,B,deepconvlstm,0.7516993464052298,34,1.0,1.0,False,False,halves,ridge
+WISDM,B,smodnn_full,0.6624183006535941,34,1.0,1.0,False,False,halves,ridge
+WISDM,B,idnet_full,1.0106470588235292,34,1.0,1.0,False,False,halves,ridge
+WISDM,B,protonet,-0.6189411764705873,34,1.0,1.0,False,False,halves,ridge
+WISDM,B,matching_full,-0.9213823529411758,34,1.0,1.0,False,False,halves,ridge
+WISDM,F,mccnngru,-5.868333333333335,36,1.0,1.0,False,False,halves,ridge
+WISDM,F,wisnet,-2.4877777777777776,36,1.0,1.0,False,False,halves,ridge
+WISDM,F,hdl_full,4.010555555555554,36,1.0,1.0,False,False,halves,ridge
+WISDM,F,blstm,1.2427777777777773,36,1.0,1.0,False,False,halves,ridge
+WISDM,F,amccnn_full,-7.228333333333334,36,1.0,1.0,False,False,halves,ridge
+WISDM,F,cnnlstm,-1.7638888888888913,36,1.0,1.0,False,False,halves,ridge
+WISDM,F,deepconvlstm,3.586666666666666,36,1.0,1.0,False,False,halves,ridge
+WISDM,F,smodnn_full,2.4183333333333312,36,1.0,1.0,False,False,halves,ridge
+WISDM,F,idnet_full,6.445555555555554,36,1.0,1.0,False,False,halves,ridge
+WISDM,F,protonet,3.763888888888889,36,1.0,1.0,False,False,halves,ridge
+WISDM,F,matching_full,-2.9850000000000003,36,1.0,1.0,False,False,halves,ridge
+WISDM,H-har-k1,mccnngru,-7.037771241830065,34,1.0,1.0,False,False,halves,ridge
+WISDM,H-har-k1,wisnet,-4.365418300653594,34,1.0,1.0,False,False,halves,ridge
+WISDM,H-har-k1,hdl_full,-2.407444444444446,34,1.0,1.0,False,False,halves,ridge
+WISDM,H-har-k1,blstm,2.128960784313728,34,1.0,1.0,False,False,halves,ridge
+WISDM,H-har-k1,amccnn_full,-8.469732026143788,34,0.8586431628022033,1.0,False,False,halves,ridge
+WISDM,H-har-k1,cnnlstm,-1.1509084967320264,34,1.0,1.0,False,False,halves,ridge
+WISDM,H-har-k1,deepconvlstm,-2.210843137254899,34,1.0,1.0,False,False,halves,ridge
+WISDM,H-har-k1,smodnn_full,-1.246431372549018,34,1.0,1.0,False,False,halves,ridge
+WISDM,H-har-k1,idnet_full,-0.15105882352941016,34,1.0,1.0,False,False,halves,ridge
+WISDM,H-har-k1,protonet,-3.8349999999999995,34,1.0,1.0,False,False,halves,ridge
+WISDM,H-har-k1,matching_full,-4.188117647058823,34,1.0,1.0,False,False,halves,ridge
+WISDM,H-gait-k1,mccnngru,-6.93388888888889,36,0.33389038951745187,1.0,False,False,halves,ridge
+WISDM,H-gait-k1,wisnet,-1.6577777777777798,36,1.0,1.0,False,False,halves,ridge
+WISDM,H-gait-k1,hdl_full,2.013888888888888,36,1.0,1.0,False,False,halves,ridge
+WISDM,H-gait-k1,blstm,-2.3911111111111114,36,1.0,1.0,False,False,halves,ridge
+WISDM,H-gait-k1,amccnn_full,-7.403333333333336,36,1.0,1.0,False,False,halves,ridge
+WISDM,H-gait-k1,cnnlstm,-1.7250000000000019,36,1.0,1.0,False,False,halves,ridge
+WISDM,H-gait-k1,deepconvlstm,1.4399999999999986,36,1.0,1.0,False,False,halves,ridge
+WISDM,H-gait-k1,smodnn_full,-1.2922222222222235,36,1.0,1.0,False,False,halves,ridge
+WISDM,H-gait-k1,idnet_full,-2.7166666666666663,36,1.0,1.0,False,False,halves,ridge
+WISDM,H-gait-k1,protonet,-4.931111111111112,36,1.0,1.0,False,False,halves,ridge
+WISDM,H-gait-k1,matching_full,-1.9383333333333335,36,1.0,1.0,False,False,halves,ridge
+SGRD-390,S-5,mccnngru,1.3981025641025633,390,0.2706890636177119,0.7317213700978262,False,False,halves,ridge
+SGRD-390,S-5,wisnet,4.867589743589744,390,0.03259760659752658,0.14056936201654172,True,False,halves,ridge
+SGRD-390,S-5,hdl_full,7.242102564102565,390,0.007449237245415602,0.03560610226134153,True,True,halves,ridge
+SGRD-390,S-5,blstm,5.888871794871794,390,0.005800121973727547,0.027934112789275763,True,True,halves,ridge
+SGRD-390,S-5,amccnn_full,1.1379999999999995,390,0.3732775074756218,0.8761496257987719,False,False,halves,ridge
+SGRD-390,S-5,cnnlstm,6.727384615384615,390,0.013477225150423159,0.06232646509217084,True,False,halves,ridge
+SGRD-390,S-5,deepconvlstm,12.168666666666663,390,0.01278152522923522,0.05970688619374072,True,False,halves,ridge
+SGRD-390,S-5,smodnn_full,7.74825641025641,390,0.014598178265179769,0.06714508526173064,True,False,halves,ridge
+SGRD-390,S-5,idnet_full,16.702512820512823,390,0.00122138881271903,0.0061220169415791585,True,True,halves,ridge
+SGRD-390,S-5,protonet,10.927589743589744,390,0.007449237245415602,0.03560610226134153,True,True,halves,ridge
+SGRD-390,S-5,matching_full,13.602410256410257,390,0.005246842191991903,0.025375248079985313,True,True,halves,ridge
+SGRD-390,S-5-k1,mccnngru,-4.968358974358975,390,0.12431247373424628,0.4247795070381574,False,False,halves,ridge
+SGRD-390,S-5-k1,wisnet,5.271794871794872,390,0.14873261505085653,0.4782369991735458,False,False,halves,ridge
+SGRD-390,S-5-k1,hdl_full,10.726871794871798,390,0.0009814224902151925,0.004877546569675381,True,True,halves,ridge
+SGRD-390,S-5-k1,blstm,5.020358974358973,390,0.041284676159246664,0.17305921287043888,True,False,halves,ridge
+SGRD-390,S-5-k1,amccnn_full,-2.109589743589744,390,0.3732775074756218,0.8761496257987719,False,False,halves,ridge
+SGRD-390,S-5-k1,cnnlstm,9.092051282051282,390,0.030897339651061024,0.13443234225719414,True,False,halves,ridge
+SGRD-390,S-5-k1,deepconvlstm,16.718102564102566,390,0.01278152522923522,0.05970688619374072,True,False,halves,ridge
+SGRD-390,S-5-k1,smodnn_full,11.703692307692307,390,0.02564813951337654,0.11361295952402813,True,False,halves,ridge
+SGRD-390,S-5-k1,idnet_full,22.78769230769231,390,0.0016724650078013394,0.008254917746157402,True,True,halves,ridge
+SGRD-390,S-5-k1,protonet,15.242820512820513,390,0.00874046125397733,0.04147688454599665,True,True,halves,ridge
+SGRD-390,S-5-k1,matching_full,20.39676923076923,390,0.002708832197330633,0.013268044265616695,True,True,halves,ridge
+SGRD-390,S-50,mccnngru,-8.711035897435893,390,0.09818832785350856,0.35868208820372555,False,False,halves,ridge
+SGRD-390,S-50,wisnet,4.610671794871796,390,0.3732775074756218,0.8761496257987719,False,False,halves,ridge
+SGRD-390,S-50,hdl_full,10.79103076923077,390,0.04069467457414943,0.17305921287043888,True,False,halves,ridge
+SGRD-390,S-50,blstm,8.229979487179484,390,0.04928668210902857,0.19854559618460088,True,False,halves,ridge
+SGRD-390,S-50,amccnn_full,-4.796123076923081,390,0.3732775074756218,0.8761496257987719,False,False,halves,ridge
+SGRD-390,S-50,cnnlstm,13.895692307692315,390,0.04112142446948081,0.17305921287043888,True,False,halves,ridge
+SGRD-390,S-50,deepconvlstm,26.654825641025646,390,0.01278152522923522,0.05970688619374072,True,False,halves,ridge
+SGRD-390,S-50,smodnn_full,21.759097435897434,390,0.02105317182876112,0.09558849049692064,True,False,halves,ridge
+SGRD-390,S-50,idnet_full,41.97681538461538,390,0.0009328107457782022,0.004668926026001947,True,True,halves,ridge
+SGRD-390,S-50,protonet,34.26984102564103,390,0.006961934348169179,0.03353953049461353,True,True,halves,ridge
+SGRD-390,S-50,matching_full,38.96987179487179,390,0.0012182238051682505,0.0061220169415791585,True,True,halves,ridge
+UCI HAR,B,mccnngru,2.02411111111111,30,1.0,1.0,False,False,halves,cos
+UCI HAR,B,wisnet,1.4402592592592542,30,1.0,1.0,False,False,halves,cos
+UCI HAR,B,hdl_full,1.6390370370370297,30,1.0,1.0,False,False,halves,cos
+UCI HAR,B,blstm,2.146222222222215,30,1.0,1.0,False,False,halves,cos
+UCI HAR,B,amccnn_full,0.7013333333333305,30,1.0,1.0,False,False,halves,cos
+UCI HAR,B,cnnlstm,4.988962962962962,30,1.0,1.0,False,False,halves,cos
+UCI HAR,B,deepconvlstm,5.043185185185179,30,0.5836116962326181,1.0,False,False,halves,cos
+UCI HAR,B,smodnn_full,2.5275555555555473,30,1.0,1.0,False,False,halves,cos
+UCI HAR,B,idnet_full,4.691999999999998,30,1.0,1.0,False,False,halves,cos
+UCI HAR,B,protonet,2.471133333333331,30,1.0,1.0,False,False,halves,cos
+UCI HAR,B,matching_full,1.6791333333333343,30,1.0,1.0,False,False,halves,cos
+UCI HAR,F,mccnngru,-3.443333333333335,30,1.0,1.0,False,False,halves,cos
+UCI HAR,F,wisnet,2.8873333333333315,30,1.0,1.0,False,False,halves,cos
+UCI HAR,F,hdl_full,9.478,30,1.0,1.0,False,False,halves,cos
+UCI HAR,F,blstm,13.937999999999999,30,1.0,1.0,False,False,halves,cos
+UCI HAR,F,amccnn_full,4.5680000000000005,30,1.0,1.0,False,False,halves,cos
+UCI HAR,F,cnnlstm,16.303333333333327,30,1.0,1.0,False,False,halves,cos
+UCI HAR,F,deepconvlstm,17.888666666666666,30,1.0,1.0,False,False,halves,cos
+UCI HAR,F,smodnn_full,16.901333333333334,30,1.0,1.0,False,False,halves,cos
+UCI HAR,F,idnet_full,13.613999999999999,30,1.0,1.0,False,False,halves,cos
+UCI HAR,F,protonet,7.977333333333332,30,1.0,1.0,False,False,halves,cos
+UCI HAR,F,matching_full,7.476000000000001,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-har-k1,mccnngru,1.8033777777777718,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-har-k1,wisnet,1.274637037037034,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-har-k1,hdl_full,1.130748148148142,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-har-k1,blstm,2.029340740740732,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-har-k1,amccnn_full,0.6576370370370351,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-har-k1,cnnlstm,4.903970370370366,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-har-k1,deepconvlstm,5.325711111111108,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-har-k1,smodnn_full,2.3286740740740686,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-har-k1,idnet_full,10.007066666666667,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-har-k1,protonet,2.147099999999999,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-har-k1,matching_full,1.9605999999999975,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-gait-k1,mccnngru,-4.827333333333337,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-gait-k1,wisnet,-1.726666666666669,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-gait-k1,hdl_full,7.829999999999999,30,0.24770369611090015,0.9915397299476278,False,False,halves,cos
+UCI HAR,H-gait-k1,blstm,6.15533333333333,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-gait-k1,amccnn_full,-1.5293333333333363,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-gait-k1,cnnlstm,10.338666666666663,30,0.6746906109171456,1.0,False,False,halves,cos
+UCI HAR,H-gait-k1,deepconvlstm,10.7,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-gait-k1,smodnn_full,10.638666666666666,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-gait-k1,idnet_full,13.373999999999997,30,0.4740898570603936,1.0,False,False,halves,cos
+UCI HAR,H-gait-k1,protonet,3.3319999999999994,30,1.0,1.0,False,False,halves,cos
+UCI HAR,H-gait-k1,matching_full,1.7886666666666657,30,1.0,1.0,False,False,halves,cos
+WISDM,B,mccnngru,-2.4414379084967313,34,1.0,1.0,False,False,halves,cos
+WISDM,B,wisnet,0.06065359477124212,34,1.0,1.0,False,False,halves,cos
+WISDM,B,hdl_full,1.2008169934640538,34,1.0,1.0,False,False,halves,cos
+WISDM,B,blstm,5.202581699346406,34,1.0,1.0,False,False,halves,cos
+WISDM,B,amccnn_full,-3.920098039215682,34,1.0,1.0,False,False,halves,cos
+WISDM,B,cnnlstm,3.3530392156862723,34,1.0,1.0,False,False,halves,cos
+WISDM,B,deepconvlstm,1.8910130718954254,34,1.0,1.0,False,False,halves,cos
+WISDM,B,smodnn_full,3.220261437908497,34,1.0,1.0,False,False,halves,cos
+WISDM,B,idnet_full,1.0106470588235292,34,1.0,1.0,False,False,halves,cos
+WISDM,B,protonet,-0.6189411764705873,34,1.0,1.0,False,False,halves,cos
+WISDM,B,matching_full,-0.9213823529411758,34,1.0,1.0,False,False,halves,cos
+WISDM,F,mccnngru,-3.626666666666667,36,1.0,1.0,False,False,halves,cos
+WISDM,F,wisnet,3.478888888888887,36,1.0,1.0,False,False,halves,cos
+WISDM,F,hdl_full,7.323333333333328,36,1.0,1.0,False,False,halves,cos
+WISDM,F,blstm,2.2899999999999987,36,1.0,1.0,False,False,halves,cos
+WISDM,F,amccnn_full,-3.7550000000000017,36,1.0,1.0,False,False,halves,cos
+WISDM,F,cnnlstm,5.125555555555554,36,1.0,1.0,False,False,halves,cos
+WISDM,F,deepconvlstm,5.95111111111111,36,1.0,1.0,False,False,halves,cos
+WISDM,F,smodnn_full,7.644444444444442,36,1.0,1.0,False,False,halves,cos
+WISDM,F,idnet_full,6.445555555555554,36,1.0,1.0,False,False,halves,cos
+WISDM,F,protonet,3.763888888888889,36,1.0,1.0,False,False,halves,cos
+WISDM,F,matching_full,-2.9850000000000003,36,1.0,1.0,False,False,halves,cos
+WISDM,H-har-k1,mccnngru,-7.418326797385619,34,1.0,1.0,False,False,halves,cos
+WISDM,H-har-k1,wisnet,-4.642934640522875,34,1.0,1.0,False,False,halves,cos
+WISDM,H-har-k1,hdl_full,-2.7813333333333343,34,1.0,1.0,False,False,halves,cos
+WISDM,H-har-k1,blstm,2.3620326797385656,34,1.0,1.0,False,False,halves,cos
+WISDM,H-har-k1,amccnn_full,-8.229895424836602,34,1.0,1.0,False,False,halves,cos
+WISDM,H-har-k1,cnnlstm,-0.3087516339869288,34,1.0,1.0,False,False,halves,cos
+WISDM,H-har-k1,deepconvlstm,-1.6042745098039195,34,1.0,1.0,False,False,halves,cos
+WISDM,H-har-k1,smodnn_full,-0.3337189542483633,34,1.0,1.0,False,False,halves,cos
+WISDM,H-har-k1,idnet_full,-0.15105882352941016,34,1.0,1.0,False,False,halves,cos
+WISDM,H-har-k1,protonet,-3.8349999999999995,34,1.0,1.0,False,False,halves,cos
+WISDM,H-har-k1,matching_full,-4.188117647058823,34,1.0,1.0,False,False,halves,cos
+WISDM,H-gait-k1,mccnngru,-8.228333333333333,36,0.15758281057576207,0.6515980595484828,False,False,halves,cos
+WISDM,H-gait-k1,wisnet,-2.3794444444444456,36,1.0,1.0,False,False,halves,cos
+WISDM,H-gait-k1,hdl_full,0.9083333333333327,36,1.0,1.0,False,False,halves,cos
+WISDM,H-gait-k1,blstm,-3.5405555555555557,36,1.0,1.0,False,False,halves,cos
+WISDM,H-gait-k1,amccnn_full,-9.886111111111113,36,1.0,1.0,False,False,halves,cos
+WISDM,H-gait-k1,cnnlstm,-2.690000000000001,36,1.0,1.0,False,False,halves,cos
+WISDM,H-gait-k1,deepconvlstm,0.33166666666666533,36,1.0,1.0,False,False,halves,cos
+WISDM,H-gait-k1,smodnn_full,-2.4983333333333344,36,1.0,1.0,False,False,halves,cos
+WISDM,H-gait-k1,idnet_full,-2.7166666666666663,36,1.0,1.0,False,False,halves,cos
+WISDM,H-gait-k1,protonet,-4.931111111111112,36,1.0,1.0,False,False,halves,cos
+WISDM,H-gait-k1,matching_full,-1.9383333333333335,36,1.0,1.0,False,False,halves,cos
+SGRD-390,S-5,mccnngru,-1.8331282051282058,390,0.12947592346885717,0.4722333900960477,False,False,halves,cos
+SGRD-390,S-5,wisnet,2.0711794871794873,390,0.26799436944654675,0.8104141727007516,False,False,halves,cos
+SGRD-390,S-5,hdl_full,4.478666666666667,390,0.022239970302152193,0.10037072015084711,True,False,halves,cos
+SGRD-390,S-5,blstm,1.0555384615384598,390,0.26799436944654675,0.8104141727007516,False,False,halves,cos
+SGRD-390,S-5,amccnn_full,-0.9337948717948733,390,0.2704318107100338,0.8104141727007516,False,False,halves,cos
+SGRD-390,S-5,cnnlstm,4.455846153846154,390,0.03277400893174758,0.14401152395218306,True,False,halves,cos
+SGRD-390,S-5,deepconvlstm,8.635487179487178,390,0.019639834755804456,0.08948363663087822,True,False,halves,cos
+SGRD-390,S-5,smodnn_full,7.617692307692307,390,0.017955285165003332,0.0827469909690854,True,False,halves,cos
+SGRD-390,S-5,idnet_full,16.702512820512823,390,0.00122138881271903,0.0061220169415791585,True,True,halves,cos
+SGRD-390,S-5,protonet,10.927589743589744,390,0.00809469046133303,0.03861325003704425,True,True,halves,cos
+SGRD-390,S-5,matching_full,13.602410256410257,390,0.005246842191991903,0.025375248079985313,True,True,halves,cos
+SGRD-390,S-5-k1,mccnngru,-5.149384615384616,390,0.13630340273577676,0.48631516728738744,False,False,halves,cos
+SGRD-390,S-5-k1,wisnet,4.817230769230768,390,0.26799436944654675,0.8104141727007516,False,False,halves,cos
+SGRD-390,S-5-k1,hdl_full,10.432461538461538,390,0.0008831965022546055,0.004396989414986149,True,True,halves,cos
+SGRD-390,S-5-k1,blstm,3.791282051282051,390,0.13630340273577676,0.48631516728738744,False,False,halves,cos
+SGRD-390,S-5-k1,amccnn_full,-2.522820512820513,390,0.2704318107100338,0.8104141727007516,False,False,halves,cos
+SGRD-390,S-5-k1,cnnlstm,8.161179487179487,390,0.04670852417862192,0.19546822230300426,True,False,halves,cos
+SGRD-390,S-5-k1,deepconvlstm,15.892410256410258,390,0.017955285165003332,0.0827469909690854,True,False,halves,cos
+SGRD-390,S-5-k1,smodnn_full,11.180615384615384,390,0.03277400893174758,0.14401152395218306,True,False,halves,cos
+SGRD-390,S-5-k1,idnet_full,22.78769230769231,390,0.0016724650078013394,0.008254917746157402,True,True,halves,cos
+SGRD-390,S-5-k1,protonet,15.242820512820513,390,0.00953504864070254,0.04524751041381453,True,True,halves,cos
+SGRD-390,S-5-k1,matching_full,20.39676923076923,390,0.002708832197330633,0.013268044265616695,True,True,halves,cos
+SGRD-390,S-50,mccnngru,-10.250769230769226,390,0.06527115724481743,0.2643385736866821,False,False,halves,cos
+SGRD-390,S-50,wisnet,5.958169230769228,390,0.26799436944654675,0.8104141727007516,False,False,halves,cos
+SGRD-390,S-50,hdl_full,13.22500512820513,390,0.03277400893174758,0.14401152395218306,True,False,halves,cos
+SGRD-390,S-50,blstm,3.89492307692308,390,0.26799436944654675,0.8104141727007516,False,False,halves,cos
+SGRD-390,S-50,amccnn_full,-5.411394871794875,390,0.26799436944654675,0.8104141727007516,False,False,halves,cos
+SGRD-390,S-50,cnnlstm,16.29669230769231,390,0.03277400893174758,0.14401152395218306,True,False,halves,cos
+SGRD-390,S-50,deepconvlstm,27.058841025641026,390,0.012765142094628508,0.060201475465132985,True,False,halves,cos
+SGRD-390,S-50,smodnn_full,23.30918974358974,390,0.01946546019546573,0.08948363663087822,True,False,halves,cos
+SGRD-390,S-50,idnet_full,41.97681538461538,390,0.000904543753481893,0.004527443419153403,True,True,halves,cos
+SGRD-390,S-50,protonet,34.26984102564103,390,0.007240411722095946,0.03488111171439807,True,True,halves,cos
+SGRD-390,S-50,matching_full,38.96987179487179,390,0.0012182238051682505,0.0061220169415791585,True,True,halves,cos
+UCI HAR,B,mccnngru,0.7035555555555528,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,B,wisnet,0.9792592592592544,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,B,hdl_full,1.1597037037036997,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,B,blstm,1.9512962962962916,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,B,amccnn_full,0.36862962962962553,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,B,cnnlstm,4.323777777777775,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,B,deepconvlstm,4.820296296296292,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,B,smodnn_full,3.982370370370364,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,B,idnet_full,4.691999999999998,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,B,protonet,2.471133333333331,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,B,matching_full,1.6791333333333343,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,F,mccnngru,-4.13466666666667,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,F,wisnet,2.6999999999999975,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,F,hdl_full,9.004,30,0.5869368427306602,1.0,False,False,halves,tuned
+UCI HAR,F,blstm,12.318,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,F,amccnn_full,3.622666666666663,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,F,cnnlstm,14.101999999999999,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,F,deepconvlstm,18.81133333333333,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,F,smodnn_full,15.368666666666664,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,F,idnet_full,13.613999999999999,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,F,protonet,7.977333333333332,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,F,matching_full,7.476000000000001,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-har-k1,mccnngru,1.697007407407405,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-har-k1,wisnet,1.0486370370370304,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-har-k1,hdl_full,1.0691185185185128,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-har-k1,blstm,2.14726666666666,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-har-k1,amccnn_full,0.6603777777777703,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-har-k1,cnnlstm,4.308748148148144,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-har-k1,deepconvlstm,4.778748148148149,30,0.7805901129442898,1.0,False,False,halves,tuned
+UCI HAR,H-har-k1,smodnn_full,3.1960814814814777,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-har-k1,idnet_full,10.007066666666667,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-har-k1,protonet,2.147099999999999,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-har-k1,matching_full,1.9605999999999975,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-gait-k1,mccnngru,-3.407333333333333,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-gait-k1,wisnet,-1.0473333333333352,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-gait-k1,hdl_full,8.563999999999998,30,0.21745412252172497,0.8824893015672652,False,False,halves,tuned
+UCI HAR,H-gait-k1,blstm,6.37133333333333,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-gait-k1,amccnn_full,-0.5946666666666708,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-gait-k1,cnnlstm,11.50733333333333,30,0.5242070461569491,1.0,False,False,halves,tuned
+UCI HAR,H-gait-k1,deepconvlstm,11.081999999999999,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-gait-k1,smodnn_full,11.340666666666662,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-gait-k1,idnet_full,13.373999999999997,30,0.4740898570603936,1.0,False,False,halves,tuned
+UCI HAR,H-gait-k1,protonet,3.3319999999999994,30,1.0,1.0,False,False,halves,tuned
+UCI HAR,H-gait-k1,matching_full,1.7886666666666657,30,1.0,1.0,False,False,halves,tuned
+WISDM,B,mccnngru,-4.46418300653595,34,1.0,1.0,False,False,halves,tuned
+WISDM,B,wisnet,-0.5357843137254906,34,1.0,1.0,False,False,halves,tuned
+WISDM,B,hdl_full,0.5286274509803908,34,1.0,1.0,False,False,halves,tuned
+WISDM,B,blstm,3.247777777777775,34,1.0,1.0,False,False,halves,tuned
+WISDM,B,amccnn_full,-4.726960784313725,34,1.0,1.0,False,False,halves,tuned
+WISDM,B,cnnlstm,0.8974183006535966,34,1.0,1.0,False,False,halves,tuned
+WISDM,B,deepconvlstm,1.0507189542483646,34,1.0,1.0,False,False,halves,tuned
+WISDM,B,smodnn_full,0.7248366013071887,34,1.0,1.0,False,False,halves,tuned
+WISDM,B,idnet_full,1.0106470588235292,34,1.0,1.0,False,False,halves,tuned
+WISDM,B,protonet,-0.6189411764705873,34,1.0,1.0,False,False,halves,tuned
+WISDM,B,matching_full,-0.9213823529411758,34,1.0,1.0,False,False,halves,tuned
+WISDM,F,mccnngru,-5.351666666666666,36,1.0,1.0,False,False,halves,tuned
+WISDM,F,wisnet,-2.772777777777777,36,1.0,1.0,False,False,halves,tuned
+WISDM,F,hdl_full,4.708888888888888,36,1.0,1.0,False,False,halves,tuned
+WISDM,F,blstm,3.783888888888888,36,1.0,1.0,False,False,halves,tuned
+WISDM,F,amccnn_full,-7.804444444444446,36,1.0,1.0,False,False,halves,tuned
+WISDM,F,cnnlstm,0.7977777777777761,36,1.0,1.0,False,False,halves,tuned
+WISDM,F,deepconvlstm,4.742222222222221,36,1.0,1.0,False,False,halves,tuned
+WISDM,F,smodnn_full,4.359444444444441,36,1.0,1.0,False,False,halves,tuned
+WISDM,F,idnet_full,6.445555555555554,36,1.0,1.0,False,False,halves,tuned
+WISDM,F,protonet,3.763888888888889,36,1.0,1.0,False,False,halves,tuned
+WISDM,F,matching_full,-2.9850000000000003,36,1.0,1.0,False,False,halves,tuned
+WISDM,H-har-k1,mccnngru,-7.05956862745098,34,1.0,1.0,False,False,halves,tuned
+WISDM,H-har-k1,wisnet,-4.3324444444444445,34,1.0,1.0,False,False,halves,tuned
+WISDM,H-har-k1,hdl_full,-2.4935555555555573,34,1.0,1.0,False,False,halves,tuned
+WISDM,H-har-k1,blstm,2.0516732026143814,34,1.0,1.0,False,False,halves,tuned
+WISDM,H-har-k1,amccnn_full,-8.272803921568622,34,0.9145059259766315,1.0,False,False,halves,tuned
+WISDM,H-har-k1,cnnlstm,-0.7725424836601282,34,1.0,1.0,False,False,halves,tuned
+WISDM,H-har-k1,deepconvlstm,-2.186202614379083,34,1.0,1.0,False,False,halves,tuned
+WISDM,H-har-k1,smodnn_full,-1.0613006535947707,34,1.0,1.0,False,False,halves,tuned
+WISDM,H-har-k1,idnet_full,-0.15105882352941016,34,1.0,1.0,False,False,halves,tuned
+WISDM,H-har-k1,protonet,-3.8349999999999995,34,1.0,1.0,False,False,halves,tuned
+WISDM,H-har-k1,matching_full,-4.188117647058823,34,1.0,1.0,False,False,halves,tuned
+WISDM,H-gait-k1,mccnngru,-7.3261111111111115,36,0.32841769441637464,1.0,False,False,halves,tuned
+WISDM,H-gait-k1,wisnet,-1.97888888888889,36,1.0,1.0,False,False,halves,tuned
+WISDM,H-gait-k1,hdl_full,1.8322222222222218,36,1.0,1.0,False,False,halves,tuned
+WISDM,H-gait-k1,blstm,-2.735000000000001,36,1.0,1.0,False,False,halves,tuned
+WISDM,H-gait-k1,amccnn_full,-8.727222222222226,36,1.0,1.0,False,False,halves,tuned
+WISDM,H-gait-k1,cnnlstm,-2.303888888888891,36,1.0,1.0,False,False,halves,tuned
+WISDM,H-gait-k1,deepconvlstm,0.589444444444442,36,1.0,1.0,False,False,halves,tuned
+WISDM,H-gait-k1,smodnn_full,-1.6533333333333333,36,1.0,1.0,False,False,halves,tuned
+WISDM,H-gait-k1,idnet_full,-2.7166666666666663,36,1.0,1.0,False,False,halves,tuned
+WISDM,H-gait-k1,protonet,-4.931111111111112,36,1.0,1.0,False,False,halves,tuned
+WISDM,H-gait-k1,matching_full,-1.9383333333333335,36,1.0,1.0,False,False,halves,tuned
+SGRD-390,S-5,mccnngru,-1.8947179487179495,390,0.11012297205820874,0.41384995222048565,False,False,halves,tuned
+SGRD-390,S-5,wisnet,1.4585128205128204,390,0.4537666260036968,1.0,False,False,halves,tuned
+SGRD-390,S-5,hdl_full,3.8475897435897446,390,0.03425252104325609,0.15112703613597206,True,False,halves,tuned
+SGRD-390,S-5,blstm,0.9823589743589729,390,0.437111954409691,1.0,False,False,halves,tuned
+SGRD-390,S-5,amccnn_full,-0.8884102564102565,390,0.4537666260036968,1.0,False,False,halves,tuned
+SGRD-390,S-5,cnnlstm,4.751794871794872,390,0.0376110905317145,0.16293604965435005,True,False,halves,tuned
+SGRD-390,S-5,deepconvlstm,7.80097435897436,390,0.028741052759815436,0.1289973129303829,True,False,halves,tuned
+SGRD-390,S-5,smodnn_full,5.6,390,0.03425252104325609,0.15112703613597206,True,False,halves,tuned
+SGRD-390,S-5,idnet_full,16.702512820512823,390,0.00122138881271903,0.0061220169415791585,True,True,halves,tuned
+SGRD-390,S-5,protonet,10.927589743589744,390,0.00809469046133303,0.03861325003704425,True,True,halves,tuned
+SGRD-390,S-5,matching_full,13.602410256410257,390,0.005246842191991903,0.025375248079985313,True,True,halves,tuned
+SGRD-390,S-5-k1,mccnngru,-5.140051282051283,390,0.1190473787664072,0.4188441757678528,False,False,halves,tuned
+SGRD-390,S-5-k1,wisnet,5.025128205128205,390,0.20360839595843333,0.6342154127873969,False,False,halves,tuned
+SGRD-390,S-5-k1,hdl_full,10.623999999999999,390,0.0010167856909981054,0.0050516300972565115,True,True,halves,tuned
+SGRD-390,S-5-k1,blstm,3.9357948717948714,390,0.11012297205820874,0.41384995222048565,False,False,halves,tuned
+SGRD-390,S-5-k1,amccnn_full,-2.3147179487179486,390,0.4537666260036968,1.0,False,False,halves,tuned
+SGRD-390,S-5-k1,cnnlstm,8.926564102564102,390,0.0376110905317145,0.16293604965435005,True,False,halves,tuned
+SGRD-390,S-5-k1,deepconvlstm,16.124410256410258,390,0.016654825465012953,0.07701253331787399,True,False,halves,tuned
+SGRD-390,S-5-k1,smodnn_full,11.227641025641027,390,0.03425252104325609,0.15112703613597206,True,False,halves,tuned
+SGRD-390,S-5-k1,idnet_full,22.78769230769231,390,0.0016724650078013394,0.008254917746157402,True,True,halves,tuned
+SGRD-390,S-5-k1,protonet,15.242820512820513,390,0.00953504864070254,0.04524751041381453,True,True,halves,tuned
+SGRD-390,S-5-k1,matching_full,20.39676923076923,390,0.002708832197330633,0.013268044265616695,True,True,halves,tuned
+SGRD-390,S-50,mccnngru,-9.025912820512815,390,0.11012297205820874,0.41384995222048565,False,False,halves,tuned
+SGRD-390,S-50,wisnet,4.686138461538463,390,0.4537666260036968,1.0,False,False,halves,tuned
+SGRD-390,S-50,hdl_full,10.682656410256412,390,0.045598135404952236,0.1937366783271205,True,False,halves,tuned
+SGRD-390,S-50,blstm,7.668974358974355,390,0.057081299299684196,0.23306326742900213,False,False,halves,tuned
+SGRD-390,S-50,amccnn_full,-4.440820512820518,390,0.4537666260036968,1.0,False,False,halves,tuned
+SGRD-390,S-50,cnnlstm,14.520533333333335,390,0.04524167491142944,0.1919018269176216,True,False,halves,tuned
+SGRD-390,S-50,deepconvlstm,27.30970256410256,390,0.013119333059231618,0.061826156805815775,True,False,halves,tuned
+SGRD-390,S-50,smodnn_full,20.648071794871793,390,0.03150179602135364,0.141434194540479,True,False,halves,tuned
+SGRD-390,S-50,idnet_full,41.97681538461538,390,0.0009328107457782022,0.004668926026001947,True,True,halves,tuned
+SGRD-390,S-50,protonet,34.26984102564103,390,0.007240411722095946,0.03488111171439807,True,True,halves,tuned
+SGRD-390,S-50,matching_full,38.96987179487179,390,0.0012182238051682505,0.0061220169415791585,True,True,halves,tuned
+UCI HAR,B,mccnngru,0.889999999999998,30,1.0,1.0,False,False,halves,reported
+UCI HAR,B,wisnet,0.4615333333333337,30,1.0,1.0,False,False,halves,reported
+UCI HAR,B,hdl_full,1.1194999999999997,30,1.0,1.0,False,False,halves,reported
+UCI HAR,B,blstm,1.7606999999999984,30,1.0,1.0,False,False,halves,reported
+UCI HAR,B,amccnn_full,-0.30063333333333564,30,1.0,1.0,False,False,halves,reported
+UCI HAR,B,cnnlstm,4.277266666666665,30,1.0,1.0,False,False,halves,reported
+UCI HAR,B,deepconvlstm,4.4783,30,0.8649963782568565,1.0,False,False,halves,reported
+UCI HAR,B,smodnn_full,2.6329999999999996,30,1.0,1.0,False,False,halves,reported
+UCI HAR,B,idnet_full,4.691999999999998,30,1.0,1.0,False,False,halves,reported
+UCI HAR,B,protonet,2.471133333333331,30,1.0,1.0,False,False,halves,reported
+UCI HAR,B,matching_full,1.6791333333333343,30,1.0,1.0,False,False,halves,reported
+UCI HAR,F,mccnngru,-2.8606666666666674,30,1.0,1.0,False,False,halves,reported
+UCI HAR,F,wisnet,2.9639999999999986,30,1.0,1.0,False,False,halves,reported
+UCI HAR,F,hdl_full,8.988666666666665,30,1.0,1.0,False,False,halves,reported
+UCI HAR,F,blstm,13.121333333333334,30,1.0,1.0,False,False,halves,reported
+UCI HAR,F,amccnn_full,2.6866666666666656,30,1.0,1.0,False,False,halves,reported
+UCI HAR,F,cnnlstm,13.21133333333333,30,1.0,1.0,False,False,halves,reported
+UCI HAR,F,deepconvlstm,18.906000000000002,30,1.0,1.0,False,False,halves,reported
+UCI HAR,F,smodnn_full,15.587333333333332,30,1.0,1.0,False,False,halves,reported
+UCI HAR,F,idnet_full,13.613999999999999,30,1.0,1.0,False,False,halves,reported
+UCI HAR,F,protonet,7.977333333333332,30,1.0,1.0,False,False,halves,reported
+UCI HAR,F,matching_full,7.476000000000001,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-har-k1,mccnngru,1.7020333333333335,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-har-k1,wisnet,1.1444666666666659,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-har-k1,hdl_full,1.1956999999999975,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-har-k1,blstm,2.112933333333333,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-har-k1,amccnn_full,0.5165333333333315,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-har-k1,cnnlstm,4.380033333333332,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-har-k1,deepconvlstm,4.715833333333332,30,0.7524575754481981,1.0,False,False,halves,reported
+UCI HAR,H-har-k1,smodnn_full,2.648366666666665,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-har-k1,idnet_full,10.007066666666667,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-har-k1,protonet,2.147099999999999,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-har-k1,matching_full,1.9605999999999975,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-gait-k1,mccnngru,-1.338,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-gait-k1,wisnet,-1.4220000000000017,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-gait-k1,hdl_full,8.794666666666668,30,0.24860838997664592,0.9948659531996773,False,False,halves,reported
+UCI HAR,H-gait-k1,blstm,6.816,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-gait-k1,amccnn_full,-0.10533333333333464,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-gait-k1,cnnlstm,11.987333333333334,30,0.47014019207580904,1.0,False,False,halves,reported
+UCI HAR,H-gait-k1,deepconvlstm,11.642000000000001,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-gait-k1,smodnn_full,13.606666666666666,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-gait-k1,idnet_full,13.373999999999997,30,0.47014019207580904,1.0,False,False,halves,reported
+UCI HAR,H-gait-k1,protonet,3.3319999999999994,30,1.0,1.0,False,False,halves,reported
+UCI HAR,H-gait-k1,matching_full,1.7886666666666657,30,1.0,1.0,False,False,halves,reported
+WISDM,B,mccnngru,-4.748647058823529,34,1.0,1.0,False,False,halves,reported
+WISDM,B,wisnet,-1.6182647058823516,34,1.0,1.0,False,False,halves,reported
+WISDM,B,hdl_full,0.20541176470588365,34,1.0,1.0,False,False,halves,reported
+WISDM,B,blstm,2.8029411764705894,34,1.0,1.0,False,False,halves,reported
+WISDM,B,amccnn_full,-5.065588235294118,34,1.0,1.0,False,False,halves,reported
+WISDM,B,cnnlstm,0.9017647058823532,34,1.0,1.0,False,False,halves,reported
+WISDM,B,deepconvlstm,0.7517058823529429,34,1.0,1.0,False,False,halves,reported
+WISDM,B,smodnn_full,0.6623529411764719,34,1.0,1.0,False,False,halves,reported
+WISDM,B,idnet_full,1.0106470588235292,34,1.0,1.0,False,False,halves,reported
+WISDM,B,protonet,-0.6189411764705873,34,1.0,1.0,False,False,halves,reported
+WISDM,B,matching_full,-0.9213823529411758,34,1.0,1.0,False,False,halves,reported
+WISDM,F,mccnngru,-5.868333333333335,36,1.0,1.0,False,False,halves,reported
+WISDM,F,wisnet,-2.4877777777777776,36,1.0,1.0,False,False,halves,reported
+WISDM,F,hdl_full,4.010555555555555,36,1.0,1.0,False,False,halves,reported
+WISDM,F,blstm,1.2427777777777778,36,1.0,1.0,False,False,halves,reported
+WISDM,F,amccnn_full,-7.228333333333333,36,1.0,1.0,False,False,halves,reported
+WISDM,F,cnnlstm,-1.7638888888888888,36,1.0,1.0,False,False,halves,reported
+WISDM,F,deepconvlstm,3.586666666666666,36,1.0,1.0,False,False,halves,reported
+WISDM,F,smodnn_full,2.4183333333333343,36,1.0,1.0,False,False,halves,reported
+WISDM,F,idnet_full,6.445555555555554,36,1.0,1.0,False,False,halves,reported
+WISDM,F,protonet,3.763888888888889,36,1.0,1.0,False,False,halves,reported
+WISDM,F,matching_full,-2.9850000000000003,36,1.0,1.0,False,False,halves,reported
+WISDM,H-har-k1,mccnngru,-7.037764705882351,34,1.0,1.0,False,False,halves,reported
+WISDM,H-har-k1,wisnet,-4.36591176470588,34,1.0,1.0,False,False,halves,reported
+WISDM,H-har-k1,hdl_full,-2.406999999999999,34,1.0,1.0,False,False,halves,reported
+WISDM,H-har-k1,blstm,2.1284411764705893,34,1.0,1.0,False,False,halves,reported
+WISDM,H-har-k1,amccnn_full,-8.469794117647055,34,0.858633242455543,1.0,False,False,halves,reported
+WISDM,H-har-k1,cnnlstm,-1.1508235294117637,34,1.0,1.0,False,False,halves,reported
+WISDM,H-har-k1,deepconvlstm,-2.212235294117646,34,1.0,1.0,False,False,halves,reported
+WISDM,H-har-k1,smodnn_full,-1.24641176470588,34,1.0,1.0,False,False,halves,reported
+WISDM,H-har-k1,idnet_full,-0.15105882352941016,34,1.0,1.0,False,False,halves,reported
+WISDM,H-har-k1,protonet,-3.8349999999999995,34,1.0,1.0,False,False,halves,reported
+WISDM,H-har-k1,matching_full,-4.188117647058823,34,1.0,1.0,False,False,halves,reported
+WISDM,H-gait-k1,mccnngru,-6.932222222222222,36,0.3344947484462872,1.0,False,False,halves,reported
+WISDM,H-gait-k1,wisnet,-1.6588888888888889,36,1.0,1.0,False,False,halves,reported
+WISDM,H-gait-k1,hdl_full,2.013888888888889,36,1.0,1.0,False,False,halves,reported
+WISDM,H-gait-k1,blstm,-2.3883333333333328,36,1.0,1.0,False,False,halves,reported
+WISDM,H-gait-k1,amccnn_full,-7.403333333333334,36,1.0,1.0,False,False,halves,reported
+WISDM,H-gait-k1,cnnlstm,-1.719444444444444,36,1.0,1.0,False,False,halves,reported
+WISDM,H-gait-k1,deepconvlstm,1.4405555555555551,36,1.0,1.0,False,False,halves,reported
+WISDM,H-gait-k1,smodnn_full,-1.2916666666666667,36,1.0,1.0,False,False,halves,reported
+WISDM,H-gait-k1,idnet_full,-2.7166666666666663,36,1.0,1.0,False,False,halves,reported
+WISDM,H-gait-k1,protonet,-4.931111111111112,36,1.0,1.0,False,False,halves,reported
+WISDM,H-gait-k1,matching_full,-1.9383333333333335,36,1.0,1.0,False,False,halves,reported
+SGRD-390,S-5,mccnngru,1.3981025641025642,390,0.27068906361770956,0.7317213700978247,False,False,halves,reported
+SGRD-390,S-5,wisnet,4.8674871794871795,390,0.03260745328455283,0.14060882355638635,True,False,halves,reported
+SGRD-390,S-5,hdl_full,7.242102564102565,390,0.007449237245418454,0.0356061022613417,True,True,halves,reported
+SGRD-390,S-5,blstm,5.888871794871796,390,0.005800121973727454,0.027934112789275822,True,True,halves,reported
+SGRD-390,S-5,amccnn_full,1.1380000000000001,390,0.37327983924038616,0.8761542731792304,False,False,halves,reported
+SGRD-390,S-5,cnnlstm,6.727435897435897,390,0.01347354918495673,0.06231012395424767,True,False,halves,reported
+SGRD-390,S-5,deepconvlstm,12.168666666666667,390,0.01278152522923294,0.05970688619374066,True,False,halves,reported
+SGRD-390,S-5,smodnn_full,7.74825641025641,390,0.014598178265183576,0.06714508526173052,True,False,halves,reported
+SGRD-390,S-5,idnet_full,16.702512820512823,390,0.00122138881271903,0.0061220169415791585,True,True,halves,reported
+SGRD-390,S-5,protonet,10.927589743589744,390,0.007449237245418454,0.0356061022613417,True,True,halves,reported
+SGRD-390,S-5,matching_full,13.602410256410257,390,0.005246842191991903,0.025375248079985313,True,True,halves,reported
+SGRD-390,S-5-k1,mccnngru,-4.968358974358974,390,0.1243124737342683,0.4247795070381579,False,False,halves,reported
+SGRD-390,S-5-k1,wisnet,5.271794871794872,390,0.14871556652423296,0.47819268882449417,False,False,halves,reported
+SGRD-390,S-5-k1,hdl_full,10.726871794871794,390,0.0009814224902152308,0.004877546569675375,True,True,halves,reported
+SGRD-390,S-5-k1,blstm,5.020358974358975,390,0.04128467615923718,0.17305921287043904,True,False,halves,reported
+SGRD-390,S-5-k1,amccnn_full,-2.1095897435897437,390,0.37327983924038616,0.8761542731792304,False,False,halves,reported
+SGRD-390,S-5-k1,cnnlstm,9.092051282051282,390,0.030897339651058103,0.13443234225719414,True,False,halves,reported
+SGRD-390,S-5-k1,deepconvlstm,16.718102564102566,390,0.01278152522923294,0.05970688619374066,True,False,halves,reported
+SGRD-390,S-5-k1,smodnn_full,11.703692307692307,390,0.025648139513363866,0.11361295952402813,True,False,halves,reported
+SGRD-390,S-5-k1,idnet_full,22.78769230769231,390,0.0016724650078013394,0.008254917746157402,True,True,halves,reported
+SGRD-390,S-5-k1,protonet,15.242820512820513,390,0.00874046125397733,0.04147688454599665,True,True,halves,reported
+SGRD-390,S-5-k1,matching_full,20.39676923076923,390,0.002708832197330633,0.013268044265616695,True,True,halves,reported
+SGRD-390,S-50,mccnngru,-8.71102564102564,390,0.09818897115826294,0.358684232750411,False,False,halves,reported
+SGRD-390,S-50,wisnet,4.610676923076922,390,0.37327983924038616,0.8761542731792304,False,False,halves,reported
+SGRD-390,S-50,hdl_full,10.791030769230767,390,0.04069467457478411,0.17305921287043904,True,False,halves,reported
+SGRD-390,S-50,blstm,8.229964102564104,390,0.04928485807492062,0.1985389623119978,True,False,halves,reported
+SGRD-390,S-50,amccnn_full,-4.796117948717949,390,0.37327983924038616,0.8761542731792304,False,False,halves,reported
+SGRD-390,S-50,cnnlstm,13.89571282051282,390,0.04112093316766284,0.17305921287043904,True,False,halves,reported
+SGRD-390,S-50,deepconvlstm,26.654825641025646,390,0.01278152522923294,0.05970688619374066,True,False,halves,reported
+SGRD-390,S-50,smodnn_full,21.759097435897438,390,0.021053171827839064,0.09558849049692064,True,False,halves,reported
+SGRD-390,S-50,idnet_full,41.97681538461538,390,0.0009328107457782022,0.004668926026001947,True,True,halves,reported
+SGRD-390,S-50,protonet,34.26984102564103,390,0.006961934348169179,0.03353953049461353,True,True,halves,reported
+SGRD-390,S-50,matching_full,38.96987179487179,390,0.0012182238051682505,0.0061220169415791585,True,True,halves,reported
+UCI HAR,B,mccnngru,0.8899629629629603,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,B,wisnet,0.46151851851851283,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,B,hdl_full,1.1194444444444425,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,B,blstm,1.760703703703701,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,B,amccnn_full,-0.3007037037037103,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,B,cnnlstm,4.277296296296294,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,B,deepconvlstm,4.478370370370367,30,0.8649438118785275,1.0,False,False,matched,ridge
+UCI HAR,B,smodnn_full,2.6329259259259152,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,B,idnet_full,4.691999999999998,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,B,protonet,2.471133333333331,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,B,matching_full,1.6791333333333343,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,F,mccnngru,-2.5206666666666684,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,F,wisnet,3.451333333333334,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,F,hdl_full,9.015333333333333,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,F,blstm,13.187999999999999,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,F,amccnn_full,2.694,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,F,cnnlstm,13.309333333333335,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,F,deepconvlstm,19.145333333333337,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,F,smodnn_full,15.903999999999998,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,F,idnet_full,13.693999999999997,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,F,protonet,7.90733333333333,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,F,matching_full,7.929999999999999,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-har-k1,mccnngru,1.7020814814814775,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-har-k1,wisnet,1.1444888888888836,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-har-k1,hdl_full,1.1957111111111065,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-har-k1,blstm,2.1128962962962894,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-har-k1,amccnn_full,0.5164888888888828,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-har-k1,cnnlstm,4.3800814814814775,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-har-k1,deepconvlstm,4.715896296296296,30,0.7524034696940962,1.0,False,False,matched,ridge
+UCI HAR,H-har-k1,smodnn_full,2.648303703703698,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-har-k1,idnet_full,10.007066666666667,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-har-k1,protonet,2.147099999999999,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-har-k1,matching_full,1.9605999999999975,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-gait-k1,mccnngru,-1.8266666666666689,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-gait-k1,wisnet,-1.6500000000000032,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-gait-k1,hdl_full,8.753999999999998,30,0.42893304706898994,1.0,False,False,matched,ridge
+UCI HAR,H-gait-k1,blstm,6.997999999999996,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-gait-k1,amccnn_full,-0.3719999999999999,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-gait-k1,cnnlstm,12.265999999999993,30,0.5429444986269688,1.0,False,False,matched,ridge
+UCI HAR,H-gait-k1,deepconvlstm,11.908666666666665,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-gait-k1,smodnn_full,13.806666666666663,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-gait-k1,idnet_full,13.468666666666662,30,0.5763123714209509,1.0,False,False,matched,ridge
+UCI HAR,H-gait-k1,protonet,3.4119999999999986,30,1.0,1.0,False,False,matched,ridge
+UCI HAR,H-gait-k1,matching_full,1.8579999999999985,30,1.0,1.0,False,False,matched,ridge
+WISDM,B,mccnngru,-4.748692810457514,34,1.0,1.0,False,False,matched,ridge
+WISDM,B,wisnet,-1.618333333333334,34,1.0,1.0,False,False,matched,ridge
+WISDM,B,hdl_full,0.20545751633987017,34,1.0,1.0,False,False,matched,ridge
+WISDM,B,blstm,2.8029411764705867,34,1.0,1.0,False,False,matched,ridge
+WISDM,B,amccnn_full,-5.065588235294117,34,1.0,1.0,False,False,matched,ridge
+WISDM,B,cnnlstm,0.9018300653594762,34,1.0,1.0,False,False,matched,ridge
+WISDM,B,deepconvlstm,0.7516993464052298,34,1.0,1.0,False,False,matched,ridge
+WISDM,B,smodnn_full,0.6624183006535941,34,1.0,1.0,False,False,matched,ridge
+WISDM,B,idnet_full,1.0106470588235292,34,1.0,1.0,False,False,matched,ridge
+WISDM,B,protonet,-0.6189411764705873,34,1.0,1.0,False,False,matched,ridge
+WISDM,B,matching_full,-0.9213823529411758,34,1.0,1.0,False,False,matched,ridge
+WISDM,F,mccnngru,-6.463333333333333,36,0.06740206770650319,0.300773825703427,False,False,matched,ridge
+WISDM,F,wisnet,-2.422222222222222,36,1.0,1.0,False,False,matched,ridge
+WISDM,F,hdl_full,9.339444444444444,36,0.06755963750609505,0.301402716699955,False,False,matched,ridge
+WISDM,F,blstm,5.139999999999997,36,0.834963881608686,1.0,False,False,matched,ridge
+WISDM,F,amccnn_full,-7.981666666666666,36,0.3707532917963767,1.0,False,False,matched,ridge
+WISDM,F,cnnlstm,3.157777777777776,36,1.0,1.0,False,False,matched,ridge
+WISDM,F,deepconvlstm,12.38888888888889,36,0.47630035114828284,1.0,False,False,matched,ridge
+WISDM,F,smodnn_full,8.263333333333334,36,0.834963881608686,1.0,False,False,matched,ridge
+WISDM,F,idnet_full,7.416111111111111,36,1.0,1.0,False,False,matched,ridge
+WISDM,F,protonet,12.538888888888888,36,0.015544957507285457,0.07390319484237758,True,False,matched,ridge
+WISDM,F,matching_full,1.1688888888888889,36,1.0,1.0,False,False,matched,ridge
+WISDM,H-har-k1,mccnngru,-7.037771241830065,34,1.0,1.0,False,False,matched,ridge
+WISDM,H-har-k1,wisnet,-4.365418300653594,34,1.0,1.0,False,False,matched,ridge
+WISDM,H-har-k1,hdl_full,-2.407444444444446,34,1.0,1.0,False,False,matched,ridge
+WISDM,H-har-k1,blstm,2.128960784313728,34,1.0,1.0,False,False,matched,ridge
+WISDM,H-har-k1,amccnn_full,-8.469732026143788,34,0.7588009345693889,1.0,False,False,matched,ridge
+WISDM,H-har-k1,cnnlstm,-1.1509084967320264,34,1.0,1.0,False,False,matched,ridge
+WISDM,H-har-k1,deepconvlstm,-2.210843137254899,34,1.0,1.0,False,False,matched,ridge
+WISDM,H-har-k1,smodnn_full,-1.246431372549018,34,1.0,1.0,False,False,matched,ridge
+WISDM,H-har-k1,idnet_full,-0.15105882352941016,34,1.0,1.0,False,False,matched,ridge
+WISDM,H-har-k1,protonet,-3.8349999999999995,34,1.0,1.0,False,False,matched,ridge
+WISDM,H-har-k1,matching_full,-4.188117647058823,34,1.0,1.0,False,False,matched,ridge
+WISDM,H-gait-k1,mccnngru,-5.395555555555557,36,0.4251753162181693,1.0,False,False,matched,ridge
+WISDM,H-gait-k1,wisnet,-0.5733333333333346,36,1.0,1.0,False,False,matched,ridge
+WISDM,H-gait-k1,hdl_full,6.452222222222222,36,0.93910058486367,1.0,False,False,matched,ridge
+WISDM,H-gait-k1,blstm,1.177222222222221,36,1.0,1.0,False,False,matched,ridge
+WISDM,H-gait-k1,amccnn_full,-6.928333333333333,36,1.0,1.0,False,False,matched,ridge
+WISDM,H-gait-k1,cnnlstm,1.6711111111111103,36,1.0,1.0,False,False,matched,ridge
+WISDM,H-gait-k1,deepconvlstm,6.370000000000001,36,1.0,1.0,False,False,matched,ridge
+WISDM,H-gait-k1,smodnn_full,2.861111111111111,36,1.0,1.0,False,False,matched,ridge
+WISDM,H-gait-k1,idnet_full,0.5894444444444444,36,1.0,1.0,False,False,matched,ridge
+WISDM,H-gait-k1,protonet,-0.6038888888888881,36,1.0,1.0,False,False,matched,ridge
+WISDM,H-gait-k1,matching_full,-0.3738888888888885,36,1.0,1.0,False,False,matched,ridge
+SGRD-390,S-5,mccnngru,1.3981025641025633,390,0.2706890636177119,0.7317213700978262,False,False,matched,ridge
+SGRD-390,S-5,wisnet,4.867589743589744,390,0.03259760659752658,0.14056936201654172,True,False,matched,ridge
+SGRD-390,S-5,hdl_full,7.242102564102565,390,0.007449237245415602,0.03560610226134153,True,True,matched,ridge
+SGRD-390,S-5,blstm,5.888871794871794,390,0.005800121973727547,0.027934112789275763,True,True,matched,ridge
+SGRD-390,S-5,amccnn_full,1.1379999999999995,390,0.3732775074756218,0.8761496257987719,False,False,matched,ridge
+SGRD-390,S-5,cnnlstm,6.727384615384615,390,0.013477225150423159,0.06232646509217084,True,False,matched,ridge
+SGRD-390,S-5,deepconvlstm,12.168666666666663,390,0.01278152522923522,0.05970688619374072,True,False,matched,ridge
+SGRD-390,S-5,smodnn_full,7.74825641025641,390,0.014598178265179769,0.06714508526173064,True,False,matched,ridge
+SGRD-390,S-5,idnet_full,16.702512820512823,390,0.00122138881271903,0.0061220169415791585,True,True,matched,ridge
+SGRD-390,S-5,protonet,10.927589743589744,390,0.007449237245415602,0.03560610226134153,True,True,matched,ridge
+SGRD-390,S-5,matching_full,13.602410256410257,390,0.005246842191991903,0.025375248079985313,True,True,matched,ridge
+SGRD-390,S-5-k1,mccnngru,-4.968358974358975,390,0.12431247373424628,0.4247795070381574,False,False,matched,ridge
+SGRD-390,S-5-k1,wisnet,5.271794871794872,390,0.14873261505085653,0.4782369991735458,False,False,matched,ridge
+SGRD-390,S-5-k1,hdl_full,10.726871794871798,390,0.0009814224902151925,0.004877546569675381,True,True,matched,ridge
+SGRD-390,S-5-k1,blstm,5.020358974358973,390,0.041284676159246664,0.17305921287043888,True,False,matched,ridge
+SGRD-390,S-5-k1,amccnn_full,-2.109589743589744,390,0.3732775074756218,0.8761496257987719,False,False,matched,ridge
+SGRD-390,S-5-k1,cnnlstm,9.092051282051282,390,0.030897339651061024,0.13443234225719414,True,False,matched,ridge
+SGRD-390,S-5-k1,deepconvlstm,16.718102564102566,390,0.01278152522923522,0.05970688619374072,True,False,matched,ridge
+SGRD-390,S-5-k1,smodnn_full,11.703692307692307,390,0.02564813951337654,0.11361295952402813,True,False,matched,ridge
+SGRD-390,S-5-k1,idnet_full,22.78769230769231,390,0.0016724650078013394,0.008254917746157402,True,True,matched,ridge
+SGRD-390,S-5-k1,protonet,15.242820512820513,390,0.00874046125397733,0.04147688454599665,True,True,matched,ridge
+SGRD-390,S-5-k1,matching_full,20.39676923076923,390,0.002708832197330633,0.013268044265616695,True,True,matched,ridge
+SGRD-390,S-50,mccnngru,-8.711035897435893,390,0.09818832785350856,0.35868208820372555,False,False,matched,ridge
+SGRD-390,S-50,wisnet,4.610671794871796,390,0.3732775074756218,0.8761496257987719,False,False,matched,ridge
+SGRD-390,S-50,hdl_full,10.79103076923077,390,0.04069467457414943,0.17305921287043888,True,False,matched,ridge
+SGRD-390,S-50,blstm,8.229979487179484,390,0.04928668210902857,0.19854559618460088,True,False,matched,ridge
+SGRD-390,S-50,amccnn_full,-4.796123076923081,390,0.3732775074756218,0.8761496257987719,False,False,matched,ridge
+SGRD-390,S-50,cnnlstm,13.895692307692315,390,0.04112142446948081,0.17305921287043888,True,False,matched,ridge
+SGRD-390,S-50,deepconvlstm,26.654825641025646,390,0.01278152522923522,0.05970688619374072,True,False,matched,ridge
+SGRD-390,S-50,smodnn_full,21.759097435897434,390,0.02105317182876112,0.09558849049692064,True,False,matched,ridge
+SGRD-390,S-50,idnet_full,41.97681538461538,390,0.0009328107457782022,0.004668926026001947,True,True,matched,ridge
+SGRD-390,S-50,protonet,34.26984102564103,390,0.006961934348169179,0.03353953049461353,True,True,matched,ridge
+SGRD-390,S-50,matching_full,38.96987179487179,390,0.0012182238051682505,0.0061220169415791585,True,True,matched,ridge
+UCI HAR,B,mccnngru,2.02411111111111,30,1.0,1.0,False,False,matched,cos
+UCI HAR,B,wisnet,1.4402592592592542,30,1.0,1.0,False,False,matched,cos
+UCI HAR,B,hdl_full,1.6390370370370297,30,1.0,1.0,False,False,matched,cos
+UCI HAR,B,blstm,2.146222222222215,30,1.0,1.0,False,False,matched,cos
+UCI HAR,B,amccnn_full,0.7013333333333305,30,1.0,1.0,False,False,matched,cos
+UCI HAR,B,cnnlstm,4.988962962962962,30,1.0,1.0,False,False,matched,cos
+UCI HAR,B,deepconvlstm,5.043185185185179,30,0.5900340945500212,1.0,False,False,matched,cos
+UCI HAR,B,smodnn_full,2.5275555555555473,30,1.0,1.0,False,False,matched,cos
+UCI HAR,B,idnet_full,4.691999999999998,30,1.0,1.0,False,False,matched,cos
+UCI HAR,B,protonet,2.471133333333331,30,1.0,1.0,False,False,matched,cos
+UCI HAR,B,matching_full,1.6791333333333343,30,1.0,1.0,False,False,matched,cos
+UCI HAR,F,mccnngru,-3.156000000000003,30,1.0,1.0,False,False,matched,cos
+UCI HAR,F,wisnet,3.001333333333331,30,1.0,1.0,False,False,matched,cos
+UCI HAR,F,hdl_full,9.418,30,1.0,1.0,False,False,matched,cos
+UCI HAR,F,blstm,14.264666666666665,30,1.0,1.0,False,False,matched,cos
+UCI HAR,F,amccnn_full,4.7700000000000005,30,1.0,1.0,False,False,matched,cos
+UCI HAR,F,cnnlstm,16.56333333333333,30,1.0,1.0,False,False,matched,cos
+UCI HAR,F,deepconvlstm,18.014,30,1.0,1.0,False,False,matched,cos
+UCI HAR,F,smodnn_full,17.050666666666665,30,1.0,1.0,False,False,matched,cos
+UCI HAR,F,idnet_full,13.693999999999997,30,1.0,1.0,False,False,matched,cos
+UCI HAR,F,protonet,7.90733333333333,30,1.0,1.0,False,False,matched,cos
+UCI HAR,F,matching_full,7.929999999999999,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-har-k1,mccnngru,1.8033777777777718,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-har-k1,wisnet,1.274637037037034,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-har-k1,hdl_full,1.130748148148142,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-har-k1,blstm,2.029340740740732,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-har-k1,amccnn_full,0.6576370370370351,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-har-k1,cnnlstm,4.903970370370366,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-har-k1,deepconvlstm,5.325711111111108,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-har-k1,smodnn_full,2.3286740740740686,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-har-k1,idnet_full,10.007066666666667,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-har-k1,protonet,2.147099999999999,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-har-k1,matching_full,1.9605999999999975,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-gait-k1,mccnngru,-5.170000000000006,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-gait-k1,wisnet,-1.7953333333333352,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-gait-k1,hdl_full,7.801999999999996,30,0.4627152051407891,1.0,False,False,matched,cos
+UCI HAR,H-gait-k1,blstm,6.301999999999998,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-gait-k1,amccnn_full,-1.87866666666667,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-gait-k1,cnnlstm,10.218666666666667,30,0.8600292170227151,1.0,False,False,matched,cos
+UCI HAR,H-gait-k1,deepconvlstm,10.842666666666666,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-gait-k1,smodnn_full,10.398666666666664,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-gait-k1,idnet_full,13.468666666666662,30,0.5900340945500212,1.0,False,False,matched,cos
+UCI HAR,H-gait-k1,protonet,3.4119999999999986,30,1.0,1.0,False,False,matched,cos
+UCI HAR,H-gait-k1,matching_full,1.8579999999999985,30,1.0,1.0,False,False,matched,cos
+WISDM,B,mccnngru,-2.4414379084967313,34,1.0,1.0,False,False,matched,cos
+WISDM,B,wisnet,0.06065359477124212,34,1.0,1.0,False,False,matched,cos
+WISDM,B,hdl_full,1.2008169934640538,34,1.0,1.0,False,False,matched,cos
+WISDM,B,blstm,5.202581699346406,34,1.0,1.0,False,False,matched,cos
+WISDM,B,amccnn_full,-3.920098039215682,34,1.0,1.0,False,False,matched,cos
+WISDM,B,cnnlstm,3.3530392156862723,34,1.0,1.0,False,False,matched,cos
+WISDM,B,deepconvlstm,1.8910130718954254,34,1.0,1.0,False,False,matched,cos
+WISDM,B,smodnn_full,3.220261437908497,34,1.0,1.0,False,False,matched,cos
+WISDM,B,idnet_full,1.0106470588235292,34,1.0,1.0,False,False,matched,cos
+WISDM,B,protonet,-0.6189411764705873,34,1.0,1.0,False,False,matched,cos
+WISDM,B,matching_full,-0.9213823529411758,34,1.0,1.0,False,False,matched,cos
+WISDM,F,mccnngru,-2.0872222222222234,36,1.0,1.0,False,False,matched,cos
+WISDM,F,wisnet,4.975555555555555,36,1.0,1.0,False,False,matched,cos
+WISDM,F,hdl_full,14.675555555555555,36,0.14092996509612132,0.59440507603471,False,False,matched,cos
+WISDM,F,blstm,8.355555555555554,36,0.40685513148353875,1.0,False,False,matched,cos
+WISDM,F,amccnn_full,-1.6516666666666677,36,1.0,1.0,False,False,matched,cos
+WISDM,F,cnnlstm,10.282222222222225,36,0.14799890929336912,0.6181034612504372,False,False,matched,cos
+WISDM,F,deepconvlstm,15.529999999999994,36,0.3642947624294661,1.0,False,False,matched,cos
+WISDM,F,smodnn_full,14.101666666666667,36,0.07598536572449421,0.33648270998603697,False,False,matched,cos
+WISDM,F,idnet_full,7.416111111111111,36,1.0,1.0,False,False,matched,cos
+WISDM,F,protonet,12.538888888888888,36,0.015544957507285457,0.07390319484237758,True,False,matched,cos
+WISDM,F,matching_full,1.1688888888888889,36,1.0,1.0,False,False,matched,cos
+WISDM,H-har-k1,mccnngru,-7.418326797385619,34,1.0,1.0,False,False,matched,cos
+WISDM,H-har-k1,wisnet,-4.642934640522875,34,1.0,1.0,False,False,matched,cos
+WISDM,H-har-k1,hdl_full,-2.7813333333333343,34,1.0,1.0,False,False,matched,cos
+WISDM,H-har-k1,blstm,2.3620326797385656,34,1.0,1.0,False,False,matched,cos
+WISDM,H-har-k1,amccnn_full,-8.229895424836602,34,0.8678428718648976,1.0,False,False,matched,cos
+WISDM,H-har-k1,cnnlstm,-0.3087516339869288,34,1.0,1.0,False,False,matched,cos
+WISDM,H-har-k1,deepconvlstm,-1.6042745098039195,34,1.0,1.0,False,False,matched,cos
+WISDM,H-har-k1,smodnn_full,-0.3337189542483633,34,1.0,1.0,False,False,matched,cos
+WISDM,H-har-k1,idnet_full,-0.15105882352941016,34,1.0,1.0,False,False,matched,cos
+WISDM,H-har-k1,protonet,-3.8349999999999995,34,1.0,1.0,False,False,matched,cos
+WISDM,H-har-k1,matching_full,-4.188117647058823,34,1.0,1.0,False,False,matched,cos
+WISDM,H-gait-k1,mccnngru,-6.764444444444447,36,0.1450309106341155,0.6001827500598497,False,False,matched,cos
+WISDM,H-gait-k1,wisnet,-1.2172222222222238,36,1.0,1.0,False,False,matched,cos
+WISDM,H-gait-k1,hdl_full,5.188333333333333,36,1.0,1.0,False,False,matched,cos
+WISDM,H-gait-k1,blstm,0.34277777777777746,36,1.0,1.0,False,False,matched,cos
+WISDM,H-gait-k1,amccnn_full,-8.858888888888892,36,1.0,1.0,False,False,matched,cos
+WISDM,H-gait-k1,cnnlstm,0.5988888888888897,36,1.0,1.0,False,False,matched,cos
+WISDM,H-gait-k1,deepconvlstm,5.221666666666668,36,1.0,1.0,False,False,matched,cos
+WISDM,H-gait-k1,smodnn_full,1.9138888888888879,36,1.0,1.0,False,False,matched,cos
+WISDM,H-gait-k1,idnet_full,0.5894444444444444,36,1.0,1.0,False,False,matched,cos
+WISDM,H-gait-k1,protonet,-0.6038888888888881,36,1.0,1.0,False,False,matched,cos
+WISDM,H-gait-k1,matching_full,-0.3738888888888885,36,1.0,1.0,False,False,matched,cos
+SGRD-390,S-5,mccnngru,-1.8331282051282058,390,0.12947592346885717,0.4722333900960477,False,False,matched,cos
+SGRD-390,S-5,wisnet,2.0711794871794873,390,0.26799436944654675,0.8104141727007516,False,False,matched,cos
+SGRD-390,S-5,hdl_full,4.478666666666667,390,0.022239970302152193,0.10037072015084711,True,False,matched,cos
+SGRD-390,S-5,blstm,1.0555384615384598,390,0.26799436944654675,0.8104141727007516,False,False,matched,cos
+SGRD-390,S-5,amccnn_full,-0.9337948717948733,390,0.2704318107100338,0.8104141727007516,False,False,matched,cos
+SGRD-390,S-5,cnnlstm,4.455846153846154,390,0.03277400893174758,0.14401152395218306,True,False,matched,cos
+SGRD-390,S-5,deepconvlstm,8.635487179487178,390,0.019639834755804456,0.08948363663087822,True,False,matched,cos
+SGRD-390,S-5,smodnn_full,7.617692307692307,390,0.017955285165003332,0.0827469909690854,True,False,matched,cos
+SGRD-390,S-5,idnet_full,16.702512820512823,390,0.00122138881271903,0.0061220169415791585,True,True,matched,cos
+SGRD-390,S-5,protonet,10.927589743589744,390,0.00809469046133303,0.03861325003704425,True,True,matched,cos
+SGRD-390,S-5,matching_full,13.602410256410257,390,0.005246842191991903,0.025375248079985313,True,True,matched,cos
+SGRD-390,S-5-k1,mccnngru,-5.149384615384616,390,0.13630340273577676,0.48631516728738744,False,False,matched,cos
+SGRD-390,S-5-k1,wisnet,4.817230769230768,390,0.26799436944654675,0.8104141727007516,False,False,matched,cos
+SGRD-390,S-5-k1,hdl_full,10.432461538461538,390,0.0008831965022546055,0.004396989414986149,True,True,matched,cos
+SGRD-390,S-5-k1,blstm,3.791282051282051,390,0.13630340273577676,0.48631516728738744,False,False,matched,cos
+SGRD-390,S-5-k1,amccnn_full,-2.522820512820513,390,0.2704318107100338,0.8104141727007516,False,False,matched,cos
+SGRD-390,S-5-k1,cnnlstm,8.161179487179487,390,0.04670852417862192,0.19546822230300426,True,False,matched,cos
+SGRD-390,S-5-k1,deepconvlstm,15.892410256410258,390,0.017955285165003332,0.0827469909690854,True,False,matched,cos
+SGRD-390,S-5-k1,smodnn_full,11.180615384615384,390,0.03277400893174758,0.14401152395218306,True,False,matched,cos
+SGRD-390,S-5-k1,idnet_full,22.78769230769231,390,0.0016724650078013394,0.008254917746157402,True,True,matched,cos
+SGRD-390,S-5-k1,protonet,15.242820512820513,390,0.00953504864070254,0.04524751041381453,True,True,matched,cos
+SGRD-390,S-5-k1,matching_full,20.39676923076923,390,0.002708832197330633,0.013268044265616695,True,True,matched,cos
+SGRD-390,S-50,mccnngru,-10.250769230769226,390,0.06527115724481743,0.2643385736866821,False,False,matched,cos
+SGRD-390,S-50,wisnet,5.958169230769228,390,0.26799436944654675,0.8104141727007516,False,False,matched,cos
+SGRD-390,S-50,hdl_full,13.22500512820513,390,0.03277400893174758,0.14401152395218306,True,False,matched,cos
+SGRD-390,S-50,blstm,3.89492307692308,390,0.26799436944654675,0.8104141727007516,False,False,matched,cos
+SGRD-390,S-50,amccnn_full,-5.411394871794875,390,0.26799436944654675,0.8104141727007516,False,False,matched,cos
+SGRD-390,S-50,cnnlstm,16.29669230769231,390,0.03277400893174758,0.14401152395218306,True,False,matched,cos
+SGRD-390,S-50,deepconvlstm,27.058841025641026,390,0.012765142094628508,0.060201475465132985,True,False,matched,cos
+SGRD-390,S-50,smodnn_full,23.30918974358974,390,0.01946546019546573,0.08948363663087822,True,False,matched,cos
+SGRD-390,S-50,idnet_full,41.97681538461538,390,0.000904543753481893,0.004527443419153403,True,True,matched,cos
+SGRD-390,S-50,protonet,34.26984102564103,390,0.007240411722095946,0.03488111171439807,True,True,matched,cos
+SGRD-390,S-50,matching_full,38.96987179487179,390,0.0012182238051682505,0.0061220169415791585,True,True,matched,cos
+UCI HAR,B,mccnngru,0.7035555555555528,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,B,wisnet,0.9792592592592544,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,B,hdl_full,1.1597037037036997,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,B,blstm,1.9512962962962916,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,B,amccnn_full,0.36862962962962553,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,B,cnnlstm,4.323777777777775,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,B,deepconvlstm,4.820296296296292,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,B,smodnn_full,3.982370370370364,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,B,idnet_full,4.691999999999998,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,B,protonet,2.471133333333331,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,B,matching_full,1.6791333333333343,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,F,mccnngru,-3.5833333333333326,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,F,wisnet,2.8853333333333326,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,F,hdl_full,8.986666666666663,30,0.6623152172886096,1.0,False,False,matched,tuned
+UCI HAR,F,blstm,12.539999999999997,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,F,amccnn_full,3.972666666666666,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,F,cnnlstm,14.152666666666663,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,F,deepconvlstm,18.873333333333335,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,F,smodnn_full,15.636666666666665,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,F,idnet_full,13.693999999999997,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,F,protonet,7.90733333333333,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,F,matching_full,7.929999999999999,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-har-k1,mccnngru,1.697007407407405,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-har-k1,wisnet,1.0486370370370304,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-har-k1,hdl_full,1.0691185185185128,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-har-k1,blstm,2.14726666666666,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-har-k1,amccnn_full,0.6603777777777703,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-har-k1,cnnlstm,4.308748148148144,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-har-k1,deepconvlstm,4.778748148148149,30,0.7805901129442898,1.0,False,False,matched,tuned
+UCI HAR,H-har-k1,smodnn_full,3.1960814814814777,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-har-k1,idnet_full,10.007066666666667,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-har-k1,protonet,2.147099999999999,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-har-k1,matching_full,1.9605999999999975,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-gait-k1,mccnngru,-3.7633333333333345,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-gait-k1,wisnet,-1.2680000000000013,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-gait-k1,hdl_full,8.608666666666666,30,0.4314239434811075,1.0,False,False,matched,tuned
+UCI HAR,H-gait-k1,blstm,6.450666666666666,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-gait-k1,amccnn_full,-0.9646666666666673,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-gait-k1,cnnlstm,11.528666666666663,30,0.6368397574071929,1.0,False,False,matched,tuned
+UCI HAR,H-gait-k1,deepconvlstm,11.20266666666666,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-gait-k1,smodnn_full,11.384666666666666,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-gait-k1,idnet_full,13.468666666666662,30,0.5900340945500212,1.0,False,False,matched,tuned
+UCI HAR,H-gait-k1,protonet,3.4119999999999986,30,1.0,1.0,False,False,matched,tuned
+UCI HAR,H-gait-k1,matching_full,1.8579999999999985,30,1.0,1.0,False,False,matched,tuned
+WISDM,B,mccnngru,-4.46418300653595,34,1.0,1.0,False,False,matched,tuned
+WISDM,B,wisnet,-0.5357843137254906,34,1.0,1.0,False,False,matched,tuned
+WISDM,B,hdl_full,0.5286274509803908,34,1.0,1.0,False,False,matched,tuned
+WISDM,B,blstm,3.247777777777775,34,1.0,1.0,False,False,matched,tuned
+WISDM,B,amccnn_full,-4.726960784313725,34,1.0,1.0,False,False,matched,tuned
+WISDM,B,cnnlstm,0.8974183006535966,34,1.0,1.0,False,False,matched,tuned
+WISDM,B,deepconvlstm,1.0507189542483646,34,1.0,1.0,False,False,matched,tuned
+WISDM,B,smodnn_full,0.7248366013071887,34,1.0,1.0,False,False,matched,tuned
+WISDM,B,idnet_full,1.0106470588235292,34,1.0,1.0,False,False,matched,tuned
+WISDM,B,protonet,-0.6189411764705873,34,1.0,1.0,False,False,matched,tuned
+WISDM,B,matching_full,-0.9213823529411758,34,1.0,1.0,False,False,matched,tuned
+WISDM,F,mccnngru,-5.091111111111111,36,0.794280944293601,1.0,False,False,matched,tuned
+WISDM,F,wisnet,-2.677777777777776,36,1.0,1.0,False,False,matched,tuned
+WISDM,F,hdl_full,10.527222222222225,36,0.2032881879114457,0.8305944100804781,False,False,matched,tuned
+WISDM,F,blstm,6.87,36,1.0,1.0,False,False,matched,tuned
+WISDM,F,amccnn_full,-6.892777777777781,36,1.0,1.0,False,False,matched,tuned
+WISDM,F,cnnlstm,5.134444444444444,36,1.0,1.0,False,False,matched,tuned
+WISDM,F,deepconvlstm,12.669444444444446,36,0.6564346917275672,1.0,False,False,matched,tuned
+WISDM,F,smodnn_full,9.394444444444444,36,0.5578737924032502,1.0,False,False,matched,tuned
+WISDM,F,idnet_full,7.416111111111111,36,1.0,1.0,False,False,matched,tuned
+WISDM,F,protonet,12.538888888888888,36,0.015544957507285457,0.07390319484237758,True,False,matched,tuned
+WISDM,F,matching_full,1.1688888888888889,36,1.0,1.0,False,False,matched,tuned
+WISDM,H-har-k1,mccnngru,-7.05956862745098,34,1.0,1.0,False,False,matched,tuned
+WISDM,H-har-k1,wisnet,-4.3324444444444445,34,1.0,1.0,False,False,matched,tuned
+WISDM,H-har-k1,hdl_full,-2.4935555555555573,34,1.0,1.0,False,False,matched,tuned
+WISDM,H-har-k1,blstm,2.0516732026143814,34,1.0,1.0,False,False,matched,tuned
+WISDM,H-har-k1,amccnn_full,-8.272803921568622,34,0.8081680276072558,1.0,False,False,matched,tuned
+WISDM,H-har-k1,cnnlstm,-0.7725424836601282,34,1.0,1.0,False,False,matched,tuned
+WISDM,H-har-k1,deepconvlstm,-2.186202614379083,34,1.0,1.0,False,False,matched,tuned
+WISDM,H-har-k1,smodnn_full,-1.0613006535947707,34,1.0,1.0,False,False,matched,tuned
+WISDM,H-har-k1,idnet_full,-0.15105882352941016,34,1.0,1.0,False,False,matched,tuned
+WISDM,H-har-k1,protonet,-3.8349999999999995,34,1.0,1.0,False,False,matched,tuned
+WISDM,H-har-k1,matching_full,-4.188117647058823,34,1.0,1.0,False,False,matched,tuned
+WISDM,H-gait-k1,mccnngru,-5.624444444444445,36,0.41301295614263794,1.0,False,False,matched,tuned
+WISDM,H-gait-k1,wisnet,-0.8000000000000013,36,1.0,1.0,False,False,matched,tuned
+WISDM,H-gait-k1,hdl_full,6.219444444444442,36,1.0,1.0,False,False,matched,tuned
+WISDM,H-gait-k1,blstm,0.8405555555555542,36,1.0,1.0,False,False,matched,tuned
+WISDM,H-gait-k1,amccnn_full,-7.816666666666667,36,1.0,1.0,False,False,matched,tuned
+WISDM,H-gait-k1,cnnlstm,1.1444444444444437,36,1.0,1.0,False,False,matched,tuned
+WISDM,H-gait-k1,deepconvlstm,5.495555555555554,36,1.0,1.0,False,False,matched,tuned
+WISDM,H-gait-k1,smodnn_full,2.4211111111111103,36,1.0,1.0,False,False,matched,tuned
+WISDM,H-gait-k1,idnet_full,0.5894444444444444,36,1.0,1.0,False,False,matched,tuned
+WISDM,H-gait-k1,protonet,-0.6038888888888881,36,1.0,1.0,False,False,matched,tuned
+WISDM,H-gait-k1,matching_full,-0.3738888888888885,36,1.0,1.0,False,False,matched,tuned
+SGRD-390,S-5,mccnngru,-1.8947179487179495,390,0.11012297205820874,0.41384995222048565,False,False,matched,tuned
+SGRD-390,S-5,wisnet,1.4585128205128204,390,0.4537666260036968,1.0,False,False,matched,tuned
+SGRD-390,S-5,hdl_full,3.8475897435897446,390,0.03425252104325609,0.15112703613597206,True,False,matched,tuned
+SGRD-390,S-5,blstm,0.9823589743589729,390,0.437111954409691,1.0,False,False,matched,tuned
+SGRD-390,S-5,amccnn_full,-0.8884102564102565,390,0.4537666260036968,1.0,False,False,matched,tuned
+SGRD-390,S-5,cnnlstm,4.751794871794872,390,0.0376110905317145,0.16293604965435005,True,False,matched,tuned
+SGRD-390,S-5,deepconvlstm,7.80097435897436,390,0.028741052759815436,0.1289973129303829,True,False,matched,tuned
+SGRD-390,S-5,smodnn_full,5.6,390,0.03425252104325609,0.15112703613597206,True,False,matched,tuned
+SGRD-390,S-5,idnet_full,16.702512820512823,390,0.00122138881271903,0.0061220169415791585,True,True,matched,tuned
+SGRD-390,S-5,protonet,10.927589743589744,390,0.00809469046133303,0.03861325003704425,True,True,matched,tuned
+SGRD-390,S-5,matching_full,13.602410256410257,390,0.005246842191991903,0.025375248079985313,True,True,matched,tuned
+SGRD-390,S-5-k1,mccnngru,-5.140051282051283,390,0.1190473787664072,0.4188441757678528,False,False,matched,tuned
+SGRD-390,S-5-k1,wisnet,5.025128205128205,390,0.20360839595843333,0.6342154127873969,False,False,matched,tuned
+SGRD-390,S-5-k1,hdl_full,10.623999999999999,390,0.0010167856909981054,0.0050516300972565115,True,True,matched,tuned
+SGRD-390,S-5-k1,blstm,3.9357948717948714,390,0.11012297205820874,0.41384995222048565,False,False,matched,tuned
+SGRD-390,S-5-k1,amccnn_full,-2.3147179487179486,390,0.4537666260036968,1.0,False,False,matched,tuned
+SGRD-390,S-5-k1,cnnlstm,8.926564102564102,390,0.0376110905317145,0.16293604965435005,True,False,matched,tuned
+SGRD-390,S-5-k1,deepconvlstm,16.124410256410258,390,0.016654825465012953,0.07701253331787399,True,False,matched,tuned
+SGRD-390,S-5-k1,smodnn_full,11.227641025641027,390,0.03425252104325609,0.15112703613597206,True,False,matched,tuned
+SGRD-390,S-5-k1,idnet_full,22.78769230769231,390,0.0016724650078013394,0.008254917746157402,True,True,matched,tuned
+SGRD-390,S-5-k1,protonet,15.242820512820513,390,0.00953504864070254,0.04524751041381453,True,True,matched,tuned
+SGRD-390,S-5-k1,matching_full,20.39676923076923,390,0.002708832197330633,0.013268044265616695,True,True,matched,tuned
+SGRD-390,S-50,mccnngru,-9.025912820512815,390,0.11012297205820874,0.41384995222048565,False,False,matched,tuned
+SGRD-390,S-50,wisnet,4.686138461538463,390,0.4537666260036968,1.0,False,False,matched,tuned
+SGRD-390,S-50,hdl_full,10.682656410256412,390,0.045598135404952236,0.1937366783271205,True,False,matched,tuned
+SGRD-390,S-50,blstm,7.668974358974355,390,0.057081299299684196,0.23306326742900213,False,False,matched,tuned
+SGRD-390,S-50,amccnn_full,-4.440820512820518,390,0.4537666260036968,1.0,False,False,matched,tuned
+SGRD-390,S-50,cnnlstm,14.520533333333335,390,0.04524167491142944,0.1919018269176216,True,False,matched,tuned
+SGRD-390,S-50,deepconvlstm,27.30970256410256,390,0.013119333059231618,0.061826156805815775,True,False,matched,tuned
+SGRD-390,S-50,smodnn_full,20.648071794871793,390,0.03150179602135364,0.141434194540479,True,False,matched,tuned
+SGRD-390,S-50,idnet_full,41.97681538461538,390,0.0009328107457782022,0.004668926026001947,True,True,matched,tuned
+SGRD-390,S-50,protonet,34.26984102564103,390,0.007240411722095946,0.03488111171439807,True,True,matched,tuned
+SGRD-390,S-50,matching_full,38.96987179487179,390,0.0012182238051682505,0.0061220169415791585,True,True,matched,tuned
+UCI HAR,B,mccnngru,0.889999999999998,30,1.0,1.0,False,False,matched,reported
+UCI HAR,B,wisnet,0.4615333333333337,30,1.0,1.0,False,False,matched,reported
+UCI HAR,B,hdl_full,1.1194999999999997,30,1.0,1.0,False,False,matched,reported
+UCI HAR,B,blstm,1.7606999999999984,30,1.0,1.0,False,False,matched,reported
+UCI HAR,B,amccnn_full,-0.30063333333333564,30,1.0,1.0,False,False,matched,reported
+UCI HAR,B,cnnlstm,4.277266666666665,30,1.0,1.0,False,False,matched,reported
+UCI HAR,B,deepconvlstm,4.4783,30,0.8649963782568565,1.0,False,False,matched,reported
+UCI HAR,B,smodnn_full,2.6329999999999996,30,1.0,1.0,False,False,matched,reported
+UCI HAR,B,idnet_full,4.691999999999998,30,1.0,1.0,False,False,matched,reported
+UCI HAR,B,protonet,2.471133333333331,30,1.0,1.0,False,False,matched,reported
+UCI HAR,B,matching_full,1.6791333333333343,30,1.0,1.0,False,False,matched,reported
+UCI HAR,F,mccnngru,-2.5206666666666675,30,1.0,1.0,False,False,matched,reported
+UCI HAR,F,wisnet,3.451333333333334,30,1.0,1.0,False,False,matched,reported
+UCI HAR,F,hdl_full,9.01533333333333,30,1.0,1.0,False,False,matched,reported
+UCI HAR,F,blstm,13.187999999999999,30,1.0,1.0,False,False,matched,reported
+UCI HAR,F,amccnn_full,2.694,30,1.0,1.0,False,False,matched,reported
+UCI HAR,F,cnnlstm,13.309333333333335,30,1.0,1.0,False,False,matched,reported
+UCI HAR,F,deepconvlstm,19.145333333333337,30,1.0,1.0,False,False,matched,reported
+UCI HAR,F,smodnn_full,15.904,30,1.0,1.0,False,False,matched,reported
+UCI HAR,F,idnet_full,13.693999999999997,30,1.0,1.0,False,False,matched,reported
+UCI HAR,F,protonet,7.90733333333333,30,1.0,1.0,False,False,matched,reported
+UCI HAR,F,matching_full,7.929999999999999,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-har-k1,mccnngru,1.7020333333333335,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-har-k1,wisnet,1.1444666666666659,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-har-k1,hdl_full,1.1956999999999975,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-har-k1,blstm,2.112933333333333,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-har-k1,amccnn_full,0.5165333333333315,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-har-k1,cnnlstm,4.380033333333332,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-har-k1,deepconvlstm,4.715833333333332,30,0.7524575754481981,1.0,False,False,matched,reported
+UCI HAR,H-har-k1,smodnn_full,2.648366666666665,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-har-k1,idnet_full,10.007066666666667,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-har-k1,protonet,2.147099999999999,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-har-k1,matching_full,1.9605999999999975,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-gait-k1,mccnngru,-1.8266666666666678,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-gait-k1,wisnet,-1.6500000000000012,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-gait-k1,hdl_full,8.753999999999998,30,0.42893304706898694,1.0,False,False,matched,reported
+UCI HAR,H-gait-k1,blstm,6.997999999999999,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-gait-k1,amccnn_full,-0.3720000000000004,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-gait-k1,cnnlstm,12.265999999999996,30,0.5429444986269608,1.0,False,False,matched,reported
+UCI HAR,H-gait-k1,deepconvlstm,11.908666666666665,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-gait-k1,smodnn_full,13.806666666666665,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-gait-k1,idnet_full,13.468666666666662,30,0.5763123714209509,1.0,False,False,matched,reported
+UCI HAR,H-gait-k1,protonet,3.4119999999999986,30,1.0,1.0,False,False,matched,reported
+UCI HAR,H-gait-k1,matching_full,1.8579999999999985,30,1.0,1.0,False,False,matched,reported
+WISDM,B,mccnngru,-4.748647058823529,34,1.0,1.0,False,False,matched,reported
+WISDM,B,wisnet,-1.6182647058823516,34,1.0,1.0,False,False,matched,reported
+WISDM,B,hdl_full,0.20541176470588365,34,1.0,1.0,False,False,matched,reported
+WISDM,B,blstm,2.8029411764705894,34,1.0,1.0,False,False,matched,reported
+WISDM,B,amccnn_full,-5.065588235294118,34,1.0,1.0,False,False,matched,reported
+WISDM,B,cnnlstm,0.9017647058823532,34,1.0,1.0,False,False,matched,reported
+WISDM,B,deepconvlstm,0.7517058823529429,34,1.0,1.0,False,False,matched,reported
+WISDM,B,smodnn_full,0.6623529411764719,34,1.0,1.0,False,False,matched,reported
+WISDM,B,idnet_full,1.0106470588235292,34,1.0,1.0,False,False,matched,reported
+WISDM,B,protonet,-0.6189411764705873,34,1.0,1.0,False,False,matched,reported
+WISDM,B,matching_full,-0.9213823529411758,34,1.0,1.0,False,False,matched,reported
+WISDM,F,mccnngru,-6.463333333333334,36,0.06740206770650371,0.3007738257034261,False,False,matched,reported
+WISDM,F,wisnet,-2.4222222222222225,36,1.0,1.0,False,False,matched,reported
+WISDM,F,hdl_full,9.339444444444444,36,0.06755963750609512,0.3014027166999545,False,False,matched,reported
+WISDM,F,blstm,5.139999999999999,36,0.8349638816087043,1.0,False,False,matched,reported
+WISDM,F,amccnn_full,-7.981666666666666,36,0.3707532917963591,1.0,False,False,matched,reported
+WISDM,F,cnnlstm,3.157777777777778,36,1.0,1.0,False,False,matched,reported
+WISDM,F,deepconvlstm,12.38888888888889,36,0.4763003511483423,1.0,False,False,matched,reported
+WISDM,F,smodnn_full,8.263333333333334,36,0.8349638816087043,1.0,False,False,matched,reported
+WISDM,F,idnet_full,7.416111111111111,36,1.0,1.0,False,False,matched,reported
+WISDM,F,protonet,12.538888888888888,36,0.015544957507285457,0.07390319484237758,True,False,matched,reported
+WISDM,F,matching_full,1.1688888888888889,36,1.0,1.0,False,False,matched,reported
+WISDM,H-har-k1,mccnngru,-7.037764705882351,34,1.0,1.0,False,False,matched,reported
+WISDM,H-har-k1,wisnet,-4.36591176470588,34,1.0,1.0,False,False,matched,reported
+WISDM,H-har-k1,hdl_full,-2.406999999999999,34,1.0,1.0,False,False,matched,reported
+WISDM,H-har-k1,blstm,2.1284411764705893,34,1.0,1.0,False,False,matched,reported
+WISDM,H-har-k1,amccnn_full,-8.469794117647055,34,0.7587921677514101,1.0,False,False,matched,reported
+WISDM,H-har-k1,cnnlstm,-1.1508235294117637,34,1.0,1.0,False,False,matched,reported
+WISDM,H-har-k1,deepconvlstm,-2.212235294117646,34,1.0,1.0,False,False,matched,reported
+WISDM,H-har-k1,smodnn_full,-1.24641176470588,34,1.0,1.0,False,False,matched,reported
+WISDM,H-har-k1,idnet_full,-0.15105882352941016,34,1.0,1.0,False,False,matched,reported
+WISDM,H-har-k1,protonet,-3.8349999999999995,34,1.0,1.0,False,False,matched,reported
+WISDM,H-har-k1,matching_full,-4.188117647058823,34,1.0,1.0,False,False,matched,reported
+WISDM,H-gait-k1,mccnngru,-5.397222222222222,36,0.4249294636386304,1.0,False,False,matched,reported
+WISDM,H-gait-k1,wisnet,-0.5744444444444436,36,1.0,1.0,False,False,matched,reported
+WISDM,H-gait-k1,hdl_full,6.448333333333333,36,0.9399275878165557,1.0,False,False,matched,reported
+WISDM,H-gait-k1,blstm,1.172777777777778,36,1.0,1.0,False,False,matched,reported
+WISDM,H-gait-k1,amccnn_full,-6.928333333333332,36,1.0,1.0,False,False,matched,reported
+WISDM,H-gait-k1,cnnlstm,1.6661111111111107,36,1.0,1.0,False,False,matched,reported
+WISDM,H-gait-k1,deepconvlstm,6.366666666666668,36,1.0,1.0,False,False,matched,reported
+WISDM,H-gait-k1,smodnn_full,2.855,36,1.0,1.0,False,False,matched,reported
+WISDM,H-gait-k1,idnet_full,0.5894444444444444,36,1.0,1.0,False,False,matched,reported
+WISDM,H-gait-k1,protonet,-0.6038888888888881,36,1.0,1.0,False,False,matched,reported
+WISDM,H-gait-k1,matching_full,-0.3738888888888885,36,1.0,1.0,False,False,matched,reported
+SGRD-390,S-5,mccnngru,1.3981025641025642,390,0.27068906361770956,0.7317213700978247,False,False,matched,reported
+SGRD-390,S-5,wisnet,4.8674871794871795,390,0.03260745328455283,0.14060882355638635,True,False,matched,reported
+SGRD-390,S-5,hdl_full,7.242102564102565,390,0.007449237245418454,0.0356061022613417,True,True,matched,reported
+SGRD-390,S-5,blstm,5.888871794871796,390,0.005800121973727454,0.027934112789275822,True,True,matched,reported
+SGRD-390,S-5,amccnn_full,1.1380000000000001,390,0.37327983924038616,0.8761542731792304,False,False,matched,reported
+SGRD-390,S-5,cnnlstm,6.727435897435897,390,0.01347354918495673,0.06231012395424767,True,False,matched,reported
+SGRD-390,S-5,deepconvlstm,12.168666666666667,390,0.01278152522923294,0.05970688619374066,True,False,matched,reported
+SGRD-390,S-5,smodnn_full,7.74825641025641,390,0.014598178265183576,0.06714508526173052,True,False,matched,reported
+SGRD-390,S-5,idnet_full,16.702512820512823,390,0.00122138881271903,0.0061220169415791585,True,True,matched,reported
+SGRD-390,S-5,protonet,10.927589743589744,390,0.007449237245418454,0.0356061022613417,True,True,matched,reported
+SGRD-390,S-5,matching_full,13.602410256410257,390,0.005246842191991903,0.025375248079985313,True,True,matched,reported
+SGRD-390,S-5-k1,mccnngru,-4.968358974358974,390,0.1243124737342683,0.4247795070381579,False,False,matched,reported
+SGRD-390,S-5-k1,wisnet,5.271794871794872,390,0.14871556652423296,0.47819268882449417,False,False,matched,reported
+SGRD-390,S-5-k1,hdl_full,10.726871794871794,390,0.0009814224902152308,0.004877546569675375,True,True,matched,reported
+SGRD-390,S-5-k1,blstm,5.020358974358975,390,0.04128467615923718,0.17305921287043904,True,False,matched,reported
+SGRD-390,S-5-k1,amccnn_full,-2.1095897435897437,390,0.37327983924038616,0.8761542731792304,False,False,matched,reported
+SGRD-390,S-5-k1,cnnlstm,9.092051282051282,390,0.030897339651058103,0.13443234225719414,True,False,matched,reported
+SGRD-390,S-5-k1,deepconvlstm,16.718102564102566,390,0.01278152522923294,0.05970688619374066,True,False,matched,reported
+SGRD-390,S-5-k1,smodnn_full,11.703692307692307,390,0.025648139513363866,0.11361295952402813,True,False,matched,reported
+SGRD-390,S-5-k1,idnet_full,22.78769230769231,390,0.0016724650078013394,0.008254917746157402,True,True,matched,reported
+SGRD-390,S-5-k1,protonet,15.242820512820513,390,0.00874046125397733,0.04147688454599665,True,True,matched,reported
+SGRD-390,S-5-k1,matching_full,20.39676923076923,390,0.002708832197330633,0.013268044265616695,True,True,matched,reported
+SGRD-390,S-50,mccnngru,-8.71102564102564,390,0.09818897115826294,0.358684232750411,False,False,matched,reported
+SGRD-390,S-50,wisnet,4.610676923076922,390,0.37327983924038616,0.8761542731792304,False,False,matched,reported
+SGRD-390,S-50,hdl_full,10.791030769230767,390,0.04069467457478411,0.17305921287043904,True,False,matched,reported
+SGRD-390,S-50,blstm,8.229964102564104,390,0.04928485807492062,0.1985389623119978,True,False,matched,reported
+SGRD-390,S-50,amccnn_full,-4.796117948717949,390,0.37327983924038616,0.8761542731792304,False,False,matched,reported
+SGRD-390,S-50,cnnlstm,13.89571282051282,390,0.04112093316766284,0.17305921287043904,True,False,matched,reported
+SGRD-390,S-50,deepconvlstm,26.654825641025646,390,0.01278152522923294,0.05970688619374066,True,False,matched,reported
+SGRD-390,S-50,smodnn_full,21.759097435897438,390,0.021053171827839064,0.09558849049692064,True,False,matched,reported
+SGRD-390,S-50,idnet_full,41.97681538461538,390,0.0009328107457782022,0.004668926026001947,True,True,matched,reported
+SGRD-390,S-50,protonet,34.26984102564103,390,0.006961934348169179,0.03353953049461353,True,True,matched,reported
+SGRD-390,S-50,matching_full,38.96987179487179,390,0.0012182238051682505,0.0061220169415791585,True,True,matched,reported

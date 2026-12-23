@@ -1,0 +1,3121 @@
+dataset,subject,fold,model,head,condition,acc,episodes
+UCI HAR,10,3,mccnngru,ridge,B,60.45333333333333,100
+UCI HAR,10,3,mccnngru,cos,B,59.73333333333333,100
+UCI HAR,10,3,mccnngru,tuned,B,59.20000000000001,100
+UCI HAR,10,3,wisnet,ridge,B,53.66666666666667,100
+UCI HAR,10,3,wisnet,cos,B,47.760000000000005,100
+UCI HAR,10,3,wisnet,tuned,B,52.10666666666667,100
+UCI HAR,10,3,hdl_full,ridge,B,33.6,100
+UCI HAR,10,3,hdl_full,cos,B,34.22666666666667,100
+UCI HAR,10,3,hdl_full,tuned,B,33.85333333333333,100
+UCI HAR,10,3,blstm,ridge,B,28.74666666666667,100
+UCI HAR,10,3,blstm,cos,B,37.919999999999995,100
+UCI HAR,10,3,blstm,tuned,B,31.44,100
+UCI HAR,10,3,amccnn_full,ridge,B,59.73333333333334,100
+UCI HAR,10,3,amccnn_full,cos,B,60.0,100
+UCI HAR,10,3,amccnn_full,tuned,B,55.31999999999999,100
+UCI HAR,10,3,cnnlstm,ridge,B,5.093333333333333,100
+UCI HAR,10,3,cnnlstm,cos,B,4.96,100
+UCI HAR,10,3,cnnlstm,tuned,B,5.093333333333333,100
+UCI HAR,10,3,deepconvlstm,ridge,B,35.14666666666667,100
+UCI HAR,10,3,deepconvlstm,cos,B,34.613333333333344,100
+UCI HAR,10,3,deepconvlstm,tuned,B,35.53333333333334,100
+UCI HAR,10,3,smodnn_full,ridge,B,33.826666666666675,100
+UCI HAR,10,3,smodnn_full,cos,B,42.49333333333333,100
+UCI HAR,10,3,smodnn_full,tuned,B,33.826666666666675,100
+UCI HAR,10,3,mccnngru,ridge,H-har-k1,59.78666666666667,100
+UCI HAR,10,3,mccnngru,cos,H-har-k1,59.65333333333332,100
+UCI HAR,10,3,mccnngru,tuned,H-har-k1,59.8,100
+UCI HAR,10,3,wisnet,ridge,H-har-k1,49.586666666666666,100
+UCI HAR,10,3,wisnet,cos,H-har-k1,49.093333333333334,100
+UCI HAR,10,3,wisnet,tuned,H-har-k1,49.57333333333333,100
+UCI HAR,10,3,hdl_full,ridge,H-har-k1,31.52,100
+UCI HAR,10,3,hdl_full,cos,H-har-k1,34.08,100
+UCI HAR,10,3,hdl_full,tuned,H-har-k1,33.973333333333336,100
+UCI HAR,10,3,blstm,ridge,H-har-k1,26.906666666666663,100
+UCI HAR,10,3,blstm,cos,H-har-k1,36.42666666666667,100
+UCI HAR,10,3,blstm,tuned,H-har-k1,26.919999999999998,100
+UCI HAR,10,3,amccnn_full,ridge,H-har-k1,60.36,100
+UCI HAR,10,3,amccnn_full,cos,H-har-k1,60.25333333333332,100
+UCI HAR,10,3,amccnn_full,tuned,H-har-k1,60.29333333333333,100
+UCI HAR,10,3,cnnlstm,ridge,H-har-k1,4.56,100
+UCI HAR,10,3,cnnlstm,cos,H-har-k1,5.72,100
+UCI HAR,10,3,cnnlstm,tuned,H-har-k1,4.56,100
+UCI HAR,10,3,deepconvlstm,ridge,H-har-k1,35.533333333333324,100
+UCI HAR,10,3,deepconvlstm,cos,H-har-k1,35.266666666666666,100
+UCI HAR,10,3,deepconvlstm,tuned,H-har-k1,35.453333333333326,100
+UCI HAR,10,3,smodnn_full,ridge,H-har-k1,35.639999999999986,100
+UCI HAR,10,3,smodnn_full,cos,H-har-k1,43.57333333333334,100
+UCI HAR,10,3,smodnn_full,tuned,H-har-k1,35.639999999999986,100
+UCI HAR,10,3,mccnngru,ridge,F,57.61999999999999,100
+UCI HAR,10,3,mccnngru,cos,F,54.86,100
+UCI HAR,10,3,mccnngru,tuned,F,55.92,100
+UCI HAR,10,3,wisnet,ridge,F,53.239999999999995,100
+UCI HAR,10,3,wisnet,cos,F,54.24,100
+UCI HAR,10,3,wisnet,tuned,F,53.040000000000006,100
+UCI HAR,10,3,hdl_full,ridge,F,51.22,100
+UCI HAR,10,3,hdl_full,cos,F,49.5,100
+UCI HAR,10,3,hdl_full,tuned,F,50.32,100
+UCI HAR,10,3,blstm,ridge,F,52.28,100
+UCI HAR,10,3,blstm,cos,F,51.64,100
+UCI HAR,10,3,blstm,tuned,F,52.14000000000001,100
+UCI HAR,10,3,amccnn_full,ridge,F,45.480000000000004,100
+UCI HAR,10,3,amccnn_full,cos,F,45.64,100
+UCI HAR,10,3,amccnn_full,tuned,F,46.160000000000004,100
+UCI HAR,10,3,cnnlstm,ridge,F,41.940000000000005,100
+UCI HAR,10,3,cnnlstm,cos,F,37.44,100
+UCI HAR,10,3,cnnlstm,tuned,F,45.0,100
+UCI HAR,10,3,deepconvlstm,ridge,F,32.36,100
+UCI HAR,10,3,deepconvlstm,cos,F,30.379999999999995,100
+UCI HAR,10,3,deepconvlstm,tuned,F,32.919999999999995,100
+UCI HAR,10,3,smodnn_full,ridge,F,43.21999999999999,100
+UCI HAR,10,3,smodnn_full,cos,F,32.660000000000004,100
+UCI HAR,10,3,smodnn_full,tuned,F,32.64,100
+UCI HAR,10,3,mccnngru,ridge,H-gait-k1,44.84,100
+UCI HAR,10,3,mccnngru,cos,H-gait-k1,47.32,100
+UCI HAR,10,3,mccnngru,tuned,H-gait-k1,45.46000000000001,100
+UCI HAR,10,3,wisnet,ridge,H-gait-k1,47.440000000000005,100
+UCI HAR,10,3,wisnet,cos,H-gait-k1,47.879999999999995,100
+UCI HAR,10,3,wisnet,tuned,H-gait-k1,47.099999999999994,100
+UCI HAR,10,3,hdl_full,ridge,H-gait-k1,38.879999999999995,100
+UCI HAR,10,3,hdl_full,cos,H-gait-k1,39.95999999999999,100
+UCI HAR,10,3,hdl_full,tuned,H-gait-k1,39.980000000000004,100
+UCI HAR,10,3,blstm,ridge,H-gait-k1,46.56,100
+UCI HAR,10,3,blstm,cos,H-gait-k1,49.260000000000005,100
+UCI HAR,10,3,blstm,tuned,H-gait-k1,48.84000000000001,100
+UCI HAR,10,3,amccnn_full,ridge,H-gait-k1,39.36,100
+UCI HAR,10,3,amccnn_full,cos,H-gait-k1,40.98,100
+UCI HAR,10,3,amccnn_full,tuned,H-gait-k1,41.440000000000005,100
+UCI HAR,10,3,cnnlstm,ridge,H-gait-k1,37.559999999999995,100
+UCI HAR,10,3,cnnlstm,cos,H-gait-k1,36.739999999999995,100
+UCI HAR,10,3,cnnlstm,tuned,H-gait-k1,37.52,100
+UCI HAR,10,3,deepconvlstm,ridge,H-gait-k1,30.599999999999998,100
+UCI HAR,10,3,deepconvlstm,cos,H-gait-k1,29.38,100
+UCI HAR,10,3,deepconvlstm,tuned,H-gait-k1,30.020000000000003,100
+UCI HAR,10,3,smodnn_full,ridge,H-gait-k1,31.08000000000001,100
+UCI HAR,10,3,smodnn_full,cos,H-gait-k1,31.920000000000005,100
+UCI HAR,10,3,smodnn_full,tuned,H-gait-k1,32.46,100
+UCI HAR,10,3,mccnngru,ridge,C,99.36,100
+UCI HAR,10,3,mccnngru,cos,C,96.52000000000001,100
+UCI HAR,10,3,mccnngru,tuned,C,99.41999999999999,100
+UCI HAR,10,3,wisnet,ridge,C,99.86000000000001,100
+UCI HAR,10,3,wisnet,cos,C,96.38,100
+UCI HAR,10,3,wisnet,tuned,C,97.88,100
+UCI HAR,10,3,hdl_full,ridge,C,98.60000000000001,100
+UCI HAR,10,3,hdl_full,cos,C,94.59999999999998,100
+UCI HAR,10,3,hdl_full,tuned,C,97.48,100
+UCI HAR,10,3,blstm,ridge,C,98.72000000000001,100
+UCI HAR,10,3,blstm,cos,C,94.94,100
+UCI HAR,10,3,blstm,tuned,C,94.19999999999999,100
+UCI HAR,10,3,amccnn_full,ridge,C,99.88,100
+UCI HAR,10,3,amccnn_full,cos,C,95.69999999999999,100
+UCI HAR,10,3,amccnn_full,tuned,C,97.5,100
+UCI HAR,10,3,cnnlstm,ridge,C,96.96000000000001,100
+UCI HAR,10,3,cnnlstm,cos,C,92.82000000000001,100
+UCI HAR,10,3,cnnlstm,tuned,C,96.94000000000001,100
+UCI HAR,10,3,deepconvlstm,ridge,C,77.7,100
+UCI HAR,10,3,deepconvlstm,cos,C,73.10000000000001,100
+UCI HAR,10,3,deepconvlstm,tuned,C,75.94,100
+UCI HAR,10,3,smodnn_full,ridge,C,89.32000000000002,100
+UCI HAR,10,3,smodnn_full,cos,C,82.92,100
+UCI HAR,10,3,smodnn_full,tuned,C,84.12000000000002,100
+UCI HAR,10,3,mccnngru,ridge,D,84.36000000000001,100
+UCI HAR,10,3,mccnngru,cos,D,81.84,100
+UCI HAR,10,3,mccnngru,tuned,D,84.98,100
+UCI HAR,10,3,wisnet,ridge,D,91.84,100
+UCI HAR,10,3,wisnet,cos,D,84.06000000000002,100
+UCI HAR,10,3,wisnet,tuned,D,86.41999999999999,100
+UCI HAR,10,3,hdl_full,ridge,D,89.06,100
+UCI HAR,10,3,hdl_full,cos,D,86.40000000000002,100
+UCI HAR,10,3,hdl_full,tuned,D,89.14,100
+UCI HAR,10,3,blstm,ridge,D,79.52000000000001,100
+UCI HAR,10,3,blstm,cos,D,82.72,100
+UCI HAR,10,3,blstm,tuned,D,83.7,100
+UCI HAR,10,3,amccnn_full,ridge,D,80.39999999999999,100
+UCI HAR,10,3,amccnn_full,cos,D,82.26,100
+UCI HAR,10,3,amccnn_full,tuned,D,82.54,100
+UCI HAR,10,3,cnnlstm,ridge,D,78.8,100
+UCI HAR,10,3,cnnlstm,cos,D,76.13999999999999,100
+UCI HAR,10,3,cnnlstm,tuned,D,77.47999999999999,100
+UCI HAR,10,3,deepconvlstm,ridge,D,53.22,100
+UCI HAR,10,3,deepconvlstm,cos,D,50.78,100
+UCI HAR,10,3,deepconvlstm,tuned,D,51.800000000000004,100
+UCI HAR,10,3,smodnn_full,ridge,D,62.25999999999999,100
+UCI HAR,10,3,smodnn_full,cos,D,60.160000000000004,100
+UCI HAR,10,3,smodnn_full,tuned,D,61.15999999999999,100
+UCI HAR,10,3,mccnngru,ridge,E,95.10000000000001,100
+UCI HAR,10,3,mccnngru,cos,E,86.92,100
+UCI HAR,10,3,mccnngru,tuned,E,95.36000000000001,100
+UCI HAR,10,3,wisnet,ridge,E,95.14,100
+UCI HAR,10,3,wisnet,cos,E,81.09999999999998,100
+UCI HAR,10,3,wisnet,tuned,E,86.47999999999999,100
+UCI HAR,10,3,hdl_full,ridge,E,85.12000000000002,100
+UCI HAR,10,3,hdl_full,cos,E,75.67999999999999,100
+UCI HAR,10,3,hdl_full,tuned,E,81.3,100
+UCI HAR,10,3,blstm,ridge,E,92.16,100
+UCI HAR,10,3,blstm,cos,E,84.02,100
+UCI HAR,10,3,blstm,tuned,E,83.5,100
+UCI HAR,10,3,amccnn_full,ridge,E,97.34,100
+UCI HAR,10,3,amccnn_full,cos,E,81.10000000000001,100
+UCI HAR,10,3,amccnn_full,tuned,E,87.22000000000001,100
+UCI HAR,10,3,cnnlstm,ridge,E,87.18000000000002,100
+UCI HAR,10,3,cnnlstm,cos,E,74.72000000000001,100
+UCI HAR,10,3,cnnlstm,tuned,E,87.75999999999999,100
+UCI HAR,10,3,deepconvlstm,ridge,E,67.78,100
+UCI HAR,10,3,deepconvlstm,cos,E,61.180000000000014,100
+UCI HAR,10,3,deepconvlstm,tuned,E,66.3,100
+UCI HAR,10,3,smodnn_full,ridge,E,80.76,100
+UCI HAR,10,3,smodnn_full,cos,E,65.16000000000001,100
+UCI HAR,10,3,smodnn_full,tuned,E,66.56000000000002,100
+UCI HAR,10,3,mccnngru,ridge,D-strat,85.02000000000001,100
+UCI HAR,10,3,mccnngru,cos,D-strat,82.12,100
+UCI HAR,10,3,mccnngru,tuned,D-strat,85.52000000000001,100
+UCI HAR,10,3,wisnet,ridge,D-strat,91.62,100
+UCI HAR,10,3,wisnet,cos,D-strat,83.96,100
+UCI HAR,10,3,wisnet,tuned,D-strat,86.16,100
+UCI HAR,10,3,hdl_full,ridge,D-strat,89.41999999999999,100
+UCI HAR,10,3,hdl_full,cos,D-strat,85.4,100
+UCI HAR,10,3,hdl_full,tuned,D-strat,88.76000000000002,100
+UCI HAR,10,3,blstm,ridge,D-strat,78.54,100
+UCI HAR,10,3,blstm,cos,D-strat,82.52,100
+UCI HAR,10,3,blstm,tuned,D-strat,83.42,100
+UCI HAR,10,3,amccnn_full,ridge,D-strat,80.22000000000001,100
+UCI HAR,10,3,amccnn_full,cos,D-strat,81.92,100
+UCI HAR,10,3,amccnn_full,tuned,D-strat,82.42,100
+UCI HAR,10,3,cnnlstm,ridge,D-strat,77.89999999999999,100
+UCI HAR,10,3,cnnlstm,cos,D-strat,76.29999999999998,100
+UCI HAR,10,3,cnnlstm,tuned,D-strat,76.08,100
+UCI HAR,10,3,deepconvlstm,ridge,D-strat,53.02,100
+UCI HAR,10,3,deepconvlstm,cos,D-strat,50.8,100
+UCI HAR,10,3,deepconvlstm,tuned,D-strat,52.12,100
+UCI HAR,10,3,smodnn_full,ridge,D-strat,61.959999999999994,100
+UCI HAR,10,3,smodnn_full,cos,D-strat,59.5,100
+UCI HAR,10,3,smodnn_full,tuned,D-strat,61.11999999999998,100
+UCI HAR,10,3,mccnngru,ridge,F-strat,56.98,100
+UCI HAR,10,3,mccnngru,cos,F-strat,54.67999999999999,100
+UCI HAR,10,3,mccnngru,tuned,F-strat,55.36,100
+UCI HAR,10,3,wisnet,ridge,F-strat,53.100000000000016,100
+UCI HAR,10,3,wisnet,cos,F-strat,55.17999999999999,100
+UCI HAR,10,3,wisnet,tuned,F-strat,54.02,100
+UCI HAR,10,3,hdl_full,ridge,F-strat,50.63999999999999,100
+UCI HAR,10,3,hdl_full,cos,F-strat,48.720000000000006,100
+UCI HAR,10,3,hdl_full,tuned,F-strat,49.36000000000001,100
+UCI HAR,10,3,blstm,ridge,F-strat,52.47999999999999,100
+UCI HAR,10,3,blstm,cos,F-strat,50.67999999999999,100
+UCI HAR,10,3,blstm,tuned,F-strat,51.18000000000001,100
+UCI HAR,10,3,amccnn_full,ridge,F-strat,46.44,100
+UCI HAR,10,3,amccnn_full,cos,F-strat,44.93999999999999,100
+UCI HAR,10,3,amccnn_full,tuned,F-strat,45.02000000000001,100
+UCI HAR,10,3,cnnlstm,ridge,F-strat,42.480000000000004,100
+UCI HAR,10,3,cnnlstm,cos,F-strat,38.0,100
+UCI HAR,10,3,cnnlstm,tuned,F-strat,45.42000000000001,100
+UCI HAR,10,3,deepconvlstm,ridge,F-strat,31.580000000000002,100
+UCI HAR,10,3,deepconvlstm,cos,F-strat,30.819999999999997,100
+UCI HAR,10,3,deepconvlstm,tuned,F-strat,32.720000000000006,100
+UCI HAR,10,3,smodnn_full,ridge,F-strat,42.519999999999996,100
+UCI HAR,10,3,smodnn_full,cos,F-strat,31.620000000000005,100
+UCI HAR,10,3,smodnn_full,tuned,F-strat,31.779999999999998,100
+UCI HAR,10,3,mccnngru,ridge,H-gait-k1-strat,43.480000000000004,100
+UCI HAR,10,3,mccnngru,cos,H-gait-k1-strat,45.68,100
+UCI HAR,10,3,mccnngru,tuned,H-gait-k1-strat,43.83999999999999,100
+UCI HAR,10,3,wisnet,ridge,H-gait-k1-strat,46.36,100
+UCI HAR,10,3,wisnet,cos,H-gait-k1-strat,46.68,100
+UCI HAR,10,3,wisnet,tuned,H-gait-k1-strat,46.36,100
+UCI HAR,10,3,hdl_full,ridge,H-gait-k1-strat,36.88,100
+UCI HAR,10,3,hdl_full,cos,H-gait-k1-strat,36.660000000000004,100
+UCI HAR,10,3,hdl_full,tuned,H-gait-k1-strat,36.76,100
+UCI HAR,10,3,blstm,ridge,H-gait-k1-strat,44.12000000000001,100
+UCI HAR,10,3,blstm,cos,H-gait-k1-strat,48.440000000000005,100
+UCI HAR,10,3,blstm,tuned,H-gait-k1-strat,48.300000000000004,100
+UCI HAR,10,3,amccnn_full,ridge,H-gait-k1-strat,38.07999999999999,100
+UCI HAR,10,3,amccnn_full,cos,H-gait-k1-strat,40.34000000000002,100
+UCI HAR,10,3,amccnn_full,tuned,H-gait-k1-strat,41.08000000000001,100
+UCI HAR,10,3,cnnlstm,ridge,H-gait-k1-strat,34.78000000000001,100
+UCI HAR,10,3,cnnlstm,cos,H-gait-k1-strat,35.24,100
+UCI HAR,10,3,cnnlstm,tuned,H-gait-k1-strat,34.68,100
+UCI HAR,10,3,deepconvlstm,ridge,H-gait-k1-strat,28.259999999999998,100
+UCI HAR,10,3,deepconvlstm,cos,H-gait-k1-strat,28.54,100
+UCI HAR,10,3,deepconvlstm,tuned,H-gait-k1-strat,28.099999999999998,100
+UCI HAR,10,3,smodnn_full,ridge,H-gait-k1-strat,27.140000000000004,100
+UCI HAR,10,3,smodnn_full,cos,H-gait-k1-strat,27.22,100
+UCI HAR,10,3,smodnn_full,tuned,H-gait-k1-strat,27.52,100
+UCI HAR,7,3,mccnngru,ridge,B,97.68888888888891,100
+UCI HAR,7,3,mccnngru,cos,B,92.60000000000001,100
+UCI HAR,7,3,mccnngru,tuned,B,96.61111111111113,100
+UCI HAR,7,3,wisnet,ridge,B,90.93333333333334,100
+UCI HAR,7,3,wisnet,cos,B,94.89999999999999,100
+UCI HAR,7,3,wisnet,tuned,B,87.2888888888889,100
+UCI HAR,7,3,hdl_full,ridge,B,95.83333333333333,100
+UCI HAR,7,3,hdl_full,cos,B,95.75555555555555,100
+UCI HAR,7,3,hdl_full,tuned,B,95.54444444444444,100
+UCI HAR,7,3,blstm,ridge,B,93.09999999999998,100
+UCI HAR,7,3,blstm,cos,B,93.32222222222222,100
+UCI HAR,7,3,blstm,tuned,B,91.26666666666668,100
+UCI HAR,7,3,amccnn_full,ridge,B,96.07777777777778,100
+UCI HAR,7,3,amccnn_full,cos,B,91.9777777777778,100
+UCI HAR,7,3,amccnn_full,tuned,B,85.73333333333335,100
+UCI HAR,7,3,cnnlstm,ridge,B,77.47777777777777,100
+UCI HAR,7,3,cnnlstm,cos,B,79.77777777777777,100
+UCI HAR,7,3,cnnlstm,tuned,B,77.47777777777777,100
+UCI HAR,7,3,deepconvlstm,ridge,B,79.92222222222223,100
+UCI HAR,7,3,deepconvlstm,cos,B,78.81111111111112,100
+UCI HAR,7,3,deepconvlstm,tuned,B,80.0888888888889,100
+UCI HAR,7,3,smodnn_full,ridge,B,93.64444444444445,100
+UCI HAR,7,3,smodnn_full,cos,B,94.88888888888887,100
+UCI HAR,7,3,smodnn_full,tuned,B,93.64444444444445,100
+UCI HAR,7,3,mccnngru,ridge,H-har-k1,88.36666666666667,100
+UCI HAR,7,3,mccnngru,cos,H-har-k1,88.5,100
+UCI HAR,7,3,mccnngru,tuned,H-har-k1,88.37777777777777,100
+UCI HAR,7,3,wisnet,ridge,H-har-k1,90.36666666666667,100
+UCI HAR,7,3,wisnet,cos,H-har-k1,90.37777777777778,100
+UCI HAR,7,3,wisnet,tuned,H-har-k1,90.36666666666667,100
+UCI HAR,7,3,hdl_full,ridge,H-har-k1,93.66666666666666,100
+UCI HAR,7,3,hdl_full,cos,H-har-k1,93.71111111111111,100
+UCI HAR,7,3,hdl_full,tuned,H-har-k1,93.89999999999999,100
+UCI HAR,7,3,blstm,ridge,H-har-k1,89.2,100
+UCI HAR,7,3,blstm,cos,H-har-k1,88.94444444444444,100
+UCI HAR,7,3,blstm,tuned,H-har-k1,88.83333333333334,100
+UCI HAR,7,3,amccnn_full,ridge,H-har-k1,88.3777777777778,100
+UCI HAR,7,3,amccnn_full,cos,H-har-k1,88.55555555555557,100
+UCI HAR,7,3,amccnn_full,tuned,H-har-k1,88.33333333333336,100
+UCI HAR,7,3,cnnlstm,ridge,H-har-k1,77.83333333333333,100
+UCI HAR,7,3,cnnlstm,cos,H-har-k1,77.34444444444443,100
+UCI HAR,7,3,cnnlstm,tuned,H-har-k1,77.83333333333333,100
+UCI HAR,7,3,deepconvlstm,ridge,H-har-k1,75.34444444444443,100
+UCI HAR,7,3,deepconvlstm,cos,H-har-k1,75.3,100
+UCI HAR,7,3,deepconvlstm,tuned,H-har-k1,75.27777777777777,100
+UCI HAR,7,3,smodnn_full,ridge,H-har-k1,92.11111111111113,100
+UCI HAR,7,3,smodnn_full,cos,H-har-k1,92.13333333333334,100
+UCI HAR,7,3,smodnn_full,tuned,H-har-k1,92.11111111111113,100
+UCI HAR,7,3,mccnngru,ridge,F,54.86,100
+UCI HAR,7,3,mccnngru,cos,F,55.67999999999999,100
+UCI HAR,7,3,mccnngru,tuned,F,55.080000000000005,100
+UCI HAR,7,3,wisnet,ridge,F,53.68000000000001,100
+UCI HAR,7,3,wisnet,cos,F,54.620000000000005,100
+UCI HAR,7,3,wisnet,tuned,F,53.14,100
+UCI HAR,7,3,hdl_full,ridge,F,50.54000000000002,100
+UCI HAR,7,3,hdl_full,cos,F,50.519999999999996,100
+UCI HAR,7,3,hdl_full,tuned,F,51.16,100
+UCI HAR,7,3,blstm,ridge,F,49.96,100
+UCI HAR,7,3,blstm,cos,F,45.120000000000005,100
+UCI HAR,7,3,blstm,tuned,F,44.72,100
+UCI HAR,7,3,amccnn_full,ridge,F,45.85999999999999,100
+UCI HAR,7,3,amccnn_full,cos,F,46.620000000000005,100
+UCI HAR,7,3,amccnn_full,tuned,F,47.100000000000016,100
+UCI HAR,7,3,cnnlstm,ridge,F,40.38000000000001,100
+UCI HAR,7,3,cnnlstm,cos,F,37.34000000000001,100
+UCI HAR,7,3,cnnlstm,tuned,F,44.440000000000005,100
+UCI HAR,7,3,deepconvlstm,ridge,F,29.600000000000005,100
+UCI HAR,7,3,deepconvlstm,cos,F,30.360000000000003,100
+UCI HAR,7,3,deepconvlstm,tuned,F,29.38,100
+UCI HAR,7,3,smodnn_full,ridge,F,41.46,100
+UCI HAR,7,3,smodnn_full,cos,F,30.019999999999996,100
+UCI HAR,7,3,smodnn_full,tuned,F,29.38,100
+UCI HAR,7,3,mccnngru,ridge,H-gait-k1,45.08,100
+UCI HAR,7,3,mccnngru,cos,H-gait-k1,49.2,100
+UCI HAR,7,3,mccnngru,tuned,H-gait-k1,45.67999999999999,100
+UCI HAR,7,3,wisnet,ridge,H-gait-k1,48.180000000000014,100
+UCI HAR,7,3,wisnet,cos,H-gait-k1,49.46000000000001,100
+UCI HAR,7,3,wisnet,tuned,H-gait-k1,48.980000000000004,100
+UCI HAR,7,3,hdl_full,ridge,H-gait-k1,40.16,100
+UCI HAR,7,3,hdl_full,cos,H-gait-k1,41.3,100
+UCI HAR,7,3,hdl_full,tuned,H-gait-k1,40.940000000000005,100
+UCI HAR,7,3,blstm,ridge,H-gait-k1,44.56,100
+UCI HAR,7,3,blstm,cos,H-gait-k1,46.88,100
+UCI HAR,7,3,blstm,tuned,H-gait-k1,46.96000000000001,100
+UCI HAR,7,3,amccnn_full,ridge,H-gait-k1,41.94,100
+UCI HAR,7,3,amccnn_full,cos,H-gait-k1,43.86,100
+UCI HAR,7,3,amccnn_full,tuned,H-gait-k1,43.599999999999994,100
+UCI HAR,7,3,cnnlstm,ridge,H-gait-k1,38.26,100
+UCI HAR,7,3,cnnlstm,cos,H-gait-k1,37.879999999999995,100
+UCI HAR,7,3,cnnlstm,tuned,H-gait-k1,38.22,100
+UCI HAR,7,3,deepconvlstm,ridge,H-gait-k1,28.500000000000004,100
+UCI HAR,7,3,deepconvlstm,cos,H-gait-k1,28.400000000000002,100
+UCI HAR,7,3,deepconvlstm,tuned,H-gait-k1,28.000000000000004,100
+UCI HAR,7,3,smodnn_full,ridge,H-gait-k1,26.14,100
+UCI HAR,7,3,smodnn_full,cos,H-gait-k1,27.9,100
+UCI HAR,7,3,smodnn_full,tuned,H-gait-k1,28.52,100
+UCI HAR,7,3,mccnngru,ridge,C,99.54,100
+UCI HAR,7,3,mccnngru,cos,C,97.71999999999998,100
+UCI HAR,7,3,mccnngru,tuned,C,99.68,100
+UCI HAR,7,3,wisnet,ridge,C,99.54,100
+UCI HAR,7,3,wisnet,cos,C,97.67999999999999,100
+UCI HAR,7,3,wisnet,tuned,C,97.76,100
+UCI HAR,7,3,hdl_full,ridge,C,98.34,100
+UCI HAR,7,3,hdl_full,cos,C,94.66,100
+UCI HAR,7,3,hdl_full,tuned,C,97.38000000000001,100
+UCI HAR,7,3,blstm,ridge,C,98.48000000000002,100
+UCI HAR,7,3,blstm,cos,C,95.18,100
+UCI HAR,7,3,blstm,tuned,C,94.60000000000001,100
+UCI HAR,7,3,amccnn_full,ridge,C,99.34,100
+UCI HAR,7,3,amccnn_full,cos,C,95.94000000000001,100
+UCI HAR,7,3,amccnn_full,tuned,C,94.72,100
+UCI HAR,7,3,cnnlstm,ridge,C,94.4,100
+UCI HAR,7,3,cnnlstm,cos,C,89.14,100
+UCI HAR,7,3,cnnlstm,tuned,C,94.28000000000002,100
+UCI HAR,7,3,deepconvlstm,ridge,C,77.52000000000001,100
+UCI HAR,7,3,deepconvlstm,cos,C,72.02000000000001,100
+UCI HAR,7,3,deepconvlstm,tuned,C,76.82000000000002,100
+UCI HAR,7,3,smodnn_full,ridge,C,89.57999999999998,100
+UCI HAR,7,3,smodnn_full,cos,C,82.52,100
+UCI HAR,7,3,smodnn_full,tuned,C,83.78,100
+UCI HAR,7,3,mccnngru,ridge,D,93.94,100
+UCI HAR,7,3,mccnngru,cos,D,94.51999999999998,100
+UCI HAR,7,3,mccnngru,tuned,D,96.08,100
+UCI HAR,7,3,wisnet,ridge,D,94.13999999999999,100
+UCI HAR,7,3,wisnet,cos,D,94.3,100
+UCI HAR,7,3,wisnet,tuned,D,95.66,100
+UCI HAR,7,3,hdl_full,ridge,D,92.72,100
+UCI HAR,7,3,hdl_full,cos,D,89.10000000000001,100
+UCI HAR,7,3,hdl_full,tuned,D,92.1,100
+UCI HAR,7,3,blstm,ridge,D,77.3,100
+UCI HAR,7,3,blstm,cos,D,85.24000000000001,100
+UCI HAR,7,3,blstm,tuned,D,84.88000000000001,100
+UCI HAR,7,3,amccnn_full,ridge,D,83.13999999999999,100
+UCI HAR,7,3,amccnn_full,cos,D,89.04,100
+UCI HAR,7,3,amccnn_full,tuned,D,89.18,100
+UCI HAR,7,3,cnnlstm,ridge,D,73.54,100
+UCI HAR,7,3,cnnlstm,cos,D,78.97999999999999,100
+UCI HAR,7,3,cnnlstm,tuned,D,72.42,100
+UCI HAR,7,3,deepconvlstm,ridge,D,46.580000000000005,100
+UCI HAR,7,3,deepconvlstm,cos,D,45.96000000000001,100
+UCI HAR,7,3,deepconvlstm,tuned,D,45.46000000000001,100
+UCI HAR,7,3,smodnn_full,ridge,D,60.239999999999995,100
+UCI HAR,7,3,smodnn_full,cos,D,62.7,100
+UCI HAR,7,3,smodnn_full,tuned,D,62.82000000000001,100
+UCI HAR,7,3,mccnngru,ridge,E,95.39999999999999,100
+UCI HAR,7,3,mccnngru,cos,E,85.88000000000002,100
+UCI HAR,7,3,mccnngru,tuned,E,95.84,100
+UCI HAR,7,3,wisnet,ridge,E,94.46,100
+UCI HAR,7,3,wisnet,cos,E,79.06000000000003,100
+UCI HAR,7,3,wisnet,tuned,E,84.19999999999999,100
+UCI HAR,7,3,hdl_full,ridge,E,83.64000000000001,100
+UCI HAR,7,3,hdl_full,cos,E,74.90000000000002,100
+UCI HAR,7,3,hdl_full,tuned,E,80.98,100
+UCI HAR,7,3,blstm,ridge,E,91.47999999999999,100
+UCI HAR,7,3,blstm,cos,E,82.18,100
+UCI HAR,7,3,blstm,tuned,E,82.15999999999998,100
+UCI HAR,7,3,amccnn_full,ridge,E,97.6,100
+UCI HAR,7,3,amccnn_full,cos,E,79.94000000000003,100
+UCI HAR,7,3,amccnn_full,tuned,E,86.46,100
+UCI HAR,7,3,cnnlstm,ridge,E,87.54000000000002,100
+UCI HAR,7,3,cnnlstm,cos,E,72.38,100
+UCI HAR,7,3,cnnlstm,tuned,E,88.39999999999999,100
+UCI HAR,7,3,deepconvlstm,ridge,E,66.33999999999999,100
+UCI HAR,7,3,deepconvlstm,cos,E,60.38,100
+UCI HAR,7,3,deepconvlstm,tuned,E,64.47999999999999,100
+UCI HAR,7,3,smodnn_full,ridge,E,81.33999999999999,100
+UCI HAR,7,3,smodnn_full,cos,E,63.12,100
+UCI HAR,7,3,smodnn_full,tuned,E,65.61999999999999,100
+UCI HAR,7,3,mccnngru,ridge,D-strat,93.44,100
+UCI HAR,7,3,mccnngru,cos,D-strat,93.85999999999999,100
+UCI HAR,7,3,mccnngru,tuned,D-strat,96.10000000000001,100
+UCI HAR,7,3,wisnet,ridge,D-strat,93.66,100
+UCI HAR,7,3,wisnet,cos,D-strat,93.36000000000001,100
+UCI HAR,7,3,wisnet,tuned,D-strat,94.66000000000003,100
+UCI HAR,7,3,hdl_full,ridge,D-strat,92.56,100
+UCI HAR,7,3,hdl_full,cos,D-strat,88.58,100
+UCI HAR,7,3,hdl_full,tuned,D-strat,91.70000000000002,100
+UCI HAR,7,3,blstm,ridge,D-strat,76.86,100
+UCI HAR,7,3,blstm,cos,D-strat,85.16,100
+UCI HAR,7,3,blstm,tuned,D-strat,84.88,100
+UCI HAR,7,3,amccnn_full,ridge,D-strat,81.5,100
+UCI HAR,7,3,amccnn_full,cos,D-strat,88.74000000000001,100
+UCI HAR,7,3,amccnn_full,tuned,D-strat,88.77999999999999,100
+UCI HAR,7,3,cnnlstm,ridge,D-strat,72.82,100
+UCI HAR,7,3,cnnlstm,cos,D-strat,77.86000000000001,100
+UCI HAR,7,3,cnnlstm,tuned,D-strat,71.24,100
+UCI HAR,7,3,deepconvlstm,ridge,D-strat,46.260000000000005,100
+UCI HAR,7,3,deepconvlstm,cos,D-strat,46.88,100
+UCI HAR,7,3,deepconvlstm,tuned,D-strat,46.14000000000001,100
+UCI HAR,7,3,smodnn_full,ridge,D-strat,60.61999999999998,100
+UCI HAR,7,3,smodnn_full,cos,D-strat,62.7,100
+UCI HAR,7,3,smodnn_full,tuned,D-strat,62.480000000000004,100
+UCI HAR,7,3,mccnngru,ridge,F-strat,56.10000000000001,100
+UCI HAR,7,3,mccnngru,cos,F-strat,56.74,100
+UCI HAR,7,3,mccnngru,tuned,F-strat,55.86,100
+UCI HAR,7,3,wisnet,ridge,F-strat,53.82,100
+UCI HAR,7,3,wisnet,cos,F-strat,56.06,100
+UCI HAR,7,3,wisnet,tuned,F-strat,54.64,100
+UCI HAR,7,3,hdl_full,ridge,F-strat,50.44,100
+UCI HAR,7,3,hdl_full,cos,F-strat,50.12000000000001,100
+UCI HAR,7,3,hdl_full,tuned,F-strat,51.459999999999994,100
+UCI HAR,7,3,blstm,ridge,F-strat,49.72,100
+UCI HAR,7,3,blstm,cos,F-strat,44.06,100
+UCI HAR,7,3,blstm,tuned,F-strat,44.38,100
+UCI HAR,7,3,amccnn_full,ridge,F-strat,44.88,100
+UCI HAR,7,3,amccnn_full,cos,F-strat,46.440000000000005,100
+UCI HAR,7,3,amccnn_full,tuned,F-strat,47.040000000000006,100
+UCI HAR,7,3,cnnlstm,ridge,F-strat,39.760000000000005,100
+UCI HAR,7,3,cnnlstm,cos,F-strat,37.24,100
+UCI HAR,7,3,cnnlstm,tuned,F-strat,43.52,100
+UCI HAR,7,3,deepconvlstm,ridge,F-strat,29.359999999999996,100
+UCI HAR,7,3,deepconvlstm,cos,F-strat,29.18,100
+UCI HAR,7,3,deepconvlstm,tuned,F-strat,30.3,100
+UCI HAR,7,3,smodnn_full,ridge,F-strat,40.54,100
+UCI HAR,7,3,smodnn_full,cos,F-strat,29.78000000000001,100
+UCI HAR,7,3,smodnn_full,tuned,F-strat,29.659999999999997,100
+UCI HAR,7,3,mccnngru,ridge,H-gait-k1-strat,47.1,100
+UCI HAR,7,3,mccnngru,cos,H-gait-k1-strat,48.85999999999999,100
+UCI HAR,7,3,mccnngru,tuned,H-gait-k1-strat,47.300000000000004,100
+UCI HAR,7,3,wisnet,ridge,H-gait-k1-strat,48.7,100
+UCI HAR,7,3,wisnet,cos,H-gait-k1-strat,49.82,100
+UCI HAR,7,3,wisnet,tuned,H-gait-k1-strat,49.04,100
+UCI HAR,7,3,hdl_full,ridge,H-gait-k1-strat,39.24,100
+UCI HAR,7,3,hdl_full,cos,H-gait-k1-strat,40.120000000000005,100
+UCI HAR,7,3,hdl_full,tuned,H-gait-k1-strat,39.68,100
+UCI HAR,7,3,blstm,ridge,H-gait-k1-strat,41.419999999999995,100
+UCI HAR,7,3,blstm,cos,H-gait-k1-strat,43.58,100
+UCI HAR,7,3,blstm,tuned,H-gait-k1-strat,43.64,100
+UCI HAR,7,3,amccnn_full,ridge,H-gait-k1-strat,42.279999999999994,100
+UCI HAR,7,3,amccnn_full,cos,H-gait-k1-strat,43.6,100
+UCI HAR,7,3,amccnn_full,tuned,H-gait-k1-strat,43.42,100
+UCI HAR,7,3,cnnlstm,ridge,H-gait-k1-strat,37.38000000000001,100
+UCI HAR,7,3,cnnlstm,cos,H-gait-k1-strat,37.9,100
+UCI HAR,7,3,cnnlstm,tuned,H-gait-k1-strat,37.38000000000001,100
+UCI HAR,7,3,deepconvlstm,ridge,H-gait-k1-strat,27.500000000000007,100
+UCI HAR,7,3,deepconvlstm,cos,H-gait-k1-strat,27.500000000000004,100
+UCI HAR,7,3,deepconvlstm,tuned,H-gait-k1-strat,27.260000000000005,100
+UCI HAR,7,3,smodnn_full,ridge,H-gait-k1-strat,27.96,100
+UCI HAR,7,3,smodnn_full,cos,H-gait-k1-strat,29.359999999999996,100
+UCI HAR,7,3,smodnn_full,tuned,H-gait-k1-strat,29.18,100
+UCI HAR,19,3,mccnngru,ridge,B,91.6666666666667,100
+UCI HAR,19,3,mccnngru,cos,B,90.55000000000001,100
+UCI HAR,19,3,mccnngru,tuned,B,97.48333333333333,100
+UCI HAR,19,3,wisnet,ridge,B,97.34999999999998,100
+UCI HAR,19,3,wisnet,cos,B,97.13333333333333,100
+UCI HAR,19,3,wisnet,tuned,B,97.68333333333332,100
+UCI HAR,19,3,hdl_full,ridge,B,92.11666666666669,100
+UCI HAR,19,3,hdl_full,cos,B,89.56666666666669,100
+UCI HAR,19,3,hdl_full,tuned,B,89.90000000000002,100
+UCI HAR,19,3,blstm,ridge,B,89.35000000000002,100
+UCI HAR,19,3,blstm,cos,B,89.45000000000002,100
+UCI HAR,19,3,blstm,tuned,B,89.35000000000002,100
+UCI HAR,19,3,amccnn_full,ridge,B,99.4,100
+UCI HAR,19,3,amccnn_full,cos,B,98.66666666666666,100
+UCI HAR,19,3,amccnn_full,tuned,B,99.5,100
+UCI HAR,19,3,cnnlstm,ridge,B,100.0,100
+UCI HAR,19,3,cnnlstm,cos,B,99.36666666666666,100
+UCI HAR,19,3,cnnlstm,tuned,B,100.0,100
+UCI HAR,19,3,deepconvlstm,ridge,B,89.76666666666668,100
+UCI HAR,19,3,deepconvlstm,cos,B,89.71666666666668,100
+UCI HAR,19,3,deepconvlstm,tuned,B,89.73333333333336,100
+UCI HAR,19,3,smodnn_full,ridge,B,89.45000000000002,100
+UCI HAR,19,3,smodnn_full,cos,B,89.45000000000002,100
+UCI HAR,19,3,smodnn_full,tuned,B,89.45000000000002,100
+UCI HAR,19,3,mccnngru,ridge,H-har-k1,91.56666666666669,100
+UCI HAR,19,3,mccnngru,cos,H-har-k1,91.00000000000001,100
+UCI HAR,19,3,mccnngru,tuned,H-har-k1,91.63333333333334,100
+UCI HAR,19,3,wisnet,ridge,H-har-k1,96.51666666666668,100
+UCI HAR,19,3,wisnet,cos,H-har-k1,96.88333333333333,100
+UCI HAR,19,3,wisnet,tuned,H-har-k1,96.51666666666668,100
+UCI HAR,19,3,hdl_full,ridge,H-har-k1,91.58333333333336,100
+UCI HAR,19,3,hdl_full,cos,H-har-k1,91.35000000000002,100
+UCI HAR,19,3,hdl_full,tuned,H-har-k1,91.53333333333335,100
+UCI HAR,19,3,blstm,ridge,H-har-k1,90.05000000000004,100
+UCI HAR,19,3,blstm,cos,H-har-k1,90.05000000000004,100
+UCI HAR,19,3,blstm,tuned,H-har-k1,90.05000000000004,100
+UCI HAR,19,3,amccnn_full,ridge,H-har-k1,99.16666666666666,100
+UCI HAR,19,3,amccnn_full,cos,H-har-k1,98.4,100
+UCI HAR,19,3,amccnn_full,tuned,H-har-k1,99.16666666666666,100
+UCI HAR,19,3,cnnlstm,ridge,H-har-k1,100.0,100
+UCI HAR,19,3,cnnlstm,cos,H-har-k1,99.3,100
+UCI HAR,19,3,cnnlstm,tuned,H-har-k1,100.0,100
+UCI HAR,19,3,deepconvlstm,ridge,H-har-k1,88.2666666666667,100
+UCI HAR,19,3,deepconvlstm,cos,H-har-k1,87.83333333333336,100
+UCI HAR,19,3,deepconvlstm,tuned,H-har-k1,88.38333333333334,100
+UCI HAR,19,3,smodnn_full,ridge,H-har-k1,90.05000000000004,100
+UCI HAR,19,3,smodnn_full,cos,H-har-k1,90.05000000000004,100
+UCI HAR,19,3,smodnn_full,tuned,H-har-k1,90.05000000000004,100
+UCI HAR,19,3,mccnngru,ridge,F,61.18,100
+UCI HAR,19,3,mccnngru,cos,F,57.419999999999995,100
+UCI HAR,19,3,mccnngru,tuned,F,58.900000000000006,100
+UCI HAR,19,3,wisnet,ridge,F,56.06000000000001,100
+UCI HAR,19,3,wisnet,cos,F,57.879999999999995,100
+UCI HAR,19,3,wisnet,tuned,F,55.800000000000004,100
+UCI HAR,19,3,hdl_full,ridge,F,54.42,100
+UCI HAR,19,3,hdl_full,cos,F,53.12,100
+UCI HAR,19,3,hdl_full,tuned,F,54.16000000000001,100
+UCI HAR,19,3,blstm,ridge,F,50.499999999999986,100
+UCI HAR,19,3,blstm,cos,F,51.76,100
+UCI HAR,19,3,blstm,tuned,F,51.800000000000004,100
+UCI HAR,19,3,amccnn_full,ridge,F,46.34,100
+UCI HAR,19,3,amccnn_full,cos,F,47.160000000000004,100
+UCI HAR,19,3,amccnn_full,tuned,F,46.559999999999995,100
+UCI HAR,19,3,cnnlstm,ridge,F,41.35999999999999,100
+UCI HAR,19,3,cnnlstm,cos,F,38.52,100
+UCI HAR,19,3,cnnlstm,tuned,F,43.56,100
+UCI HAR,19,3,deepconvlstm,ridge,F,31.04,100
+UCI HAR,19,3,deepconvlstm,cos,F,31.499999999999993,100
+UCI HAR,19,3,deepconvlstm,tuned,F,30.84,100
+UCI HAR,19,3,smodnn_full,ridge,F,38.800000000000004,100
+UCI HAR,19,3,smodnn_full,cos,F,31.96000000000001,100
+UCI HAR,19,3,smodnn_full,tuned,F,31.64,100
+UCI HAR,19,3,mccnngru,ridge,H-gait-k1,42.660000000000004,100
+UCI HAR,19,3,mccnngru,cos,H-gait-k1,45.64,100
+UCI HAR,19,3,mccnngru,tuned,H-gait-k1,43.10000000000001,100
+UCI HAR,19,3,wisnet,ridge,H-gait-k1,45.459999999999994,100
+UCI HAR,19,3,wisnet,cos,H-gait-k1,46.14,100
+UCI HAR,19,3,wisnet,tuned,H-gait-k1,44.98,100
+UCI HAR,19,3,hdl_full,ridge,H-gait-k1,39.019999999999996,100
+UCI HAR,19,3,hdl_full,cos,H-gait-k1,39.68,100
+UCI HAR,19,3,hdl_full,tuned,H-gait-k1,39.660000000000004,100
+UCI HAR,19,3,blstm,ridge,H-gait-k1,43.68,100
+UCI HAR,19,3,blstm,cos,H-gait-k1,48.25999999999999,100
+UCI HAR,19,3,blstm,tuned,H-gait-k1,47.800000000000004,100
+UCI HAR,19,3,amccnn_full,ridge,H-gait-k1,37.74000000000001,100
+UCI HAR,19,3,amccnn_full,cos,H-gait-k1,38.339999999999996,100
+UCI HAR,19,3,amccnn_full,tuned,H-gait-k1,38.48,100
+UCI HAR,19,3,cnnlstm,ridge,H-gait-k1,35.720000000000006,100
+UCI HAR,19,3,cnnlstm,cos,H-gait-k1,35.96,100
+UCI HAR,19,3,cnnlstm,tuned,H-gait-k1,35.440000000000005,100
+UCI HAR,19,3,deepconvlstm,ridge,H-gait-k1,24.9,100
+UCI HAR,19,3,deepconvlstm,cos,H-gait-k1,26.1,100
+UCI HAR,19,3,deepconvlstm,tuned,H-gait-k1,24.160000000000004,100
+UCI HAR,19,3,smodnn_full,ridge,H-gait-k1,27.72,100
+UCI HAR,19,3,smodnn_full,cos,H-gait-k1,30.98,100
+UCI HAR,19,3,smodnn_full,tuned,H-gait-k1,30.960000000000004,100
+UCI HAR,19,3,mccnngru,ridge,C,99.24,100
+UCI HAR,19,3,mccnngru,cos,C,95.4,100
+UCI HAR,19,3,mccnngru,tuned,C,99.26,100
+UCI HAR,19,3,wisnet,ridge,C,99.62000000000002,100
+UCI HAR,19,3,wisnet,cos,C,96.22,100
+UCI HAR,19,3,wisnet,tuned,C,96.48,100
+UCI HAR,19,3,hdl_full,ridge,C,97.72000000000001,100
+UCI HAR,19,3,hdl_full,cos,C,93.04,100
+UCI HAR,19,3,hdl_full,tuned,C,96.53999999999999,100
+UCI HAR,19,3,blstm,ridge,C,97.5,100
+UCI HAR,19,3,blstm,cos,C,93.82000000000001,100
+UCI HAR,19,3,blstm,tuned,C,91.68,100
+UCI HAR,19,3,amccnn_full,ridge,C,99.64,100
+UCI HAR,19,3,amccnn_full,cos,C,94.44,100
+UCI HAR,19,3,amccnn_full,tuned,C,92.82000000000001,100
+UCI HAR,19,3,cnnlstm,ridge,C,92.82,100
+UCI HAR,19,3,cnnlstm,cos,C,89.28,100
+UCI HAR,19,3,cnnlstm,tuned,C,92.66,100
+UCI HAR,19,3,deepconvlstm,ridge,C,73.52000000000001,100
+UCI HAR,19,3,deepconvlstm,cos,C,69.66,100
+UCI HAR,19,3,deepconvlstm,tuned,C,70.78,100
+UCI HAR,19,3,smodnn_full,ridge,C,88.19999999999999,100
+UCI HAR,19,3,smodnn_full,cos,C,80.93999999999998,100
+UCI HAR,19,3,smodnn_full,tuned,C,82.08,100
+UCI HAR,19,3,mccnngru,ridge,D,92.86,100
+UCI HAR,19,3,mccnngru,cos,D,91.08000000000001,100
+UCI HAR,19,3,mccnngru,tuned,D,94.66000000000001,100
+UCI HAR,19,3,wisnet,ridge,D,98.76,100
+UCI HAR,19,3,wisnet,cos,D,94.48,100
+UCI HAR,19,3,wisnet,tuned,D,95.44000000000001,100
+UCI HAR,19,3,hdl_full,ridge,D,96.91999999999999,100
+UCI HAR,19,3,hdl_full,cos,D,92.88,100
+UCI HAR,19,3,hdl_full,tuned,D,95.48,100
+UCI HAR,19,3,blstm,ridge,D,75.61999999999999,100
+UCI HAR,19,3,blstm,cos,D,86.90000000000002,100
+UCI HAR,19,3,blstm,tuned,D,86.78,100
+UCI HAR,19,3,amccnn_full,ridge,D,83.34,100
+UCI HAR,19,3,amccnn_full,cos,D,83.12,100
+UCI HAR,19,3,amccnn_full,tuned,D,82.54,100
+UCI HAR,19,3,cnnlstm,ridge,D,65.87999999999998,100
+UCI HAR,19,3,cnnlstm,cos,D,74.38,100
+UCI HAR,19,3,cnnlstm,tuned,D,64.74,100
+UCI HAR,19,3,deepconvlstm,ridge,D,53.44,100
+UCI HAR,19,3,deepconvlstm,cos,D,54.320000000000014,100
+UCI HAR,19,3,deepconvlstm,tuned,D,51.9,100
+UCI HAR,19,3,smodnn_full,ridge,D,57.71999999999999,100
+UCI HAR,19,3,smodnn_full,cos,D,56.73999999999999,100
+UCI HAR,19,3,smodnn_full,tuned,D,57.78,100
+UCI HAR,19,3,mccnngru,ridge,E,95.6,100
+UCI HAR,19,3,mccnngru,cos,E,87.28,100
+UCI HAR,19,3,mccnngru,tuned,E,95.25999999999999,100
+UCI HAR,19,3,wisnet,ridge,E,95.10000000000001,100
+UCI HAR,19,3,wisnet,cos,E,81.03999999999998,100
+UCI HAR,19,3,wisnet,tuned,E,86.36,100
+UCI HAR,19,3,hdl_full,ridge,E,84.82000000000002,100
+UCI HAR,19,3,hdl_full,cos,E,76.69999999999999,100
+UCI HAR,19,3,hdl_full,tuned,E,81.96000000000001,100
+UCI HAR,19,3,blstm,ridge,E,91.89999999999999,100
+UCI HAR,19,3,blstm,cos,E,83.86000000000001,100
+UCI HAR,19,3,blstm,tuned,E,83.2,100
+UCI HAR,19,3,amccnn_full,ridge,E,97.5,100
+UCI HAR,19,3,amccnn_full,cos,E,81.51999999999998,100
+UCI HAR,19,3,amccnn_full,tuned,E,86.80000000000001,100
+UCI HAR,19,3,cnnlstm,ridge,E,88.43999999999998,100
+UCI HAR,19,3,cnnlstm,cos,E,75.56000000000002,100
+UCI HAR,19,3,cnnlstm,tuned,E,88.9,100
+UCI HAR,19,3,deepconvlstm,ridge,E,66.3,100
+UCI HAR,19,3,deepconvlstm,cos,E,59.52,100
+UCI HAR,19,3,deepconvlstm,tuned,E,65.48,100
+UCI HAR,19,3,smodnn_full,ridge,E,81.04,100
+UCI HAR,19,3,smodnn_full,cos,E,63.580000000000005,100
+UCI HAR,19,3,smodnn_full,tuned,E,65.5,100
+UCI HAR,19,3,mccnngru,ridge,D-strat,93.93999999999998,100
+UCI HAR,19,3,mccnngru,cos,D-strat,91.30000000000001,100
+UCI HAR,19,3,mccnngru,tuned,D-strat,95.18,100
+UCI HAR,19,3,wisnet,ridge,D-strat,98.06,100
+UCI HAR,19,3,wisnet,cos,D-strat,94.4,100
+UCI HAR,19,3,wisnet,tuned,D-strat,95.22,100
+UCI HAR,19,3,hdl_full,ridge,D-strat,96.67999999999999,100
+UCI HAR,19,3,hdl_full,cos,D-strat,92.58,100
+UCI HAR,19,3,hdl_full,tuned,D-strat,95.5,100
+UCI HAR,19,3,blstm,ridge,D-strat,76.26,100
+UCI HAR,19,3,blstm,cos,D-strat,86.96000000000002,100
+UCI HAR,19,3,blstm,tuned,D-strat,86.68,100
+UCI HAR,19,3,amccnn_full,ridge,D-strat,82.36000000000001,100
+UCI HAR,19,3,amccnn_full,cos,D-strat,83.59999999999998,100
+UCI HAR,19,3,amccnn_full,tuned,D-strat,83.11999999999999,100
+UCI HAR,19,3,cnnlstm,ridge,D-strat,67.54,100
+UCI HAR,19,3,cnnlstm,cos,D-strat,75.47999999999998,100
+UCI HAR,19,3,cnnlstm,tuned,D-strat,66.44,100
+UCI HAR,19,3,deepconvlstm,ridge,D-strat,52.65999999999998,100
+UCI HAR,19,3,deepconvlstm,cos,D-strat,54.82,100
+UCI HAR,19,3,deepconvlstm,tuned,D-strat,51.54,100
+UCI HAR,19,3,smodnn_full,ridge,D-strat,57.58000000000001,100
+UCI HAR,19,3,smodnn_full,cos,D-strat,56.400000000000006,100
+UCI HAR,19,3,smodnn_full,tuned,D-strat,57.06,100
+UCI HAR,19,3,mccnngru,ridge,F-strat,60.42000000000001,100
+UCI HAR,19,3,mccnngru,cos,F-strat,57.96000000000001,100
+UCI HAR,19,3,mccnngru,tuned,F-strat,57.88000000000001,100
+UCI HAR,19,3,wisnet,ridge,F-strat,56.8,100
+UCI HAR,19,3,wisnet,cos,F-strat,57.70000000000001,100
+UCI HAR,19,3,wisnet,tuned,F-strat,55.74000000000001,100
+UCI HAR,19,3,hdl_full,ridge,F-strat,53.67999999999999,100
+UCI HAR,19,3,hdl_full,cos,F-strat,52.86,100
+UCI HAR,19,3,hdl_full,tuned,F-strat,53.86,100
+UCI HAR,19,3,blstm,ridge,F-strat,50.78,100
+UCI HAR,19,3,blstm,cos,F-strat,50.47999999999999,100
+UCI HAR,19,3,blstm,tuned,F-strat,51.42,100
+UCI HAR,19,3,amccnn_full,ridge,F-strat,47.18000000000001,100
+UCI HAR,19,3,amccnn_full,cos,F-strat,46.760000000000005,100
+UCI HAR,19,3,amccnn_full,tuned,F-strat,46.56000000000001,100
+UCI HAR,19,3,cnnlstm,ridge,F-strat,40.04,100
+UCI HAR,19,3,cnnlstm,cos,F-strat,38.26,100
+UCI HAR,19,3,cnnlstm,tuned,F-strat,42.84000000000001,100
+UCI HAR,19,3,deepconvlstm,ridge,F-strat,29.38,100
+UCI HAR,19,3,deepconvlstm,cos,F-strat,30.259999999999998,100
+UCI HAR,19,3,deepconvlstm,tuned,F-strat,29.699999999999992,100
+UCI HAR,19,3,smodnn_full,ridge,F-strat,36.71999999999999,100
+UCI HAR,19,3,smodnn_full,cos,F-strat,29.4,100
+UCI HAR,19,3,smodnn_full,tuned,F-strat,29.48,100
+UCI HAR,19,3,mccnngru,ridge,H-gait-k1-strat,43.839999999999996,100
+UCI HAR,19,3,mccnngru,cos,H-gait-k1-strat,46.980000000000004,100
+UCI HAR,19,3,mccnngru,tuned,H-gait-k1-strat,44.24,100
+UCI HAR,19,3,wisnet,ridge,H-gait-k1-strat,44.120000000000005,100
+UCI HAR,19,3,wisnet,cos,H-gait-k1-strat,45.22,100
+UCI HAR,19,3,wisnet,tuned,H-gait-k1-strat,44.96,100
+UCI HAR,19,3,hdl_full,ridge,H-gait-k1-strat,38.32,100
+UCI HAR,19,3,hdl_full,cos,H-gait-k1-strat,38.900000000000006,100
+UCI HAR,19,3,hdl_full,tuned,H-gait-k1-strat,38.88,100
+UCI HAR,19,3,blstm,ridge,H-gait-k1-strat,44.14,100
+UCI HAR,19,3,blstm,cos,H-gait-k1-strat,47.76,100
+UCI HAR,19,3,blstm,tuned,H-gait-k1-strat,47.3,100
+UCI HAR,19,3,amccnn_full,ridge,H-gait-k1-strat,38.74,100
+UCI HAR,19,3,amccnn_full,cos,H-gait-k1-strat,39.86,100
+UCI HAR,19,3,amccnn_full,tuned,H-gait-k1-strat,39.44,100
+UCI HAR,19,3,cnnlstm,ridge,H-gait-k1-strat,35.72,100
+UCI HAR,19,3,cnnlstm,cos,H-gait-k1-strat,35.42,100
+UCI HAR,19,3,cnnlstm,tuned,H-gait-k1-strat,35.58,100
+UCI HAR,19,3,deepconvlstm,ridge,H-gait-k1-strat,24.820000000000004,100
+UCI HAR,19,3,deepconvlstm,cos,H-gait-k1-strat,25.180000000000003,100
+UCI HAR,19,3,deepconvlstm,tuned,H-gait-k1-strat,24.660000000000004,100
+UCI HAR,19,3,smodnn_full,ridge,H-gait-k1-strat,27.740000000000002,100
+UCI HAR,19,3,smodnn_full,cos,H-gait-k1-strat,29.439999999999998,100
+UCI HAR,19,3,smodnn_full,tuned,H-gait-k1-strat,30.180000000000007,100
+UCI HAR,4,3,mccnngru,ridge,B,95.69999999999999,100
+UCI HAR,4,3,mccnngru,cos,B,94.1888888888889,100
+UCI HAR,4,3,mccnngru,tuned,B,94.14444444444445,100
+UCI HAR,4,3,wisnet,ridge,B,95.95555555555556,100
+UCI HAR,4,3,wisnet,cos,B,96.30000000000001,100
+UCI HAR,4,3,wisnet,tuned,B,95.88888888888887,100
+UCI HAR,4,3,hdl_full,ridge,B,95.24444444444444,100
+UCI HAR,4,3,hdl_full,cos,B,94.74444444444447,100
+UCI HAR,4,3,hdl_full,tuned,B,94.65555555555557,100
+UCI HAR,4,3,blstm,ridge,B,95.64444444444445,100
+UCI HAR,4,3,blstm,cos,B,94.92222222222222,100
+UCI HAR,4,3,blstm,tuned,B,95.63333333333333,100
+UCI HAR,4,3,amccnn_full,ridge,B,95.81111111111112,100
+UCI HAR,4,3,amccnn_full,cos,B,94.69999999999999,100
+UCI HAR,4,3,amccnn_full,tuned,B,94.4,100
+UCI HAR,4,3,cnnlstm,ridge,B,96.27777777777779,100
+UCI HAR,4,3,cnnlstm,cos,B,96.45555555555556,100
+UCI HAR,4,3,cnnlstm,tuned,B,96.27777777777779,100
+UCI HAR,4,3,deepconvlstm,ridge,B,98.0111111111111,100
+UCI HAR,4,3,deepconvlstm,cos,B,99.00000000000003,100
+UCI HAR,4,3,deepconvlstm,tuned,B,97.78888888888889,100
+UCI HAR,4,3,smodnn_full,ridge,B,97.32222222222222,100
+UCI HAR,4,3,smodnn_full,cos,B,96.21111111111111,100
+UCI HAR,4,3,smodnn_full,tuned,B,97.32222222222222,100
+UCI HAR,4,3,mccnngru,ridge,H-har-k1,92.03333333333333,100
+UCI HAR,4,3,mccnngru,cos,H-har-k1,92.17777777777779,100
+UCI HAR,4,3,mccnngru,tuned,H-har-k1,92.0,100
+UCI HAR,4,3,wisnet,ridge,H-har-k1,96.24444444444444,100
+UCI HAR,4,3,wisnet,cos,H-har-k1,96.18888888888888,100
+UCI HAR,4,3,wisnet,tuned,H-har-k1,96.24444444444444,100
+UCI HAR,4,3,hdl_full,ridge,H-har-k1,94.05555555555554,100
+UCI HAR,4,3,hdl_full,cos,H-har-k1,94.54444444444442,100
+UCI HAR,4,3,hdl_full,tuned,H-har-k1,94.68888888888887,100
+UCI HAR,4,3,blstm,ridge,H-har-k1,95.33333333333331,100
+UCI HAR,4,3,blstm,cos,H-har-k1,95.13333333333334,100
+UCI HAR,4,3,blstm,tuned,H-har-k1,95.33333333333331,100
+UCI HAR,4,3,amccnn_full,ridge,H-har-k1,92.32222222222224,100
+UCI HAR,4,3,amccnn_full,cos,H-har-k1,92.78888888888889,100
+UCI HAR,4,3,amccnn_full,tuned,H-har-k1,92.33333333333334,100
+UCI HAR,4,3,cnnlstm,ridge,H-har-k1,94.00000000000001,100
+UCI HAR,4,3,cnnlstm,cos,H-har-k1,92.14444444444443,100
+UCI HAR,4,3,cnnlstm,tuned,H-har-k1,94.00000000000001,100
+UCI HAR,4,3,deepconvlstm,ridge,H-har-k1,96.72222222222223,100
+UCI HAR,4,3,deepconvlstm,cos,H-har-k1,97.94444444444446,100
+UCI HAR,4,3,deepconvlstm,tuned,H-har-k1,96.54444444444445,100
+UCI HAR,4,3,smodnn_full,ridge,H-har-k1,94.00000000000001,100
+UCI HAR,4,3,smodnn_full,cos,H-har-k1,94.26666666666668,100
+UCI HAR,4,3,smodnn_full,tuned,H-har-k1,94.00000000000001,100
+UCI HAR,4,3,mccnngru,ridge,F,61.03999999999999,100
+UCI HAR,4,3,mccnngru,cos,F,56.879999999999995,100
+UCI HAR,4,3,mccnngru,tuned,F,58.019999999999996,100
+UCI HAR,4,3,wisnet,ridge,F,54.82,100
+UCI HAR,4,3,wisnet,cos,F,53.02,100
+UCI HAR,4,3,wisnet,tuned,F,52.52,100
+UCI HAR,4,3,hdl_full,ridge,F,51.49999999999999,100
+UCI HAR,4,3,hdl_full,cos,F,50.2,100
+UCI HAR,4,3,hdl_full,tuned,F,51.0,100
+UCI HAR,4,3,blstm,ridge,F,52.62,100
+UCI HAR,4,3,blstm,cos,F,50.57999999999999,100
+UCI HAR,4,3,blstm,tuned,F,50.39999999999999,100
+UCI HAR,4,3,amccnn_full,ridge,F,47.32,100
+UCI HAR,4,3,amccnn_full,cos,F,45.919999999999995,100
+UCI HAR,4,3,amccnn_full,tuned,F,46.78000000000001,100
+UCI HAR,4,3,cnnlstm,ridge,F,44.14,100
+UCI HAR,4,3,cnnlstm,cos,F,39.059999999999995,100
+UCI HAR,4,3,cnnlstm,tuned,F,46.34,100
+UCI HAR,4,3,deepconvlstm,ridge,F,34.32,100
+UCI HAR,4,3,deepconvlstm,cos,F,33.739999999999995,100
+UCI HAR,4,3,deepconvlstm,tuned,F,34.61999999999999,100
+UCI HAR,4,3,smodnn_full,ridge,F,41.980000000000004,100
+UCI HAR,4,3,smodnn_full,cos,F,33.8,100
+UCI HAR,4,3,smodnn_full,tuned,F,33.760000000000005,100
+UCI HAR,4,3,mccnngru,ridge,H-gait-k1,46.68,100
+UCI HAR,4,3,mccnngru,cos,H-gait-k1,49.39999999999999,100
+UCI HAR,4,3,mccnngru,tuned,H-gait-k1,47.01999999999999,100
+UCI HAR,4,3,wisnet,ridge,H-gait-k1,48.120000000000005,100
+UCI HAR,4,3,wisnet,cos,H-gait-k1,48.50000000000001,100
+UCI HAR,4,3,wisnet,tuned,H-gait-k1,47.24,100
+UCI HAR,4,3,hdl_full,ridge,H-gait-k1,41.22,100
+UCI HAR,4,3,hdl_full,cos,H-gait-k1,42.32,100
+UCI HAR,4,3,hdl_full,tuned,H-gait-k1,42.07999999999999,100
+UCI HAR,4,3,blstm,ridge,H-gait-k1,47.42,100
+UCI HAR,4,3,blstm,cos,H-gait-k1,50.32,100
+UCI HAR,4,3,blstm,tuned,H-gait-k1,50.580000000000005,100
+UCI HAR,4,3,amccnn_full,ridge,H-gait-k1,41.900000000000006,100
+UCI HAR,4,3,amccnn_full,cos,H-gait-k1,43.02000000000001,100
+UCI HAR,4,3,amccnn_full,tuned,H-gait-k1,42.72,100
+UCI HAR,4,3,cnnlstm,ridge,H-gait-k1,39.559999999999995,100
+UCI HAR,4,3,cnnlstm,cos,H-gait-k1,40.00000000000001,100
+UCI HAR,4,3,cnnlstm,tuned,H-gait-k1,39.559999999999995,100
+UCI HAR,4,3,deepconvlstm,ridge,H-gait-k1,27.98,100
+UCI HAR,4,3,deepconvlstm,cos,H-gait-k1,29.7,100
+UCI HAR,4,3,deepconvlstm,tuned,H-gait-k1,27.500000000000004,100
+UCI HAR,4,3,smodnn_full,ridge,H-gait-k1,30.279999999999994,100
+UCI HAR,4,3,smodnn_full,cos,H-gait-k1,31.64,100
+UCI HAR,4,3,smodnn_full,tuned,H-gait-k1,32.44,100
+UCI HAR,4,3,mccnngru,ridge,C,99.86,100
+UCI HAR,4,3,mccnngru,cos,C,98.52000000000001,100
+UCI HAR,4,3,mccnngru,tuned,C,99.84,100
+UCI HAR,4,3,wisnet,ridge,C,99.8,100
+UCI HAR,4,3,wisnet,cos,C,97.84,100
+UCI HAR,4,3,wisnet,tuned,C,98.16000000000001,100
+UCI HAR,4,3,hdl_full,ridge,C,99.08,100
+UCI HAR,4,3,hdl_full,cos,C,96.38000000000001,100
+UCI HAR,4,3,hdl_full,tuned,C,98.0,100
+UCI HAR,4,3,blstm,ridge,C,98.56,100
+UCI HAR,4,3,blstm,cos,C,98.32000000000001,100
+UCI HAR,4,3,blstm,tuned,C,97.4,100
+UCI HAR,4,3,amccnn_full,ridge,C,99.94,100
+UCI HAR,4,3,amccnn_full,cos,C,99.7,100
+UCI HAR,4,3,amccnn_full,tuned,C,99.34,100
+UCI HAR,4,3,cnnlstm,ridge,C,96.64,100
+UCI HAR,4,3,cnnlstm,cos,C,95.88,100
+UCI HAR,4,3,cnnlstm,tuned,C,96.44,100
+UCI HAR,4,3,deepconvlstm,ridge,C,81.44,100
+UCI HAR,4,3,deepconvlstm,cos,C,77.7,100
+UCI HAR,4,3,deepconvlstm,tuned,C,79.78000000000002,100
+UCI HAR,4,3,smodnn_full,ridge,C,91.73999999999998,100
+UCI HAR,4,3,smodnn_full,cos,C,88.44,100
+UCI HAR,4,3,smodnn_full,tuned,C,89.28,100
+UCI HAR,4,3,mccnngru,ridge,D,98.98,100
+UCI HAR,4,3,mccnngru,cos,D,97.46000000000001,100
+UCI HAR,4,3,mccnngru,tuned,D,99.42,100
+UCI HAR,4,3,wisnet,ridge,D,98.44,100
+UCI HAR,4,3,wisnet,cos,D,97.42,100
+UCI HAR,4,3,wisnet,tuned,D,97.7,100
+UCI HAR,4,3,hdl_full,ridge,D,98.02,100
+UCI HAR,4,3,hdl_full,cos,D,96.28,100
+UCI HAR,4,3,hdl_full,tuned,D,98.00000000000001,100
+UCI HAR,4,3,blstm,ridge,D,94.24000000000001,100
+UCI HAR,4,3,blstm,cos,D,97.42000000000002,100
+UCI HAR,4,3,blstm,tuned,D,96.68,100
+UCI HAR,4,3,amccnn_full,ridge,D,97.66000000000001,100
+UCI HAR,4,3,amccnn_full,cos,D,99.46000000000001,100
+UCI HAR,4,3,amccnn_full,tuned,D,98.52000000000001,100
+UCI HAR,4,3,cnnlstm,ridge,D,84.80000000000001,100
+UCI HAR,4,3,cnnlstm,cos,D,92.02,100
+UCI HAR,4,3,cnnlstm,tuned,D,82.58000000000001,100
+UCI HAR,4,3,deepconvlstm,ridge,D,63.56,100
+UCI HAR,4,3,deepconvlstm,cos,D,62.67999999999999,100
+UCI HAR,4,3,deepconvlstm,tuned,D,61.559999999999995,100
+UCI HAR,4,3,smodnn_full,ridge,D,73.39999999999998,100
+UCI HAR,4,3,smodnn_full,cos,D,75.52,100
+UCI HAR,4,3,smodnn_full,tuned,D,75.24,100
+UCI HAR,4,3,mccnngru,ridge,E,95.97999999999998,100
+UCI HAR,4,3,mccnngru,cos,E,88.83999999999999,100
+UCI HAR,4,3,mccnngru,tuned,E,96.58,100
+UCI HAR,4,3,wisnet,ridge,E,94.94000000000001,100
+UCI HAR,4,3,wisnet,cos,E,81.03999999999999,100
+UCI HAR,4,3,wisnet,tuned,E,86.78,100
+UCI HAR,4,3,hdl_full,ridge,E,85.74,100
+UCI HAR,4,3,hdl_full,cos,E,77.0,100
+UCI HAR,4,3,hdl_full,tuned,E,82.98,100
+UCI HAR,4,3,blstm,ridge,E,91.86000000000001,100
+UCI HAR,4,3,blstm,cos,E,84.16,100
+UCI HAR,4,3,blstm,tuned,E,84.53999999999999,100
+UCI HAR,4,3,amccnn_full,ridge,E,97.46,100
+UCI HAR,4,3,amccnn_full,cos,E,82.46,100
+UCI HAR,4,3,amccnn_full,tuned,E,88.44000000000001,100
+UCI HAR,4,3,cnnlstm,ridge,E,88.06,100
+UCI HAR,4,3,cnnlstm,cos,E,75.50000000000001,100
+UCI HAR,4,3,cnnlstm,tuned,E,89.08000000000001,100
+UCI HAR,4,3,deepconvlstm,ridge,E,69.09999999999998,100
+UCI HAR,4,3,deepconvlstm,cos,E,61.540000000000006,100
+UCI HAR,4,3,deepconvlstm,tuned,E,68.46000000000001,100
+UCI HAR,4,3,smodnn_full,ridge,E,83.26,100
+UCI HAR,4,3,smodnn_full,cos,E,65.82,100
+UCI HAR,4,3,smodnn_full,tuned,E,68.84,100
+UCI HAR,4,3,mccnngru,ridge,D-strat,98.96000000000001,100
+UCI HAR,4,3,mccnngru,cos,D-strat,97.6,100
+UCI HAR,4,3,mccnngru,tuned,D-strat,99.44,100
+UCI HAR,4,3,wisnet,ridge,D-strat,98.94000000000001,100
+UCI HAR,4,3,wisnet,cos,D-strat,97.5,100
+UCI HAR,4,3,wisnet,tuned,D-strat,97.76,100
+UCI HAR,4,3,hdl_full,ridge,D-strat,98.28,100
+UCI HAR,4,3,hdl_full,cos,D-strat,96.91999999999997,100
+UCI HAR,4,3,hdl_full,tuned,D-strat,98.08000000000001,100
+UCI HAR,4,3,blstm,ridge,D-strat,94.10000000000001,100
+UCI HAR,4,3,blstm,cos,D-strat,97.67999999999999,100
+UCI HAR,4,3,blstm,tuned,D-strat,96.56000000000002,100
+UCI HAR,4,3,amccnn_full,ridge,D-strat,97.38,100
+UCI HAR,4,3,amccnn_full,cos,D-strat,99.64000000000001,100
+UCI HAR,4,3,amccnn_full,tuned,D-strat,98.78,100
+UCI HAR,4,3,cnnlstm,ridge,D-strat,85.44,100
+UCI HAR,4,3,cnnlstm,cos,D-strat,92.72,100
+UCI HAR,4,3,cnnlstm,tuned,D-strat,83.0,100
+UCI HAR,4,3,deepconvlstm,ridge,D-strat,63.88,100
+UCI HAR,4,3,deepconvlstm,cos,D-strat,61.480000000000004,100
+UCI HAR,4,3,deepconvlstm,tuned,D-strat,61.640000000000015,100
+UCI HAR,4,3,smodnn_full,ridge,D-strat,73.2,100
+UCI HAR,4,3,smodnn_full,cos,D-strat,75.5,100
+UCI HAR,4,3,smodnn_full,tuned,D-strat,75.02,100
+UCI HAR,4,3,mccnngru,ridge,F-strat,59.33999999999999,100
+UCI HAR,4,3,mccnngru,cos,F-strat,56.220000000000006,100
+UCI HAR,4,3,mccnngru,tuned,F-strat,57.54,100
+UCI HAR,4,3,wisnet,ridge,F-strat,54.08,100
+UCI HAR,4,3,wisnet,cos,F-strat,53.37999999999998,100
+UCI HAR,4,3,wisnet,tuned,F-strat,52.660000000000004,100
+UCI HAR,4,3,hdl_full,ridge,F-strat,51.279999999999994,100
+UCI HAR,4,3,hdl_full,cos,F-strat,50.8,100
+UCI HAR,4,3,hdl_full,tuned,F-strat,50.96000000000001,100
+UCI HAR,4,3,blstm,ridge,F-strat,51.80000000000001,100
+UCI HAR,4,3,blstm,cos,F-strat,50.06,100
+UCI HAR,4,3,blstm,tuned,F-strat,50.080000000000005,100
+UCI HAR,4,3,amccnn_full,ridge,F-strat,45.04,100
+UCI HAR,4,3,amccnn_full,cos,F-strat,45.160000000000004,100
+UCI HAR,4,3,amccnn_full,tuned,F-strat,45.72,100
+UCI HAR,4,3,cnnlstm,ridge,F-strat,43.400000000000006,100
+UCI HAR,4,3,cnnlstm,cos,F-strat,38.76,100
+UCI HAR,4,3,cnnlstm,tuned,F-strat,46.08,100
+UCI HAR,4,3,deepconvlstm,ridge,F-strat,34.14,100
+UCI HAR,4,3,deepconvlstm,cos,F-strat,33.36,100
+UCI HAR,4,3,deepconvlstm,tuned,F-strat,34.56,100
+UCI HAR,4,3,smodnn_full,ridge,F-strat,41.540000000000006,100
+UCI HAR,4,3,smodnn_full,cos,F-strat,33.160000000000004,100
+UCI HAR,4,3,smodnn_full,tuned,F-strat,33.54,100
+UCI HAR,4,3,mccnngru,ridge,H-gait-k1-strat,48.58,100
+UCI HAR,4,3,mccnngru,cos,H-gait-k1-strat,50.779999999999994,100
+UCI HAR,4,3,mccnngru,tuned,H-gait-k1-strat,48.86000000000001,100
+UCI HAR,4,3,wisnet,ridge,H-gait-k1-strat,49.099999999999994,100
+UCI HAR,4,3,wisnet,cos,H-gait-k1-strat,48.98,100
+UCI HAR,4,3,wisnet,tuned,H-gait-k1-strat,47.18000000000001,100
+UCI HAR,4,3,hdl_full,ridge,H-gait-k1-strat,39.91999999999999,100
+UCI HAR,4,3,hdl_full,cos,H-gait-k1-strat,40.26,100
+UCI HAR,4,3,hdl_full,tuned,H-gait-k1-strat,40.42,100
+UCI HAR,4,3,blstm,ridge,H-gait-k1-strat,46.68000000000001,100
+UCI HAR,4,3,blstm,cos,H-gait-k1-strat,50.36000000000001,100
+UCI HAR,4,3,blstm,tuned,H-gait-k1-strat,50.72,100
+UCI HAR,4,3,amccnn_full,ridge,H-gait-k1-strat,42.67999999999999,100
+UCI HAR,4,3,amccnn_full,cos,H-gait-k1-strat,43.440000000000005,100
+UCI HAR,4,3,amccnn_full,tuned,H-gait-k1-strat,43.5,100
+UCI HAR,4,3,cnnlstm,ridge,H-gait-k1-strat,40.339999999999996,100
+UCI HAR,4,3,cnnlstm,cos,H-gait-k1-strat,40.66,100
+UCI HAR,4,3,cnnlstm,tuned,H-gait-k1-strat,40.239999999999995,100
+UCI HAR,4,3,deepconvlstm,ridge,H-gait-k1-strat,28.300000000000004,100
+UCI HAR,4,3,deepconvlstm,cos,H-gait-k1-strat,28.439999999999998,100
+UCI HAR,4,3,deepconvlstm,tuned,H-gait-k1-strat,27.90000000000001,100
+UCI HAR,4,3,smodnn_full,ridge,H-gait-k1-strat,28.680000000000007,100
+UCI HAR,4,3,smodnn_full,cos,H-gait-k1-strat,32.0,100
+UCI HAR,4,3,smodnn_full,tuned,H-gait-k1-strat,32.6,100
+UCI HAR,1,3,mccnngru,ridge,B,100.0,100
+UCI HAR,1,3,mccnngru,cos,B,100.0,100
+UCI HAR,1,3,mccnngru,tuned,B,100.0,100
+UCI HAR,1,3,wisnet,ridge,B,100.0,100
+UCI HAR,1,3,wisnet,cos,B,100.0,100
+UCI HAR,1,3,wisnet,tuned,B,100.0,100
+UCI HAR,1,3,hdl_full,ridge,B,100.0,100
+UCI HAR,1,3,hdl_full,cos,B,100.0,100
+UCI HAR,1,3,hdl_full,tuned,B,100.0,100
+UCI HAR,1,3,blstm,ridge,B,99.72222222222223,100
+UCI HAR,1,3,blstm,cos,B,99.71111111111112,100
+UCI HAR,1,3,blstm,tuned,B,99.8,100
+UCI HAR,1,3,amccnn_full,ridge,B,100.0,100
+UCI HAR,1,3,amccnn_full,cos,B,100.0,100
+UCI HAR,1,3,amccnn_full,tuned,B,100.0,100
+UCI HAR,1,3,cnnlstm,ridge,B,100.0,100
+UCI HAR,1,3,cnnlstm,cos,B,100.0,100
+UCI HAR,1,3,cnnlstm,tuned,B,100.0,100
+UCI HAR,1,3,deepconvlstm,ridge,B,96.38888888888887,100
+UCI HAR,1,3,deepconvlstm,cos,B,96.38888888888887,100
+UCI HAR,1,3,deepconvlstm,tuned,B,96.38888888888887,100
+UCI HAR,1,3,smodnn_full,ridge,B,99.34444444444445,100
+UCI HAR,1,3,smodnn_full,cos,B,99.34444444444445,100
+UCI HAR,1,3,smodnn_full,tuned,B,99.34444444444445,100
+UCI HAR,1,3,mccnngru,ridge,H-har-k1,100.0,100
+UCI HAR,1,3,mccnngru,cos,H-har-k1,100.0,100
+UCI HAR,1,3,mccnngru,tuned,H-har-k1,100.0,100
+UCI HAR,1,3,wisnet,ridge,H-har-k1,100.0,100
+UCI HAR,1,3,wisnet,cos,H-har-k1,100.0,100
+UCI HAR,1,3,wisnet,tuned,H-har-k1,100.0,100
+UCI HAR,1,3,hdl_full,ridge,H-har-k1,100.0,100
+UCI HAR,1,3,hdl_full,cos,H-har-k1,100.0,100
+UCI HAR,1,3,hdl_full,tuned,H-har-k1,100.0,100
+UCI HAR,1,3,blstm,ridge,H-har-k1,99.64444444444446,100
+UCI HAR,1,3,blstm,cos,H-har-k1,99.66666666666667,100
+UCI HAR,1,3,blstm,tuned,H-har-k1,99.63333333333334,100
+UCI HAR,1,3,amccnn_full,ridge,H-har-k1,100.0,100
+UCI HAR,1,3,amccnn_full,cos,H-har-k1,100.0,100
+UCI HAR,1,3,amccnn_full,tuned,H-har-k1,100.0,100
+UCI HAR,1,3,cnnlstm,ridge,H-har-k1,100.0,100
+UCI HAR,1,3,cnnlstm,cos,H-har-k1,100.0,100
+UCI HAR,1,3,cnnlstm,tuned,H-har-k1,100.0,100
+UCI HAR,1,3,deepconvlstm,ridge,H-har-k1,96.76666666666665,100
+UCI HAR,1,3,deepconvlstm,cos,H-har-k1,96.76666666666665,100
+UCI HAR,1,3,deepconvlstm,tuned,H-har-k1,96.76666666666665,100
+UCI HAR,1,3,smodnn_full,ridge,H-har-k1,98.51111111111113,100
+UCI HAR,1,3,smodnn_full,cos,H-har-k1,98.4888888888889,100
+UCI HAR,1,3,smodnn_full,tuned,H-har-k1,98.51111111111113,100
+UCI HAR,1,3,mccnngru,ridge,F,58.52,100
+UCI HAR,1,3,mccnngru,cos,F,56.68,100
+UCI HAR,1,3,mccnngru,tuned,F,57.06,100
+UCI HAR,1,3,wisnet,ridge,F,56.05999999999999,100
+UCI HAR,1,3,wisnet,cos,F,57.26,100
+UCI HAR,1,3,wisnet,tuned,F,55.96000000000001,100
+UCI HAR,1,3,hdl_full,ridge,F,52.07999999999999,100
+UCI HAR,1,3,hdl_full,cos,F,50.10000000000001,100
+UCI HAR,1,3,hdl_full,tuned,F,50.94,100
+UCI HAR,1,3,blstm,ridge,F,52.260000000000005,100
+UCI HAR,1,3,blstm,cos,F,50.160000000000004,100
+UCI HAR,1,3,blstm,tuned,F,50.42000000000001,100
+UCI HAR,1,3,amccnn_full,ridge,F,48.34000000000001,100
+UCI HAR,1,3,amccnn_full,cos,F,49.480000000000004,100
+UCI HAR,1,3,amccnn_full,tuned,F,49.28000000000001,100
+UCI HAR,1,3,cnnlstm,ridge,F,44.14,100
+UCI HAR,1,3,cnnlstm,cos,F,39.300000000000004,100
+UCI HAR,1,3,cnnlstm,tuned,F,47.160000000000004,100
+UCI HAR,1,3,deepconvlstm,ridge,F,31.899999999999995,100
+UCI HAR,1,3,deepconvlstm,cos,F,31.900000000000002,100
+UCI HAR,1,3,deepconvlstm,tuned,F,31.46,100
+UCI HAR,1,3,smodnn_full,ridge,F,38.099999999999994,100
+UCI HAR,1,3,smodnn_full,cos,F,31.5,100
+UCI HAR,1,3,smodnn_full,tuned,F,30.579999999999995,100
+UCI HAR,1,3,mccnngru,ridge,H-gait-k1,47.24000000000001,100
+UCI HAR,1,3,mccnngru,cos,H-gait-k1,49.14,100
+UCI HAR,1,3,mccnngru,tuned,H-gait-k1,47.620000000000005,100
+UCI HAR,1,3,wisnet,ridge,H-gait-k1,46.12,100
+UCI HAR,1,3,wisnet,cos,H-gait-k1,48.68,100
+UCI HAR,1,3,wisnet,tuned,H-gait-k1,47.919999999999995,100
+UCI HAR,1,3,hdl_full,ridge,H-gait-k1,38.28,100
+UCI HAR,1,3,hdl_full,cos,H-gait-k1,38.519999999999996,100
+UCI HAR,1,3,hdl_full,tuned,H-gait-k1,38.739999999999995,100
+UCI HAR,1,3,blstm,ridge,H-gait-k1,43.120000000000005,100
+UCI HAR,1,3,blstm,cos,H-gait-k1,46.88,100
+UCI HAR,1,3,blstm,tuned,H-gait-k1,46.86000000000001,100
+UCI HAR,1,3,amccnn_full,ridge,H-gait-k1,42.08,100
+UCI HAR,1,3,amccnn_full,cos,H-gait-k1,44.3,100
+UCI HAR,1,3,amccnn_full,tuned,H-gait-k1,45.02,100
+UCI HAR,1,3,cnnlstm,ridge,H-gait-k1,38.12,100
+UCI HAR,1,3,cnnlstm,cos,H-gait-k1,37.459999999999994,100
+UCI HAR,1,3,cnnlstm,tuned,H-gait-k1,37.93999999999999,100
+UCI HAR,1,3,deepconvlstm,ridge,H-gait-k1,26.720000000000006,100
+UCI HAR,1,3,deepconvlstm,cos,H-gait-k1,27.259999999999994,100
+UCI HAR,1,3,deepconvlstm,tuned,H-gait-k1,26.619999999999997,100
+UCI HAR,1,3,smodnn_full,ridge,H-gait-k1,27.48,100
+UCI HAR,1,3,smodnn_full,cos,H-gait-k1,28.54,100
+UCI HAR,1,3,smodnn_full,tuned,H-gait-k1,28.619999999999994,100
+UCI HAR,1,3,mccnngru,ridge,C,99.92,100
+UCI HAR,1,3,mccnngru,cos,C,99.84,100
+UCI HAR,1,3,mccnngru,tuned,C,99.96000000000001,100
+UCI HAR,1,3,wisnet,ridge,C,99.82,100
+UCI HAR,1,3,wisnet,cos,C,99.62,100
+UCI HAR,1,3,wisnet,tuned,C,99.44000000000001,100
+UCI HAR,1,3,hdl_full,ridge,C,97.92,100
+UCI HAR,1,3,hdl_full,cos,C,96.04,100
+UCI HAR,1,3,hdl_full,tuned,C,97.76000000000002,100
+UCI HAR,1,3,blstm,ridge,C,99.64000000000001,100
+UCI HAR,1,3,blstm,cos,C,99.10000000000001,100
+UCI HAR,1,3,blstm,tuned,C,98.88,100
+UCI HAR,1,3,amccnn_full,ridge,C,99.8,100
+UCI HAR,1,3,amccnn_full,cos,C,99.14,100
+UCI HAR,1,3,amccnn_full,tuned,C,98.66,100
+UCI HAR,1,3,cnnlstm,ridge,C,96.14,100
+UCI HAR,1,3,cnnlstm,cos,C,94.48,100
+UCI HAR,1,3,cnnlstm,tuned,C,96.64000000000001,100
+UCI HAR,1,3,deepconvlstm,ridge,C,75.48,100
+UCI HAR,1,3,deepconvlstm,cos,C,71.4,100
+UCI HAR,1,3,deepconvlstm,tuned,C,73.53999999999999,100
+UCI HAR,1,3,smodnn_full,ridge,C,88.9,100
+UCI HAR,1,3,smodnn_full,cos,C,83.44,100
+UCI HAR,1,3,smodnn_full,tuned,C,82.96,100
+UCI HAR,1,3,mccnngru,ridge,D,99.08,100
+UCI HAR,1,3,mccnngru,cos,D,99.14,100
+UCI HAR,1,3,mccnngru,tuned,D,99.6,100
+UCI HAR,1,3,wisnet,ridge,D,99.08,100
+UCI HAR,1,3,wisnet,cos,D,98.74,100
+UCI HAR,1,3,wisnet,tuned,D,98.38000000000001,100
+UCI HAR,1,3,hdl_full,ridge,D,97.75999999999999,100
+UCI HAR,1,3,hdl_full,cos,D,95.22,100
+UCI HAR,1,3,hdl_full,tuned,D,97.4,100
+UCI HAR,1,3,blstm,ridge,D,89.76,100
+UCI HAR,1,3,blstm,cos,D,97.66000000000001,100
+UCI HAR,1,3,blstm,tuned,D,97.4,100
+UCI HAR,1,3,amccnn_full,ridge,D,94.7,100
+UCI HAR,1,3,amccnn_full,cos,D,97.14,100
+UCI HAR,1,3,amccnn_full,tuned,D,97.0,100
+UCI HAR,1,3,cnnlstm,ridge,D,82.14,100
+UCI HAR,1,3,cnnlstm,cos,D,87.46000000000001,100
+UCI HAR,1,3,cnnlstm,tuned,D,80.53999999999999,100
+UCI HAR,1,3,deepconvlstm,ridge,D,56.92,100
+UCI HAR,1,3,deepconvlstm,cos,D,57.64,100
+UCI HAR,1,3,deepconvlstm,tuned,D,54.92,100
+UCI HAR,1,3,smodnn_full,ridge,D,65.96,100
+UCI HAR,1,3,smodnn_full,cos,D,66.36000000000001,100
+UCI HAR,1,3,smodnn_full,tuned,D,67.17999999999999,100
+UCI HAR,1,3,mccnngru,ridge,E,95.67999999999999,100
+UCI HAR,1,3,mccnngru,cos,E,87.39999999999999,100
+UCI HAR,1,3,mccnngru,tuned,E,96.00000000000001,100
+UCI HAR,1,3,wisnet,ridge,E,94.71999999999998,100
+UCI HAR,1,3,wisnet,cos,E,81.1,100
+UCI HAR,1,3,wisnet,tuned,E,86.04,100
+UCI HAR,1,3,hdl_full,ridge,E,84.94,100
+UCI HAR,1,3,hdl_full,cos,E,77.30000000000001,100
+UCI HAR,1,3,hdl_full,tuned,E,81.99999999999999,100
+UCI HAR,1,3,blstm,ridge,E,92.31999999999998,100
+UCI HAR,1,3,blstm,cos,E,84.84,100
+UCI HAR,1,3,blstm,tuned,E,84.44000000000001,100
+UCI HAR,1,3,amccnn_full,ridge,E,97.32,100
+UCI HAR,1,3,amccnn_full,cos,E,81.46,100
+UCI HAR,1,3,amccnn_full,tuned,E,86.75999999999999,100
+UCI HAR,1,3,cnnlstm,ridge,E,87.96000000000001,100
+UCI HAR,1,3,cnnlstm,cos,E,75.74,100
+UCI HAR,1,3,cnnlstm,tuned,E,89.11999999999999,100
+UCI HAR,1,3,deepconvlstm,ridge,E,68.12,100
+UCI HAR,1,3,deepconvlstm,cos,E,62.940000000000005,100
+UCI HAR,1,3,deepconvlstm,tuned,E,66.46000000000001,100
+UCI HAR,1,3,smodnn_full,ridge,E,81.12,100
+UCI HAR,1,3,smodnn_full,cos,E,64.38000000000001,100
+UCI HAR,1,3,smodnn_full,tuned,E,67.38,100
+UCI HAR,1,3,mccnngru,ridge,D-strat,99.06000000000002,100
+UCI HAR,1,3,mccnngru,cos,D-strat,99.02000000000001,100
+UCI HAR,1,3,mccnngru,tuned,D-strat,99.58000000000001,100
+UCI HAR,1,3,wisnet,ridge,D-strat,98.9,100
+UCI HAR,1,3,wisnet,cos,D-strat,98.56,100
+UCI HAR,1,3,wisnet,tuned,D-strat,98.2,100
+UCI HAR,1,3,hdl_full,ridge,D-strat,97.32,100
+UCI HAR,1,3,hdl_full,cos,D-strat,95.46000000000001,100
+UCI HAR,1,3,hdl_full,tuned,D-strat,97.41999999999999,100
+UCI HAR,1,3,blstm,ridge,D-strat,89.36000000000001,100
+UCI HAR,1,3,blstm,cos,D-strat,97.48,100
+UCI HAR,1,3,blstm,tuned,D-strat,97.2,100
+UCI HAR,1,3,amccnn_full,ridge,D-strat,94.21999999999998,100
+UCI HAR,1,3,amccnn_full,cos,D-strat,97.0,100
+UCI HAR,1,3,amccnn_full,tuned,D-strat,96.75999999999999,100
+UCI HAR,1,3,cnnlstm,ridge,D-strat,81.86,100
+UCI HAR,1,3,cnnlstm,cos,D-strat,87.48,100
+UCI HAR,1,3,cnnlstm,tuned,D-strat,81.2,100
+UCI HAR,1,3,deepconvlstm,ridge,D-strat,57.300000000000004,100
+UCI HAR,1,3,deepconvlstm,cos,D-strat,57.879999999999995,100
+UCI HAR,1,3,deepconvlstm,tuned,D-strat,55.66,100
+UCI HAR,1,3,smodnn_full,ridge,D-strat,67.06,100
+UCI HAR,1,3,smodnn_full,cos,D-strat,66.3,100
+UCI HAR,1,3,smodnn_full,tuned,D-strat,66.96000000000001,100
+UCI HAR,1,3,mccnngru,ridge,F-strat,58.08000000000001,100
+UCI HAR,1,3,mccnngru,cos,F-strat,57.58000000000001,100
+UCI HAR,1,3,mccnngru,tuned,F-strat,56.71999999999999,100
+UCI HAR,1,3,wisnet,ridge,F-strat,55.079999999999984,100
+UCI HAR,1,3,wisnet,cos,F-strat,57.71999999999999,100
+UCI HAR,1,3,wisnet,tuned,F-strat,56.140000000000015,100
+UCI HAR,1,3,hdl_full,ridge,F-strat,51.13999999999999,100
+UCI HAR,1,3,hdl_full,cos,F-strat,50.1,100
+UCI HAR,1,3,hdl_full,tuned,F-strat,50.72000000000001,100
+UCI HAR,1,3,blstm,ridge,F-strat,52.86,100
+UCI HAR,1,3,blstm,cos,F-strat,49.599999999999994,100
+UCI HAR,1,3,blstm,tuned,F-strat,50.46000000000001,100
+UCI HAR,1,3,amccnn_full,ridge,F-strat,46.800000000000004,100
+UCI HAR,1,3,amccnn_full,cos,F-strat,48.96,100
+UCI HAR,1,3,amccnn_full,tuned,F-strat,48.84,100
+UCI HAR,1,3,cnnlstm,ridge,F-strat,42.94000000000001,100
+UCI HAR,1,3,cnnlstm,cos,F-strat,39.84,100
+UCI HAR,1,3,cnnlstm,tuned,F-strat,45.82000000000001,100
+UCI HAR,1,3,deepconvlstm,ridge,F-strat,30.739999999999995,100
+UCI HAR,1,3,deepconvlstm,cos,F-strat,31.2,100
+UCI HAR,1,3,deepconvlstm,tuned,F-strat,31.06,100
+UCI HAR,1,3,smodnn_full,ridge,F-strat,36.82,100
+UCI HAR,1,3,smodnn_full,cos,F-strat,30.720000000000002,100
+UCI HAR,1,3,smodnn_full,tuned,F-strat,30.12,100
+UCI HAR,1,3,mccnngru,ridge,H-gait-k1-strat,46.2,100
+UCI HAR,1,3,mccnngru,cos,H-gait-k1-strat,47.620000000000005,100
+UCI HAR,1,3,mccnngru,tuned,H-gait-k1-strat,46.160000000000004,100
+UCI HAR,1,3,wisnet,ridge,H-gait-k1-strat,46.919999999999995,100
+UCI HAR,1,3,wisnet,cos,H-gait-k1-strat,48.4,100
+UCI HAR,1,3,wisnet,tuned,H-gait-k1-strat,47.660000000000004,100
+UCI HAR,1,3,hdl_full,ridge,H-gait-k1-strat,38.839999999999996,100
+UCI HAR,1,3,hdl_full,cos,H-gait-k1-strat,39.76000000000001,100
+UCI HAR,1,3,hdl_full,tuned,H-gait-k1-strat,39.46,100
+UCI HAR,1,3,blstm,ridge,H-gait-k1-strat,42.42000000000001,100
+UCI HAR,1,3,blstm,cos,H-gait-k1-strat,46.86,100
+UCI HAR,1,3,blstm,tuned,H-gait-k1-strat,46.82,100
+UCI HAR,1,3,amccnn_full,ridge,H-gait-k1-strat,41.34,100
+UCI HAR,1,3,amccnn_full,cos,H-gait-k1-strat,43.26,100
+UCI HAR,1,3,amccnn_full,tuned,H-gait-k1-strat,43.42,100
+UCI HAR,1,3,cnnlstm,ridge,H-gait-k1-strat,36.379999999999995,100
+UCI HAR,1,3,cnnlstm,cos,H-gait-k1-strat,35.699999999999996,100
+UCI HAR,1,3,cnnlstm,tuned,H-gait-k1-strat,36.21999999999999,100
+UCI HAR,1,3,deepconvlstm,ridge,H-gait-k1-strat,28.360000000000003,100
+UCI HAR,1,3,deepconvlstm,cos,H-gait-k1-strat,27.199999999999992,100
+UCI HAR,1,3,deepconvlstm,tuned,H-gait-k1-strat,28.199999999999996,100
+UCI HAR,1,3,smodnn_full,ridge,H-gait-k1-strat,27.0,100
+UCI HAR,1,3,smodnn_full,cos,H-gait-k1-strat,28.76,100
+UCI HAR,1,3,smodnn_full,tuned,H-gait-k1-strat,28.720000000000002,100
+UCI HAR,16,3,mccnngru,ridge,B,76.95555555555556,100
+UCI HAR,16,3,mccnngru,cos,B,70.54444444444444,100
+UCI HAR,16,3,mccnngru,tuned,B,75.16666666666666,100
+UCI HAR,16,3,wisnet,ridge,B,79.01111111111112,100
+UCI HAR,16,3,wisnet,cos,B,73.48888888888888,100
+UCI HAR,16,3,wisnet,tuned,B,79.13333333333331,100
+UCI HAR,16,3,hdl_full,ridge,B,64.51111111111112,100
+UCI HAR,16,3,hdl_full,cos,B,64.31111111111112,100
+UCI HAR,16,3,hdl_full,tuned,B,64.37777777777778,100
+UCI HAR,16,3,blstm,ridge,B,69.6111111111111,100
+UCI HAR,16,3,blstm,cos,B,67.12222222222223,100
+UCI HAR,16,3,blstm,tuned,B,68.82222222222224,100
+UCI HAR,16,3,amccnn_full,ridge,B,74.83333333333334,100
+UCI HAR,16,3,amccnn_full,cos,B,72.02222222222223,100
+UCI HAR,16,3,amccnn_full,tuned,B,72.89999999999999,100
+UCI HAR,16,3,cnnlstm,ridge,B,45.666666666666664,100
+UCI HAR,16,3,cnnlstm,cos,B,42.00000000000001,100
+UCI HAR,16,3,cnnlstm,tuned,B,45.666666666666664,100
+UCI HAR,16,3,deepconvlstm,ridge,B,55.25555555555556,100
+UCI HAR,16,3,deepconvlstm,cos,B,55.033333333333324,100
+UCI HAR,16,3,deepconvlstm,tuned,B,55.599999999999994,100
+UCI HAR,16,3,smodnn_full,ridge,B,69.84444444444446,100
+UCI HAR,16,3,smodnn_full,cos,B,66.84444444444446,100
+UCI HAR,16,3,smodnn_full,tuned,B,69.84444444444446,100
+UCI HAR,16,3,mccnngru,ridge,H-har-k1,72.11111111111111,100
+UCI HAR,16,3,mccnngru,cos,H-har-k1,71.77777777777779,100
+UCI HAR,16,3,mccnngru,tuned,H-har-k1,71.78888888888889,100
+UCI HAR,16,3,wisnet,ridge,H-har-k1,74.77777777777779,100
+UCI HAR,16,3,wisnet,cos,H-har-k1,75.71111111111111,100
+UCI HAR,16,3,wisnet,tuned,H-har-k1,74.64444444444446,100
+UCI HAR,16,3,hdl_full,ridge,H-har-k1,66.42222222222222,100
+UCI HAR,16,3,hdl_full,cos,H-har-k1,66.84444444444445,100
+UCI HAR,16,3,hdl_full,tuned,H-har-k1,66.74444444444445,100
+UCI HAR,16,3,blstm,ridge,H-har-k1,68.85555555555555,100
+UCI HAR,16,3,blstm,cos,H-har-k1,68.64444444444445,100
+UCI HAR,16,3,blstm,tuned,H-har-k1,68.8888888888889,100
+UCI HAR,16,3,amccnn_full,ridge,H-har-k1,73.86666666666666,100
+UCI HAR,16,3,amccnn_full,cos,H-har-k1,73.88888888888887,100
+UCI HAR,16,3,amccnn_full,tuned,H-har-k1,71.87777777777778,100
+UCI HAR,16,3,cnnlstm,ridge,H-har-k1,44.06666666666667,100
+UCI HAR,16,3,cnnlstm,cos,H-har-k1,45.58888888888889,100
+UCI HAR,16,3,cnnlstm,tuned,H-har-k1,44.06666666666667,100
+UCI HAR,16,3,deepconvlstm,ridge,H-har-k1,58.55555555555555,100
+UCI HAR,16,3,deepconvlstm,cos,H-har-k1,57.18888888888889,100
+UCI HAR,16,3,deepconvlstm,tuned,H-har-k1,58.1111111111111,100
+UCI HAR,16,3,smodnn_full,ridge,H-har-k1,69.31111111111113,100
+UCI HAR,16,3,smodnn_full,cos,H-har-k1,69.55555555555557,100
+UCI HAR,16,3,smodnn_full,tuned,H-har-k1,69.31111111111113,100
+UCI HAR,16,3,mccnngru,ridge,F,55.1,100
+UCI HAR,16,3,mccnngru,cos,F,53.620000000000005,100
+UCI HAR,16,3,mccnngru,tuned,F,53.100000000000016,100
+UCI HAR,16,3,wisnet,ridge,F,50.4,100
+UCI HAR,16,3,wisnet,cos,F,52.78,100
+UCI HAR,16,3,wisnet,tuned,F,51.06,100
+UCI HAR,16,3,hdl_full,ridge,F,47.92000000000001,100
+UCI HAR,16,3,hdl_full,cos,F,46.900000000000006,100
+UCI HAR,16,3,hdl_full,tuned,F,47.31999999999999,100
+UCI HAR,16,3,blstm,ridge,F,50.000000000000014,100
+UCI HAR,16,3,blstm,cos,F,46.339999999999996,100
+UCI HAR,16,3,blstm,tuned,F,45.56,100
+UCI HAR,16,3,amccnn_full,ridge,F,43.12,100
+UCI HAR,16,3,amccnn_full,cos,F,44.42,100
+UCI HAR,16,3,amccnn_full,tuned,F,43.66,100
+UCI HAR,16,3,cnnlstm,ridge,F,37.940000000000005,100
+UCI HAR,16,3,cnnlstm,cos,F,33.879999999999995,100
+UCI HAR,16,3,cnnlstm,tuned,F,40.38,100
+UCI HAR,16,3,deepconvlstm,ridge,F,29.520000000000007,100
+UCI HAR,16,3,deepconvlstm,cos,F,28.139999999999997,100
+UCI HAR,16,3,deepconvlstm,tuned,F,30.14,100
+UCI HAR,16,3,smodnn_full,ridge,F,37.84,100
+UCI HAR,16,3,smodnn_full,cos,F,28.759999999999998,100
+UCI HAR,16,3,smodnn_full,tuned,F,28.859999999999996,100
+UCI HAR,16,3,mccnngru,ridge,H-gait-k1,44.96000000000001,100
+UCI HAR,16,3,mccnngru,cos,H-gait-k1,46.099999999999994,100
+UCI HAR,16,3,mccnngru,tuned,H-gait-k1,45.03999999999999,100
+UCI HAR,16,3,wisnet,ridge,H-gait-k1,44.8,100
+UCI HAR,16,3,wisnet,cos,H-gait-k1,45.48,100
+UCI HAR,16,3,wisnet,tuned,H-gait-k1,44.17999999999999,100
+UCI HAR,16,3,hdl_full,ridge,H-gait-k1,36.779999999999994,100
+UCI HAR,16,3,hdl_full,cos,H-gait-k1,37.040000000000006,100
+UCI HAR,16,3,hdl_full,tuned,H-gait-k1,37.36,100
+UCI HAR,16,3,blstm,ridge,H-gait-k1,41.220000000000006,100
+UCI HAR,16,3,blstm,cos,H-gait-k1,43.82000000000001,100
+UCI HAR,16,3,blstm,tuned,H-gait-k1,43.160000000000004,100
+UCI HAR,16,3,amccnn_full,ridge,H-gait-k1,38.100000000000016,100
+UCI HAR,16,3,amccnn_full,cos,H-gait-k1,38.74,100
+UCI HAR,16,3,amccnn_full,tuned,H-gait-k1,38.52,100
+UCI HAR,16,3,cnnlstm,ridge,H-gait-k1,34.0,100
+UCI HAR,16,3,cnnlstm,cos,H-gait-k1,33.980000000000004,100
+UCI HAR,16,3,cnnlstm,tuned,H-gait-k1,33.940000000000005,100
+UCI HAR,16,3,deepconvlstm,ridge,H-gait-k1,28.02,100
+UCI HAR,16,3,deepconvlstm,cos,H-gait-k1,28.88,100
+UCI HAR,16,3,deepconvlstm,tuned,H-gait-k1,27.82,100
+UCI HAR,16,3,smodnn_full,ridge,H-gait-k1,24.519999999999996,100
+UCI HAR,16,3,smodnn_full,cos,H-gait-k1,26.439999999999998,100
+UCI HAR,16,3,smodnn_full,tuned,H-gait-k1,26.86,100
+UCI HAR,16,3,mccnngru,ridge,C,99.50000000000001,100
+UCI HAR,16,3,mccnngru,cos,C,96.03999999999999,100
+UCI HAR,16,3,mccnngru,tuned,C,99.6,100
+UCI HAR,16,3,wisnet,ridge,C,99.06,100
+UCI HAR,16,3,wisnet,cos,C,93.52000000000001,100
+UCI HAR,16,3,wisnet,tuned,C,95.32000000000001,100
+UCI HAR,16,3,hdl_full,ridge,C,97.42000000000002,100
+UCI HAR,16,3,hdl_full,cos,C,93.38000000000001,100
+UCI HAR,16,3,hdl_full,tuned,C,96.42000000000002,100
+UCI HAR,16,3,blstm,ridge,C,97.36,100
+UCI HAR,16,3,blstm,cos,C,94.58,100
+UCI HAR,16,3,blstm,tuned,C,94.69999999999999,100
+UCI HAR,16,3,amccnn_full,ridge,C,99.60000000000001,100
+UCI HAR,16,3,amccnn_full,cos,C,93.16000000000001,100
+UCI HAR,16,3,amccnn_full,tuned,C,95.53999999999999,100
+UCI HAR,16,3,cnnlstm,ridge,C,93.68000000000002,100
+UCI HAR,16,3,cnnlstm,cos,C,89.52000000000002,100
+UCI HAR,16,3,cnnlstm,tuned,C,93.89999999999999,100
+UCI HAR,16,3,deepconvlstm,ridge,C,81.02,100
+UCI HAR,16,3,deepconvlstm,cos,C,74.86,100
+UCI HAR,16,3,deepconvlstm,tuned,C,79.66000000000001,100
+UCI HAR,16,3,smodnn_full,ridge,C,90.90000000000002,100
+UCI HAR,16,3,smodnn_full,cos,C,84.2,100
+UCI HAR,16,3,smodnn_full,tuned,C,85.8,100
+UCI HAR,16,3,mccnngru,ridge,D,83.01999999999998,100
+UCI HAR,16,3,mccnngru,cos,D,82.8,100
+UCI HAR,16,3,mccnngru,tuned,D,84.39999999999998,100
+UCI HAR,16,3,wisnet,ridge,D,79.95999999999998,100
+UCI HAR,16,3,wisnet,cos,D,80.93999999999998,100
+UCI HAR,16,3,wisnet,tuned,D,81.21999999999998,100
+UCI HAR,16,3,hdl_full,ridge,D,80.83999999999999,100
+UCI HAR,16,3,hdl_full,cos,D,81.22,100
+UCI HAR,16,3,hdl_full,tuned,D,80.83999999999999,100
+UCI HAR,16,3,blstm,ridge,D,74.47999999999999,100
+UCI HAR,16,3,blstm,cos,D,81.65999999999998,100
+UCI HAR,16,3,blstm,tuned,D,81.29999999999998,100
+UCI HAR,16,3,amccnn_full,ridge,D,74.45999999999998,100
+UCI HAR,16,3,amccnn_full,cos,D,77.95999999999997,100
+UCI HAR,16,3,amccnn_full,tuned,D,78.09999999999998,100
+UCI HAR,16,3,cnnlstm,ridge,D,71.15999999999998,100
+UCI HAR,16,3,cnnlstm,cos,D,70.0,100
+UCI HAR,16,3,cnnlstm,tuned,D,70.43999999999998,100
+UCI HAR,16,3,deepconvlstm,ridge,D,54.28000000000001,100
+UCI HAR,16,3,deepconvlstm,cos,D,52.660000000000004,100
+UCI HAR,16,3,deepconvlstm,tuned,D,52.12,100
+UCI HAR,16,3,smodnn_full,ridge,D,63.239999999999995,100
+UCI HAR,16,3,smodnn_full,cos,D,65.28,100
+UCI HAR,16,3,smodnn_full,tuned,D,64.77999999999999,100
+UCI HAR,16,3,mccnngru,ridge,E,95.32,100
+UCI HAR,16,3,mccnngru,cos,E,86.22,100
+UCI HAR,16,3,mccnngru,tuned,E,95.38000000000001,100
+UCI HAR,16,3,wisnet,ridge,E,94.53999999999999,100
+UCI HAR,16,3,wisnet,cos,E,78.91999999999999,100
+UCI HAR,16,3,wisnet,tuned,E,84.78,100
+UCI HAR,16,3,hdl_full,ridge,E,83.66000000000001,100
+UCI HAR,16,3,hdl_full,cos,E,75.53999999999999,100
+UCI HAR,16,3,hdl_full,tuned,E,80.45999999999998,100
+UCI HAR,16,3,blstm,ridge,E,91.83999999999997,100
+UCI HAR,16,3,blstm,cos,E,81.2,100
+UCI HAR,16,3,blstm,tuned,E,81.85999999999999,100
+UCI HAR,16,3,amccnn_full,ridge,E,97.27999999999999,100
+UCI HAR,16,3,amccnn_full,cos,E,79.69999999999999,100
+UCI HAR,16,3,amccnn_full,tuned,E,86.94,100
+UCI HAR,16,3,cnnlstm,ridge,E,87.9,100
+UCI HAR,16,3,cnnlstm,cos,E,71.81999999999998,100
+UCI HAR,16,3,cnnlstm,tuned,E,88.74000000000001,100
+UCI HAR,16,3,deepconvlstm,ridge,E,67.12,100
+UCI HAR,16,3,deepconvlstm,cos,E,60.82000000000001,100
+UCI HAR,16,3,deepconvlstm,tuned,E,65.38,100
+UCI HAR,16,3,smodnn_full,ridge,E,82.2,100
+UCI HAR,16,3,smodnn_full,cos,E,63.07999999999999,100
+UCI HAR,16,3,smodnn_full,tuned,E,65.82000000000001,100
+UCI HAR,16,3,mccnngru,ridge,D-strat,82.79999999999998,100
+UCI HAR,16,3,mccnngru,cos,D-strat,82.3,100
+UCI HAR,16,3,mccnngru,tuned,D-strat,83.77999999999999,100
+UCI HAR,16,3,wisnet,ridge,D-strat,80.79999999999998,100
+UCI HAR,16,3,wisnet,cos,D-strat,80.77999999999999,100
+UCI HAR,16,3,wisnet,tuned,D-strat,81.11999999999999,100
+UCI HAR,16,3,hdl_full,ridge,D-strat,80.44,100
+UCI HAR,16,3,hdl_full,cos,D-strat,81.3,100
+UCI HAR,16,3,hdl_full,tuned,D-strat,80.64,100
+UCI HAR,16,3,blstm,ridge,D-strat,74.46,100
+UCI HAR,16,3,blstm,cos,D-strat,81.37999999999998,100
+UCI HAR,16,3,blstm,tuned,D-strat,81.07999999999998,100
+UCI HAR,16,3,amccnn_full,ridge,D-strat,73.33999999999999,100
+UCI HAR,16,3,amccnn_full,cos,D-strat,78.07999999999998,100
+UCI HAR,16,3,amccnn_full,tuned,D-strat,78.27999999999999,100
+UCI HAR,16,3,cnnlstm,ridge,D-strat,69.61999999999998,100
+UCI HAR,16,3,cnnlstm,cos,D-strat,69.65999999999998,100
+UCI HAR,16,3,cnnlstm,tuned,D-strat,69.6,100
+UCI HAR,16,3,deepconvlstm,ridge,D-strat,53.559999999999995,100
+UCI HAR,16,3,deepconvlstm,cos,D-strat,53.11999999999999,100
+UCI HAR,16,3,deepconvlstm,tuned,D-strat,51.94,100
+UCI HAR,16,3,smodnn_full,ridge,D-strat,62.72,100
+UCI HAR,16,3,smodnn_full,cos,D-strat,64.9,100
+UCI HAR,16,3,smodnn_full,tuned,D-strat,64.58,100
+UCI HAR,16,3,mccnngru,ridge,F-strat,55.50000000000001,100
+UCI HAR,16,3,mccnngru,cos,F-strat,53.64000000000001,100
+UCI HAR,16,3,mccnngru,tuned,F-strat,53.67999999999999,100
+UCI HAR,16,3,wisnet,ridge,F-strat,52.06000000000001,100
+UCI HAR,16,3,wisnet,cos,F-strat,53.620000000000005,100
+UCI HAR,16,3,wisnet,tuned,F-strat,51.839999999999996,100
+UCI HAR,16,3,hdl_full,ridge,F-strat,47.68000000000001,100
+UCI HAR,16,3,hdl_full,cos,F-strat,48.02,100
+UCI HAR,16,3,hdl_full,tuned,F-strat,48.02000000000001,100
+UCI HAR,16,3,blstm,ridge,F-strat,47.360000000000014,100
+UCI HAR,16,3,blstm,cos,F-strat,44.78,100
+UCI HAR,16,3,blstm,tuned,F-strat,44.60000000000001,100
+UCI HAR,16,3,amccnn_full,ridge,F-strat,43.18,100
+UCI HAR,16,3,amccnn_full,cos,F-strat,44.10000000000001,100
+UCI HAR,16,3,amccnn_full,tuned,F-strat,43.040000000000006,100
+UCI HAR,16,3,cnnlstm,ridge,F-strat,37.48,100
+UCI HAR,16,3,cnnlstm,cos,F-strat,34.019999999999996,100
+UCI HAR,16,3,cnnlstm,tuned,F-strat,40.22,100
+UCI HAR,16,3,deepconvlstm,ridge,F-strat,28.140000000000004,100
+UCI HAR,16,3,deepconvlstm,cos,F-strat,28.52,100
+UCI HAR,16,3,deepconvlstm,tuned,F-strat,29.359999999999996,100
+UCI HAR,16,3,smodnn_full,ridge,F-strat,37.400000000000006,100
+UCI HAR,16,3,smodnn_full,cos,F-strat,27.42,100
+UCI HAR,16,3,smodnn_full,tuned,F-strat,27.08,100
+UCI HAR,16,3,mccnngru,ridge,H-gait-k1-strat,45.139999999999986,100
+UCI HAR,16,3,mccnngru,cos,H-gait-k1-strat,48.000000000000014,100
+UCI HAR,16,3,mccnngru,tuned,H-gait-k1-strat,45.68,100
+UCI HAR,16,3,wisnet,ridge,H-gait-k1-strat,46.519999999999996,100
+UCI HAR,16,3,wisnet,cos,H-gait-k1-strat,47.02,100
+UCI HAR,16,3,wisnet,tuned,H-gait-k1-strat,45.92,100
+UCI HAR,16,3,hdl_full,ridge,H-gait-k1-strat,38.699999999999996,100
+UCI HAR,16,3,hdl_full,cos,H-gait-k1-strat,39.82,100
+UCI HAR,16,3,hdl_full,tuned,H-gait-k1-strat,38.919999999999995,100
+UCI HAR,16,3,blstm,ridge,H-gait-k1-strat,41.56,100
+UCI HAR,16,3,blstm,cos,H-gait-k1-strat,45.199999999999996,100
+UCI HAR,16,3,blstm,tuned,H-gait-k1-strat,44.739999999999995,100
+UCI HAR,16,3,amccnn_full,ridge,H-gait-k1-strat,39.82,100
+UCI HAR,16,3,amccnn_full,cos,H-gait-k1-strat,41.38,100
+UCI HAR,16,3,amccnn_full,tuned,H-gait-k1-strat,40.9,100
+UCI HAR,16,3,cnnlstm,ridge,H-gait-k1-strat,35.120000000000005,100
+UCI HAR,16,3,cnnlstm,cos,H-gait-k1-strat,34.620000000000005,100
+UCI HAR,16,3,cnnlstm,tuned,H-gait-k1-strat,35.02,100
+UCI HAR,16,3,deepconvlstm,ridge,H-gait-k1-strat,25.58,100
+UCI HAR,16,3,deepconvlstm,cos,H-gait-k1-strat,25.279999999999998,100
+UCI HAR,16,3,deepconvlstm,tuned,H-gait-k1-strat,25.759999999999994,100
+UCI HAR,16,3,smodnn_full,ridge,H-gait-k1-strat,26.58,100
+UCI HAR,16,3,smodnn_full,cos,H-gait-k1-strat,28.12,100
+UCI HAR,16,3,smodnn_full,tuned,H-gait-k1-strat,28.319999999999997,100
+WISDM,7,3,mccnngru,ridge,B,96.35555555555555,100
+WISDM,7,3,mccnngru,cos,B,100.0,100
+WISDM,7,3,mccnngru,tuned,B,95.84444444444443,100
+WISDM,7,3,wisnet,ridge,B,97.93333333333334,100
+WISDM,7,3,wisnet,cos,B,97.6,100
+WISDM,7,3,wisnet,tuned,B,97.28888888888889,100
+WISDM,7,3,hdl_full,ridge,B,94.77777777777776,100
+WISDM,7,3,hdl_full,cos,B,92.75555555555553,100
+WISDM,7,3,hdl_full,tuned,B,93.8,100
+WISDM,7,3,blstm,ridge,B,86.60000000000002,100
+WISDM,7,3,blstm,cos,B,88.42222222222222,100
+WISDM,7,3,blstm,tuned,B,85.04444444444445,100
+WISDM,7,3,amccnn_full,ridge,B,99.6,100
+WISDM,7,3,amccnn_full,cos,B,99.57777777777777,100
+WISDM,7,3,amccnn_full,tuned,B,99.4888888888889,100
+WISDM,7,3,cnnlstm,ridge,B,82.26666666666668,100
+WISDM,7,3,cnnlstm,cos,B,76.22222222222221,100
+WISDM,7,3,cnnlstm,tuned,B,82.26666666666668,100
+WISDM,7,3,deepconvlstm,ridge,B,90.3777777777778,100
+WISDM,7,3,deepconvlstm,cos,B,86.26666666666668,100
+WISDM,7,3,deepconvlstm,tuned,B,90.3777777777778,100
+WISDM,7,3,smodnn_full,ridge,B,98.0,100
+WISDM,7,3,smodnn_full,cos,B,97.02222222222221,100
+WISDM,7,3,smodnn_full,tuned,B,98.0,100
+WISDM,7,3,mccnngru,ridge,H-har-k1,95.28888888888886,100
+WISDM,7,3,mccnngru,cos,H-har-k1,99.95555555555555,100
+WISDM,7,3,mccnngru,tuned,H-har-k1,95.95555555555555,100
+WISDM,7,3,wisnet,ridge,H-har-k1,95.08888888888887,100
+WISDM,7,3,wisnet,cos,H-har-k1,96.55555555555554,100
+WISDM,7,3,wisnet,tuned,H-har-k1,95.33333333333334,100
+WISDM,7,3,hdl_full,ridge,H-har-k1,91.86666666666669,100
+WISDM,7,3,hdl_full,cos,H-har-k1,92.44444444444446,100
+WISDM,7,3,hdl_full,tuned,H-har-k1,92.15555555555557,100
+WISDM,7,3,blstm,ridge,H-har-k1,89.02222222222223,100
+WISDM,7,3,blstm,cos,H-har-k1,89.2,100
+WISDM,7,3,blstm,tuned,H-har-k1,88.91111111111113,100
+WISDM,7,3,amccnn_full,ridge,H-har-k1,98.60000000000001,100
+WISDM,7,3,amccnn_full,cos,H-har-k1,99.02222222222223,100
+WISDM,7,3,amccnn_full,tuned,H-har-k1,98.88888888888889,100
+WISDM,7,3,cnnlstm,ridge,H-har-k1,79.24444444444444,100
+WISDM,7,3,cnnlstm,cos,H-har-k1,79.84444444444443,100
+WISDM,7,3,cnnlstm,tuned,H-har-k1,79.24444444444444,100
+WISDM,7,3,deepconvlstm,ridge,H-har-k1,87.53333333333333,100
+WISDM,7,3,deepconvlstm,cos,H-har-k1,86.95555555555555,100
+WISDM,7,3,deepconvlstm,tuned,H-har-k1,87.53333333333333,100
+WISDM,7,3,smodnn_full,ridge,H-har-k1,97.0222222222222,100
+WISDM,7,3,smodnn_full,cos,H-har-k1,96.99999999999997,100
+WISDM,7,3,smodnn_full,tuned,H-har-k1,97.0222222222222,100
+WISDM,7,3,mccnngru,ridge,F,58.300000000000004,100
+WISDM,7,3,mccnngru,cos,F,62.4,100
+WISDM,7,3,mccnngru,tuned,F,58.300000000000004,100
+WISDM,7,3,wisnet,ridge,F,58.33999999999999,100
+WISDM,7,3,wisnet,cos,F,55.96,100
+WISDM,7,3,wisnet,tuned,F,63.279999999999994,100
+WISDM,7,3,hdl_full,ridge,F,53.1,100
+WISDM,7,3,hdl_full,cos,F,50.12000000000001,100
+WISDM,7,3,hdl_full,tuned,F,50.44,100
+WISDM,7,3,blstm,ridge,F,53.45999999999999,100
+WISDM,7,3,blstm,cos,F,54.54,100
+WISDM,7,3,blstm,tuned,F,51.2,100
+WISDM,7,3,amccnn_full,ridge,F,60.4,100
+WISDM,7,3,amccnn_full,cos,F,62.38,100
+WISDM,7,3,amccnn_full,tuned,F,62.999999999999986,100
+WISDM,7,3,cnnlstm,ridge,F,62.559999999999995,100
+WISDM,7,3,cnnlstm,cos,F,51.739999999999995,100
+WISDM,7,3,cnnlstm,tuned,F,64.76,100
+WISDM,7,3,deepconvlstm,ridge,F,50.46000000000001,100
+WISDM,7,3,deepconvlstm,cos,F,51.29999999999999,100
+WISDM,7,3,deepconvlstm,tuned,F,52.44000000000001,100
+WISDM,7,3,smodnn_full,ridge,F,50.239999999999995,100
+WISDM,7,3,smodnn_full,cos,F,50.09999999999999,100
+WISDM,7,3,smodnn_full,tuned,F,50.239999999999995,100
+WISDM,7,3,mccnngru,ridge,H-gait-k1,47.38,100
+WISDM,7,3,mccnngru,cos,H-gait-k1,48.300000000000004,100
+WISDM,7,3,mccnngru,tuned,H-gait-k1,47.38,100
+WISDM,7,3,wisnet,ridge,H-gait-k1,43.6,100
+WISDM,7,3,wisnet,cos,H-gait-k1,45.099999999999994,100
+WISDM,7,3,wisnet,tuned,H-gait-k1,44.3,100
+WISDM,7,3,hdl_full,ridge,H-gait-k1,36.66,100
+WISDM,7,3,hdl_full,cos,H-gait-k1,36.9,100
+WISDM,7,3,hdl_full,tuned,H-gait-k1,36.62,100
+WISDM,7,3,blstm,ridge,H-gait-k1,45.419999999999995,100
+WISDM,7,3,blstm,cos,H-gait-k1,46.96,100
+WISDM,7,3,blstm,tuned,H-gait-k1,45.419999999999995,100
+WISDM,7,3,amccnn_full,ridge,H-gait-k1,46.14,100
+WISDM,7,3,amccnn_full,cos,H-gait-k1,51.459999999999994,100
+WISDM,7,3,amccnn_full,tuned,H-gait-k1,51.98000000000002,100
+WISDM,7,3,cnnlstm,ridge,H-gait-k1,42.779999999999994,100
+WISDM,7,3,cnnlstm,cos,H-gait-k1,43.48,100
+WISDM,7,3,cnnlstm,tuned,H-gait-k1,43.16,100
+WISDM,7,3,deepconvlstm,ridge,H-gait-k1,42.34,100
+WISDM,7,3,deepconvlstm,cos,H-gait-k1,43.199999999999996,100
+WISDM,7,3,deepconvlstm,tuned,H-gait-k1,43.18000000000001,100
+WISDM,7,3,smodnn_full,ridge,H-gait-k1,42.66,100
+WISDM,7,3,smodnn_full,cos,H-gait-k1,43.39999999999999,100
+WISDM,7,3,smodnn_full,tuned,H-gait-k1,42.66,100
+WISDM,7,3,mccnngru,ridge,C,98.52000000000001,100
+WISDM,7,3,mccnngru,cos,C,96.18,100
+WISDM,7,3,mccnngru,tuned,C,98.52000000000001,100
+WISDM,7,3,wisnet,ridge,C,98.36000000000001,100
+WISDM,7,3,wisnet,cos,C,97.04000000000002,100
+WISDM,7,3,wisnet,tuned,C,98.46,100
+WISDM,7,3,hdl_full,ridge,C,96.76,100
+WISDM,7,3,hdl_full,cos,C,94.50000000000001,100
+WISDM,7,3,hdl_full,tuned,C,96.66,100
+WISDM,7,3,blstm,ridge,C,95.44,100
+WISDM,7,3,blstm,cos,C,95.42000000000002,100
+WISDM,7,3,blstm,tuned,C,94.14,100
+WISDM,7,3,amccnn_full,ridge,C,97.26,100
+WISDM,7,3,amccnn_full,cos,C,94.1,100
+WISDM,7,3,amccnn_full,tuned,C,91.86,100
+WISDM,7,3,cnnlstm,ridge,C,94.94,100
+WISDM,7,3,cnnlstm,cos,C,92.52,100
+WISDM,7,3,cnnlstm,tuned,C,94.83999999999999,100
+WISDM,7,3,deepconvlstm,ridge,C,93.05999999999999,100
+WISDM,7,3,deepconvlstm,cos,C,92.40000000000002,100
+WISDM,7,3,deepconvlstm,tuned,C,93.65999999999998,100
+WISDM,7,3,smodnn_full,ridge,C,92.25999999999999,100
+WISDM,7,3,smodnn_full,cos,C,90.00000000000001,100
+WISDM,7,3,smodnn_full,tuned,C,92.25999999999999,100
+WISDM,7,3,mccnngru,ridge,D,98.21999999999998,100
+WISDM,7,3,mccnngru,cos,D,95.08,100
+WISDM,7,3,mccnngru,tuned,D,98.21999999999998,100
+WISDM,7,3,wisnet,ridge,D,97.96,100
+WISDM,7,3,wisnet,cos,D,96.41999999999999,100
+WISDM,7,3,wisnet,tuned,D,98.18,100
+WISDM,7,3,hdl_full,ridge,D,96.11999999999999,100
+WISDM,7,3,hdl_full,cos,D,93.56000000000002,100
+WISDM,7,3,hdl_full,tuned,D,96.03999999999999,100
+WISDM,7,3,blstm,ridge,D,91.87999999999998,100
+WISDM,7,3,blstm,cos,D,92.64,100
+WISDM,7,3,blstm,tuned,D,87.68,100
+WISDM,7,3,amccnn_full,ridge,D,93.24000000000001,100
+WISDM,7,3,amccnn_full,cos,D,91.60000000000001,100
+WISDM,7,3,amccnn_full,tuned,D,90.02000000000001,100
+WISDM,7,3,cnnlstm,ridge,D,92.4,100
+WISDM,7,3,cnnlstm,cos,D,92.10000000000001,100
+WISDM,7,3,cnnlstm,tuned,D,94.38,100
+WISDM,7,3,deepconvlstm,ridge,D,88.16,100
+WISDM,7,3,deepconvlstm,cos,D,90.88000000000001,100
+WISDM,7,3,deepconvlstm,tuned,D,89.92,100
+WISDM,7,3,smodnn_full,ridge,D,83.28000000000002,100
+WISDM,7,3,smodnn_full,cos,D,82.94000000000001,100
+WISDM,7,3,smodnn_full,tuned,D,83.28000000000002,100
+WISDM,7,3,mccnngru,ridge,E,91.38000000000001,100
+WISDM,7,3,mccnngru,cos,E,83.03999999999998,100
+WISDM,7,3,mccnngru,tuned,E,91.38000000000001,100
+WISDM,7,3,wisnet,ridge,E,88.88,100
+WISDM,7,3,wisnet,cos,E,77.07999999999998,100
+WISDM,7,3,wisnet,tuned,E,86.89999999999999,100
+WISDM,7,3,hdl_full,ridge,E,73.78000000000002,100
+WISDM,7,3,hdl_full,cos,E,65.24,100
+WISDM,7,3,hdl_full,tuned,E,69.56,100
+WISDM,7,3,blstm,ridge,E,82.38000000000001,100
+WISDM,7,3,blstm,cos,E,75.82,100
+WISDM,7,3,blstm,tuned,E,79.44,100
+WISDM,7,3,amccnn_full,ridge,E,90.47999999999999,100
+WISDM,7,3,amccnn_full,cos,E,82.26,100
+WISDM,7,3,amccnn_full,tuned,E,82.6,100
+WISDM,7,3,cnnlstm,ridge,E,83.62,100
+WISDM,7,3,cnnlstm,cos,E,71.08,100
+WISDM,7,3,cnnlstm,tuned,E,81.94000000000001,100
+WISDM,7,3,deepconvlstm,ridge,E,75.38,100
+WISDM,7,3,deepconvlstm,cos,E,67.3,100
+WISDM,7,3,deepconvlstm,tuned,E,74.44,100
+WISDM,7,3,smodnn_full,ridge,E,78.58,100
+WISDM,7,3,smodnn_full,cos,E,69.54,100
+WISDM,7,3,smodnn_full,tuned,E,78.58,100
+WISDM,7,3,mccnngru,ridge,D-strat,98.88,100
+WISDM,7,3,mccnngru,cos,D-strat,96.39999999999999,100
+WISDM,7,3,mccnngru,tuned,D-strat,98.88,100
+WISDM,7,3,wisnet,ridge,D-strat,98.24,100
+WISDM,7,3,wisnet,cos,D-strat,97.48,100
+WISDM,7,3,wisnet,tuned,D-strat,98.42,100
+WISDM,7,3,hdl_full,ridge,D-strat,96.18,100
+WISDM,7,3,hdl_full,cos,D-strat,93.26,100
+WISDM,7,3,hdl_full,tuned,D-strat,95.92,100
+WISDM,7,3,blstm,ridge,D-strat,92.97999999999999,100
+WISDM,7,3,blstm,cos,D-strat,95.12,100
+WISDM,7,3,blstm,tuned,D-strat,89.27999999999999,100
+WISDM,7,3,amccnn_full,ridge,D-strat,97.2,100
+WISDM,7,3,amccnn_full,cos,D-strat,93.46000000000001,100
+WISDM,7,3,amccnn_full,tuned,D-strat,91.78,100
+WISDM,7,3,cnnlstm,ridge,D-strat,93.08000000000001,100
+WISDM,7,3,cnnlstm,cos,D-strat,92.74,100
+WISDM,7,3,cnnlstm,tuned,D-strat,94.98,100
+WISDM,7,3,deepconvlstm,ridge,D-strat,92.16000000000001,100
+WISDM,7,3,deepconvlstm,cos,D-strat,92.8,100
+WISDM,7,3,deepconvlstm,tuned,D-strat,93.32,100
+WISDM,7,3,smodnn_full,ridge,D-strat,88.1,100
+WISDM,7,3,smodnn_full,cos,D-strat,86.4,100
+WISDM,7,3,smodnn_full,tuned,D-strat,88.1,100
+WISDM,7,3,mccnngru,ridge,F-strat,81.66000000000001,100
+WISDM,7,3,mccnngru,cos,F-strat,80.28,100
+WISDM,7,3,mccnngru,tuned,F-strat,81.66000000000001,100
+WISDM,7,3,wisnet,ridge,F-strat,79.18,100
+WISDM,7,3,wisnet,cos,F-strat,73.6,100
+WISDM,7,3,wisnet,tuned,F-strat,79.38,100
+WISDM,7,3,hdl_full,ridge,F-strat,67.74000000000001,100
+WISDM,7,3,hdl_full,cos,F-strat,61.03999999999999,100
+WISDM,7,3,hdl_full,tuned,F-strat,63.779999999999994,100
+WISDM,7,3,blstm,ridge,F-strat,72.58,100
+WISDM,7,3,blstm,cos,F-strat,72.97999999999999,100
+WISDM,7,3,blstm,tuned,F-strat,70.43999999999998,100
+WISDM,7,3,amccnn_full,ridge,F-strat,84.39999999999999,100
+WISDM,7,3,amccnn_full,cos,F-strat,77.33999999999999,100
+WISDM,7,3,amccnn_full,tuned,F-strat,79.21999999999998,100
+WISDM,7,3,cnnlstm,ridge,F-strat,74.77999999999999,100
+WISDM,7,3,cnnlstm,cos,F-strat,66.6,100
+WISDM,7,3,cnnlstm,tuned,F-strat,74.92,100
+WISDM,7,3,deepconvlstm,ridge,F-strat,67.1,100
+WISDM,7,3,deepconvlstm,cos,F-strat,65.66000000000003,100
+WISDM,7,3,deepconvlstm,tuned,F-strat,68.14,100
+WISDM,7,3,smodnn_full,ridge,F-strat,66.1,100
+WISDM,7,3,smodnn_full,cos,F-strat,64.46,100
+WISDM,7,3,smodnn_full,tuned,F-strat,66.1,100
+WISDM,7,3,mccnngru,ridge,H-gait-k1-strat,57.46,100
+WISDM,7,3,mccnngru,cos,H-gait-k1-strat,58.960000000000015,100
+WISDM,7,3,mccnngru,tuned,H-gait-k1-strat,57.46,100
+WISDM,7,3,wisnet,ridge,H-gait-k1-strat,51.59999999999999,100
+WISDM,7,3,wisnet,cos,H-gait-k1-strat,52.64000000000001,100
+WISDM,7,3,wisnet,tuned,H-gait-k1-strat,52.06000000000001,100
+WISDM,7,3,hdl_full,ridge,H-gait-k1-strat,42.760000000000005,100
+WISDM,7,3,hdl_full,cos,H-gait-k1-strat,43.519999999999996,100
+WISDM,7,3,hdl_full,tuned,H-gait-k1-strat,42.720000000000006,100
+WISDM,7,3,blstm,ridge,H-gait-k1-strat,52.36000000000001,100
+WISDM,7,3,blstm,cos,H-gait-k1-strat,53.44,100
+WISDM,7,3,blstm,tuned,H-gait-k1-strat,52.400000000000006,100
+WISDM,7,3,amccnn_full,ridge,H-gait-k1-strat,56.940000000000005,100
+WISDM,7,3,amccnn_full,cos,H-gait-k1-strat,59.9,100
+WISDM,7,3,amccnn_full,tuned,H-gait-k1-strat,59.460000000000015,100
+WISDM,7,3,cnnlstm,ridge,H-gait-k1-strat,48.839999999999996,100
+WISDM,7,3,cnnlstm,cos,H-gait-k1-strat,50.51999999999999,100
+WISDM,7,3,cnnlstm,tuned,H-gait-k1-strat,49.720000000000006,100
+WISDM,7,3,deepconvlstm,ridge,H-gait-k1-strat,48.379999999999995,100
+WISDM,7,3,deepconvlstm,cos,H-gait-k1-strat,50.059999999999995,100
+WISDM,7,3,deepconvlstm,tuned,H-gait-k1-strat,49.10000000000001,100
+WISDM,7,3,smodnn_full,ridge,H-gait-k1-strat,48.58,100
+WISDM,7,3,smodnn_full,cos,H-gait-k1-strat,49.17999999999999,100
+WISDM,7,3,smodnn_full,tuned,H-gait-k1-strat,48.58,100
+WISDM,25,3,mccnngru,ridge,B,96.46666666666665,100
+WISDM,25,3,mccnngru,cos,B,100.0,100
+WISDM,25,3,mccnngru,tuned,B,98.86666666666667,100
+WISDM,25,3,wisnet,ridge,B,88.19999999999999,100
+WISDM,25,3,wisnet,cos,B,80.56666666666665,100
+WISDM,25,3,wisnet,tuned,B,85.79999999999998,100
+WISDM,25,3,hdl_full,ridge,B,83.96666666666667,100
+WISDM,25,3,hdl_full,cos,B,88.56666666666669,100
+WISDM,25,3,hdl_full,tuned,B,84.83333333333336,100
+WISDM,25,3,blstm,ridge,B,77.49999999999999,100
+WISDM,25,3,blstm,cos,B,59.3,100
+WISDM,25,3,blstm,tuned,B,76.36666666666667,100
+WISDM,25,3,amccnn_full,ridge,B,83.3,100
+WISDM,25,3,amccnn_full,cos,B,84.56666666666666,100
+WISDM,25,3,amccnn_full,tuned,B,83.46666666666665,100
+WISDM,25,3,cnnlstm,ridge,B,88.0,100
+WISDM,25,3,cnnlstm,cos,B,83.53333333333333,100
+WISDM,25,3,cnnlstm,tuned,B,88.0,100
+WISDM,25,3,deepconvlstm,ridge,B,94.86666666666667,100
+WISDM,25,3,deepconvlstm,cos,B,84.5,100
+WISDM,25,3,deepconvlstm,tuned,B,94.86666666666667,100
+WISDM,25,3,smodnn_full,ridge,B,85.36666666666667,100
+WISDM,25,3,smodnn_full,cos,B,66.9,100
+WISDM,25,3,smodnn_full,tuned,B,85.36666666666667,100
+WISDM,25,3,mccnngru,ridge,H-har-k1,99.2,100
+WISDM,25,3,mccnngru,cos,H-har-k1,100.0,100
+WISDM,25,3,mccnngru,tuned,H-har-k1,99.5,100
+WISDM,25,3,wisnet,ridge,H-har-k1,80.86666666666667,100
+WISDM,25,3,wisnet,cos,H-har-k1,80.86666666666667,100
+WISDM,25,3,wisnet,tuned,H-har-k1,80.93333333333334,100
+WISDM,25,3,hdl_full,ridge,H-har-k1,85.63333333333335,100
+WISDM,25,3,hdl_full,cos,H-har-k1,85.63333333333335,100
+WISDM,25,3,hdl_full,tuned,H-har-k1,85.63333333333335,100
+WISDM,25,3,blstm,ridge,H-har-k1,60.099999999999994,100
+WISDM,25,3,blstm,cos,H-har-k1,58.8,100
+WISDM,25,3,blstm,tuned,H-har-k1,60.23333333333334,100
+WISDM,25,3,amccnn_full,ridge,H-har-k1,83.66666666666666,100
+WISDM,25,3,amccnn_full,cos,H-har-k1,84.7,100
+WISDM,25,3,amccnn_full,tuned,H-har-k1,84.33333333333333,100
+WISDM,25,3,cnnlstm,ridge,H-har-k1,82.83333333333333,100
+WISDM,25,3,cnnlstm,cos,H-har-k1,81.36666666666666,100
+WISDM,25,3,cnnlstm,tuned,H-har-k1,82.83333333333333,100
+WISDM,25,3,deepconvlstm,ridge,H-har-k1,61.266666666666666,100
+WISDM,25,3,deepconvlstm,cos,H-har-k1,61.1,100
+WISDM,25,3,deepconvlstm,tuned,H-har-k1,61.266666666666666,100
+WISDM,25,3,smodnn_full,ridge,H-har-k1,74.10000000000001,100
+WISDM,25,3,smodnn_full,cos,H-har-k1,66.86666666666665,100
+WISDM,25,3,smodnn_full,tuned,H-har-k1,74.10000000000001,100
+WISDM,25,3,mccnngru,ridge,F,55.720000000000006,100
+WISDM,25,3,mccnngru,cos,F,58.71999999999999,100
+WISDM,25,3,mccnngru,tuned,F,55.720000000000006,100
+WISDM,25,3,wisnet,ridge,F,58.3,100
+WISDM,25,3,wisnet,cos,F,52.38,100
+WISDM,25,3,wisnet,tuned,F,62.1,100
+WISDM,25,3,hdl_full,ridge,F,50.06,100
+WISDM,25,3,hdl_full,cos,F,45.32000000000001,100
+WISDM,25,3,hdl_full,tuned,F,47.44,100
+WISDM,25,3,blstm,ridge,F,50.3,100
+WISDM,25,3,blstm,cos,F,52.98,100
+WISDM,25,3,blstm,tuned,F,48.42000000000001,100
+WISDM,25,3,amccnn_full,ridge,F,56.98,100
+WISDM,25,3,amccnn_full,cos,F,62.72,100
+WISDM,25,3,amccnn_full,tuned,F,63.35999999999999,100
+WISDM,25,3,cnnlstm,ridge,F,60.099999999999994,100
+WISDM,25,3,cnnlstm,cos,F,48.98,100
+WISDM,25,3,cnnlstm,tuned,F,60.919999999999995,100
+WISDM,25,3,deepconvlstm,ridge,F,46.36000000000001,100
+WISDM,25,3,deepconvlstm,cos,F,47.04,100
+WISDM,25,3,deepconvlstm,tuned,F,48.76,100
+WISDM,25,3,smodnn_full,ridge,F,48.06000000000001,100
+WISDM,25,3,smodnn_full,cos,F,47.36,100
+WISDM,25,3,smodnn_full,tuned,F,48.06000000000001,100
+WISDM,25,3,mccnngru,ridge,H-gait-k1,45.580000000000005,100
+WISDM,25,3,mccnngru,cos,H-gait-k1,46.60000000000001,100
+WISDM,25,3,mccnngru,tuned,H-gait-k1,45.580000000000005,100
+WISDM,25,3,wisnet,ridge,H-gait-k1,40.400000000000006,100
+WISDM,25,3,wisnet,cos,H-gait-k1,39.720000000000006,100
+WISDM,25,3,wisnet,tuned,H-gait-k1,39.42,100
+WISDM,25,3,hdl_full,ridge,H-gait-k1,35.54,100
+WISDM,25,3,hdl_full,cos,H-gait-k1,34.78000000000001,100
+WISDM,25,3,hdl_full,tuned,H-gait-k1,35.6,100
+WISDM,25,3,blstm,ridge,H-gait-k1,44.36000000000001,100
+WISDM,25,3,blstm,cos,H-gait-k1,44.559999999999995,100
+WISDM,25,3,blstm,tuned,H-gait-k1,44.36000000000001,100
+WISDM,25,3,amccnn_full,ridge,H-gait-k1,45.66,100
+WISDM,25,3,amccnn_full,cos,H-gait-k1,51.379999999999995,100
+WISDM,25,3,amccnn_full,tuned,H-gait-k1,52.72,100
+WISDM,25,3,cnnlstm,ridge,H-gait-k1,42.32000000000001,100
+WISDM,25,3,cnnlstm,cos,H-gait-k1,42.92,100
+WISDM,25,3,cnnlstm,tuned,H-gait-k1,42.79999999999999,100
+WISDM,25,3,deepconvlstm,ridge,H-gait-k1,39.10000000000001,100
+WISDM,25,3,deepconvlstm,cos,H-gait-k1,39.78000000000001,100
+WISDM,25,3,deepconvlstm,tuned,H-gait-k1,39.580000000000005,100
+WISDM,25,3,smodnn_full,ridge,H-gait-k1,40.56,100
+WISDM,25,3,smodnn_full,cos,H-gait-k1,40.82,100
+WISDM,25,3,smodnn_full,tuned,H-gait-k1,40.56,100
+WISDM,25,3,mccnngru,ridge,C,99.78,100
+WISDM,25,3,mccnngru,cos,C,99.4,100
+WISDM,25,3,mccnngru,tuned,C,99.78,100
+WISDM,25,3,wisnet,ridge,C,99.74000000000001,100
+WISDM,25,3,wisnet,cos,C,99.16000000000001,100
+WISDM,25,3,wisnet,tuned,C,99.58000000000001,100
+WISDM,25,3,hdl_full,ridge,C,97.05999999999999,100
+WISDM,25,3,hdl_full,cos,C,93.02,100
+WISDM,25,3,hdl_full,tuned,C,97.06,100
+WISDM,25,3,blstm,ridge,C,98.27999999999999,100
+WISDM,25,3,blstm,cos,C,97.04,100
+WISDM,25,3,blstm,tuned,C,97.56,100
+WISDM,25,3,amccnn_full,ridge,C,99.28,100
+WISDM,25,3,amccnn_full,cos,C,98.7,100
+WISDM,25,3,amccnn_full,tuned,C,98.60000000000001,100
+WISDM,25,3,cnnlstm,ridge,C,97.72,100
+WISDM,25,3,cnnlstm,cos,C,96.82,100
+WISDM,25,3,cnnlstm,tuned,C,97.82,100
+WISDM,25,3,deepconvlstm,ridge,C,94.01999999999998,100
+WISDM,25,3,deepconvlstm,cos,C,91.66000000000001,100
+WISDM,25,3,deepconvlstm,tuned,C,94.46000000000001,100
+WISDM,25,3,smodnn_full,ridge,C,94.36,100
+WISDM,25,3,smodnn_full,cos,C,91.14,100
+WISDM,25,3,smodnn_full,tuned,C,94.36,100
+WISDM,25,3,mccnngru,ridge,D,89.7,100
+WISDM,25,3,mccnngru,cos,D,93.39999999999999,100
+WISDM,25,3,mccnngru,tuned,D,89.7,100
+WISDM,25,3,wisnet,ridge,D,94.74000000000001,100
+WISDM,25,3,wisnet,cos,D,95.46,100
+WISDM,25,3,wisnet,tuned,D,96.24000000000001,100
+WISDM,25,3,hdl_full,ridge,D,89.53999999999999,100
+WISDM,25,3,hdl_full,cos,D,84.21999999999998,100
+WISDM,25,3,hdl_full,tuned,D,89.82,100
+WISDM,25,3,blstm,ridge,D,87.3,100
+WISDM,25,3,blstm,cos,D,91.17999999999999,100
+WISDM,25,3,blstm,tuned,D,83.84,100
+WISDM,25,3,amccnn_full,ridge,D,87.71999999999998,100
+WISDM,25,3,amccnn_full,cos,D,91.44,100
+WISDM,25,3,amccnn_full,tuned,D,91.82,100
+WISDM,25,3,cnnlstm,ridge,D,91.6,100
+WISDM,25,3,cnnlstm,cos,D,95.02000000000001,100
+WISDM,25,3,cnnlstm,tuned,D,93.72,100
+WISDM,25,3,deepconvlstm,ridge,D,81.02,100
+WISDM,25,3,deepconvlstm,cos,D,83.18,100
+WISDM,25,3,deepconvlstm,tuned,D,82.41999999999997,100
+WISDM,25,3,smodnn_full,ridge,D,78.7,100
+WISDM,25,3,smodnn_full,cos,D,84.36,100
+WISDM,25,3,smodnn_full,tuned,D,78.7,100
+WISDM,25,3,mccnngru,ridge,E,92.74,100
+WISDM,25,3,mccnngru,cos,E,84.48000000000002,100
+WISDM,25,3,mccnngru,tuned,E,92.74,100
+WISDM,25,3,wisnet,ridge,E,88.53999999999999,100
+WISDM,25,3,wisnet,cos,E,77.42,100
+WISDM,25,3,wisnet,tuned,E,87.05999999999997,100
+WISDM,25,3,hdl_full,ridge,E,72.0,100
+WISDM,25,3,hdl_full,cos,E,66.11999999999999,100
+WISDM,25,3,hdl_full,tuned,E,67.93999999999998,100
+WISDM,25,3,blstm,ridge,E,84.06,100
+WISDM,25,3,blstm,cos,E,77.52,100
+WISDM,25,3,blstm,tuned,E,80.79999999999998,100
+WISDM,25,3,amccnn_full,ridge,E,91.39999999999998,100
+WISDM,25,3,amccnn_full,cos,E,83.14,100
+WISDM,25,3,amccnn_full,tuned,E,84.38000000000001,100
+WISDM,25,3,cnnlstm,ridge,E,84.02,100
+WISDM,25,3,cnnlstm,cos,E,70.35999999999999,100
+WISDM,25,3,cnnlstm,tuned,E,82.52,100
+WISDM,25,3,deepconvlstm,ridge,E,75.94,100
+WISDM,25,3,deepconvlstm,cos,E,67.9,100
+WISDM,25,3,deepconvlstm,tuned,E,75.44000000000001,100
+WISDM,25,3,smodnn_full,ridge,E,78.19999999999999,100
+WISDM,25,3,smodnn_full,cos,E,67.6,100
+WISDM,25,3,smodnn_full,tuned,E,78.19999999999999,100
+WISDM,25,3,mccnngru,ridge,D-strat,99.64,100
+WISDM,25,3,mccnngru,cos,D-strat,99.56,100
+WISDM,25,3,mccnngru,tuned,D-strat,99.64,100
+WISDM,25,3,wisnet,ridge,D-strat,99.17999999999999,100
+WISDM,25,3,wisnet,cos,D-strat,98.55999999999999,100
+WISDM,25,3,wisnet,tuned,D-strat,99.26,100
+WISDM,25,3,hdl_full,ridge,D-strat,95.92,100
+WISDM,25,3,hdl_full,cos,D-strat,91.61999999999999,100
+WISDM,25,3,hdl_full,tuned,D-strat,95.80000000000001,100
+WISDM,25,3,blstm,ridge,D-strat,97.32000000000001,100
+WISDM,25,3,blstm,cos,D-strat,96.44,100
+WISDM,25,3,blstm,tuned,D-strat,95.30000000000001,100
+WISDM,25,3,amccnn_full,ridge,D-strat,98.55999999999999,100
+WISDM,25,3,amccnn_full,cos,D-strat,97.0,100
+WISDM,25,3,amccnn_full,tuned,D-strat,97.0,100
+WISDM,25,3,cnnlstm,ridge,D-strat,96.18,100
+WISDM,25,3,cnnlstm,cos,D-strat,96.63999999999999,100
+WISDM,25,3,cnnlstm,tuned,D-strat,97.08,100
+WISDM,25,3,deepconvlstm,ridge,D-strat,92.78,100
+WISDM,25,3,deepconvlstm,cos,D-strat,91.3,100
+WISDM,25,3,deepconvlstm,tuned,D-strat,93.61999999999999,100
+WISDM,25,3,smodnn_full,ridge,D-strat,91.52,100
+WISDM,25,3,smodnn_full,cos,D-strat,89.62,100
+WISDM,25,3,smodnn_full,tuned,D-strat,91.52,100
+WISDM,25,3,mccnngru,ridge,F-strat,83.32,100
+WISDM,25,3,mccnngru,cos,F-strat,82.4,100
+WISDM,25,3,mccnngru,tuned,F-strat,83.32,100
+WISDM,25,3,wisnet,ridge,F-strat,81.52,100
+WISDM,25,3,wisnet,cos,F-strat,74.38,100
+WISDM,25,3,wisnet,tuned,F-strat,82.53999999999999,100
+WISDM,25,3,hdl_full,ridge,F-strat,68.10000000000001,100
+WISDM,25,3,hdl_full,cos,F-strat,60.80000000000001,100
+WISDM,25,3,hdl_full,tuned,F-strat,64.43999999999998,100
+WISDM,25,3,blstm,ridge,F-strat,73.54000000000003,100
+WISDM,25,3,blstm,cos,F-strat,73.0,100
+WISDM,25,3,blstm,tuned,F-strat,71.46000000000001,100
+WISDM,25,3,amccnn_full,ridge,F-strat,85.12,100
+WISDM,25,3,amccnn_full,cos,F-strat,80.19999999999999,100
+WISDM,25,3,amccnn_full,tuned,F-strat,81.92,100
+WISDM,25,3,cnnlstm,ridge,F-strat,74.75999999999999,100
+WISDM,25,3,cnnlstm,cos,F-strat,67.66000000000001,100
+WISDM,25,3,cnnlstm,tuned,F-strat,75.29999999999998,100
+WISDM,25,3,deepconvlstm,ridge,F-strat,66.88,100
+WISDM,25,3,deepconvlstm,cos,F-strat,65.18,100
+WISDM,25,3,deepconvlstm,tuned,F-strat,68.52,100
+WISDM,25,3,smodnn_full,ridge,F-strat,64.76,100
+WISDM,25,3,smodnn_full,cos,F-strat,61.24000000000001,100
+WISDM,25,3,smodnn_full,tuned,F-strat,64.76,100
+WISDM,25,3,mccnngru,ridge,H-gait-k1-strat,59.760000000000005,100
+WISDM,25,3,mccnngru,cos,H-gait-k1-strat,61.00000000000001,100
+WISDM,25,3,mccnngru,tuned,H-gait-k1-strat,59.760000000000005,100
+WISDM,25,3,wisnet,ridge,H-gait-k1-strat,50.38,100
+WISDM,25,3,wisnet,cos,H-gait-k1-strat,51.22,100
+WISDM,25,3,wisnet,tuned,H-gait-k1-strat,50.85999999999999,100
+WISDM,25,3,hdl_full,ridge,H-gait-k1-strat,41.3,100
+WISDM,25,3,hdl_full,cos,H-gait-k1-strat,41.78,100
+WISDM,25,3,hdl_full,tuned,H-gait-k1-strat,41.279999999999994,100
+WISDM,25,3,blstm,ridge,H-gait-k1-strat,52.72,100
+WISDM,25,3,blstm,cos,H-gait-k1-strat,53.459999999999994,100
+WISDM,25,3,blstm,tuned,H-gait-k1-strat,52.52,100
+WISDM,25,3,amccnn_full,ridge,H-gait-k1-strat,57.85999999999999,100
+WISDM,25,3,amccnn_full,cos,H-gait-k1-strat,61.87999999999999,100
+WISDM,25,3,amccnn_full,tuned,H-gait-k1-strat,60.80000000000001,100
+WISDM,25,3,cnnlstm,ridge,H-gait-k1-strat,48.58,100
+WISDM,25,3,cnnlstm,cos,H-gait-k1-strat,49.82,100
+WISDM,25,3,cnnlstm,tuned,H-gait-k1-strat,49.03999999999999,100
+WISDM,25,3,deepconvlstm,ridge,H-gait-k1-strat,47.49999999999999,100
+WISDM,25,3,deepconvlstm,cos,H-gait-k1-strat,48.28,100
+WISDM,25,3,deepconvlstm,tuned,H-gait-k1-strat,47.98,100
+WISDM,25,3,smodnn_full,ridge,H-gait-k1-strat,48.18,100
+WISDM,25,3,smodnn_full,cos,H-gait-k1-strat,48.379999999999995,100
+WISDM,25,3,smodnn_full,tuned,H-gait-k1-strat,48.18,100
+WISDM,30,3,mccnngru,ridge,B,72.91666666666667,100
+WISDM,30,3,mccnngru,cos,B,69.53333333333336,100
+WISDM,30,3,mccnngru,tuned,B,74.05000000000001,100
+WISDM,30,3,wisnet,ridge,B,64.88333333333334,100
+WISDM,30,3,wisnet,cos,B,66.65000000000002,100
+WISDM,30,3,wisnet,tuned,B,64.30000000000001,100
+WISDM,30,3,hdl_full,ridge,B,63.45,100
+WISDM,30,3,hdl_full,cos,B,62.25000000000001,100
+WISDM,30,3,hdl_full,tuned,B,62.71666666666669,100
+WISDM,30,3,blstm,ridge,B,68.95,100
+WISDM,30,3,blstm,cos,B,65.71666666666665,100
+WISDM,30,3,blstm,tuned,B,69.11666666666669,100
+WISDM,30,3,amccnn_full,ridge,B,71.93333333333334,100
+WISDM,30,3,amccnn_full,cos,B,70.50000000000001,100
+WISDM,30,3,amccnn_full,tuned,B,70.91666666666667,100
+WISDM,30,3,cnnlstm,ridge,B,68.13333333333334,100
+WISDM,30,3,cnnlstm,cos,B,64.91666666666667,100
+WISDM,30,3,cnnlstm,tuned,B,68.13333333333334,100
+WISDM,30,3,deepconvlstm,ridge,B,62.05000000000002,100
+WISDM,30,3,deepconvlstm,cos,B,62.949999999999996,100
+WISDM,30,3,deepconvlstm,tuned,B,62.05000000000002,100
+WISDM,30,3,smodnn_full,ridge,B,66.65,100
+WISDM,30,3,smodnn_full,cos,B,62.21666666666666,100
+WISDM,30,3,smodnn_full,tuned,B,66.65,100
+WISDM,30,3,mccnngru,ridge,H-har-k1,67.45000000000003,100
+WISDM,30,3,mccnngru,cos,H-har-k1,67.19999999999999,100
+WISDM,30,3,mccnngru,tuned,H-har-k1,66.68333333333334,100
+WISDM,30,3,wisnet,ridge,H-har-k1,64.15,100
+WISDM,30,3,wisnet,cos,H-har-k1,65.95,100
+WISDM,30,3,wisnet,tuned,H-har-k1,64.60000000000001,100
+WISDM,30,3,hdl_full,ridge,H-har-k1,59.36666666666666,100
+WISDM,30,3,hdl_full,cos,H-har-k1,59.36666666666666,100
+WISDM,30,3,hdl_full,tuned,H-har-k1,59.099999999999994,100
+WISDM,30,3,blstm,ridge,H-har-k1,65.40000000000002,100
+WISDM,30,3,blstm,cos,H-har-k1,64.6,100
+WISDM,30,3,blstm,tuned,H-har-k1,65.58333333333336,100
+WISDM,30,3,amccnn_full,ridge,H-har-k1,66.90000000000002,100
+WISDM,30,3,amccnn_full,cos,H-har-k1,67.06666666666668,100
+WISDM,30,3,amccnn_full,tuned,H-har-k1,67.63333333333334,100
+WISDM,30,3,cnnlstm,ridge,H-har-k1,66.06666666666668,100
+WISDM,30,3,cnnlstm,cos,H-har-k1,64.51666666666667,100
+WISDM,30,3,cnnlstm,tuned,H-har-k1,66.06666666666668,100
+WISDM,30,3,deepconvlstm,ridge,H-har-k1,56.88333333333333,100
+WISDM,30,3,deepconvlstm,cos,H-har-k1,53.13333333333333,100
+WISDM,30,3,deepconvlstm,tuned,H-har-k1,56.88333333333333,100
+WISDM,30,3,smodnn_full,ridge,H-har-k1,62.70000000000001,100
+WISDM,30,3,smodnn_full,cos,H-har-k1,62.55000000000002,100
+WISDM,30,3,smodnn_full,tuned,H-har-k1,62.70000000000001,100
+WISDM,30,3,mccnngru,ridge,F,58.11999999999999,100
+WISDM,30,3,mccnngru,cos,F,63.779999999999994,100
+WISDM,30,3,mccnngru,tuned,F,58.11999999999999,100
+WISDM,30,3,wisnet,ridge,F,57.32000000000001,100
+WISDM,30,3,wisnet,cos,F,53.94,100
+WISDM,30,3,wisnet,tuned,F,61.72,100
+WISDM,30,3,hdl_full,ridge,F,52.04,100
+WISDM,30,3,hdl_full,cos,F,50.480000000000004,100
+WISDM,30,3,hdl_full,tuned,F,50.080000000000005,100
+WISDM,30,3,blstm,ridge,F,53.18000000000001,100
+WISDM,30,3,blstm,cos,F,56.640000000000015,100
+WISDM,30,3,blstm,tuned,F,49.88,100
+WISDM,30,3,amccnn_full,ridge,F,59.48,100
+WISDM,30,3,amccnn_full,cos,F,64.82000000000001,100
+WISDM,30,3,amccnn_full,tuned,F,65.7,100
+WISDM,30,3,cnnlstm,ridge,F,61.64000000000001,100
+WISDM,30,3,cnnlstm,cos,F,52.88,100
+WISDM,30,3,cnnlstm,tuned,F,61.959999999999994,100
+WISDM,30,3,deepconvlstm,ridge,F,47.44000000000001,100
+WISDM,30,3,deepconvlstm,cos,F,48.499999999999986,100
+WISDM,30,3,deepconvlstm,tuned,F,49.28,100
+WISDM,30,3,smodnn_full,ridge,F,50.000000000000014,100
+WISDM,30,3,smodnn_full,cos,F,50.160000000000004,100
+WISDM,30,3,smodnn_full,tuned,F,50.000000000000014,100
+WISDM,30,3,mccnngru,ridge,H-gait-k1,52.28,100
+WISDM,30,3,mccnngru,cos,H-gait-k1,53.339999999999996,100
+WISDM,30,3,mccnngru,tuned,H-gait-k1,52.28,100
+WISDM,30,3,wisnet,ridge,H-gait-k1,43.019999999999996,100
+WISDM,30,3,wisnet,cos,H-gait-k1,43.819999999999986,100
+WISDM,30,3,wisnet,tuned,H-gait-k1,43.620000000000005,100
+WISDM,30,3,hdl_full,ridge,H-gait-k1,39.92,100
+WISDM,30,3,hdl_full,cos,H-gait-k1,39.660000000000004,100
+WISDM,30,3,hdl_full,tuned,H-gait-k1,39.88,100
+WISDM,30,3,blstm,ridge,H-gait-k1,50.660000000000004,100
+WISDM,30,3,blstm,cos,H-gait-k1,51.52000000000001,100
+WISDM,30,3,blstm,tuned,H-gait-k1,50.580000000000005,100
+WISDM,30,3,amccnn_full,ridge,H-gait-k1,52.06000000000001,100
+WISDM,30,3,amccnn_full,cos,H-gait-k1,58.82000000000001,100
+WISDM,30,3,amccnn_full,tuned,H-gait-k1,59.81999999999999,100
+WISDM,30,3,cnnlstm,ridge,H-gait-k1,47.940000000000005,100
+WISDM,30,3,cnnlstm,cos,H-gait-k1,48.72000000000001,100
+WISDM,30,3,cnnlstm,tuned,H-gait-k1,48.34000000000001,100
+WISDM,30,3,deepconvlstm,ridge,H-gait-k1,42.480000000000004,100
+WISDM,30,3,deepconvlstm,cos,H-gait-k1,43.559999999999995,100
+WISDM,30,3,deepconvlstm,tuned,H-gait-k1,42.879999999999995,100
+WISDM,30,3,smodnn_full,ridge,H-gait-k1,47.75999999999999,100
+WISDM,30,3,smodnn_full,cos,H-gait-k1,49.08,100
+WISDM,30,3,smodnn_full,tuned,H-gait-k1,47.75999999999999,100
+WISDM,30,3,mccnngru,ridge,C,99.36000000000001,100
+WISDM,30,3,mccnngru,cos,C,97.54,100
+WISDM,30,3,mccnngru,tuned,C,99.36000000000001,100
+WISDM,30,3,wisnet,ridge,C,99.20000000000002,100
+WISDM,30,3,wisnet,cos,C,97.60000000000001,100
+WISDM,30,3,wisnet,tuned,C,99.16000000000001,100
+WISDM,30,3,hdl_full,ridge,C,98.4,100
+WISDM,30,3,hdl_full,cos,C,97.5,100
+WISDM,30,3,hdl_full,tuned,C,98.30000000000001,100
+WISDM,30,3,blstm,ridge,C,97.86,100
+WISDM,30,3,blstm,cos,C,98.08,100
+WISDM,30,3,blstm,tuned,C,97.07999999999998,100
+WISDM,30,3,amccnn_full,ridge,C,98.86000000000001,100
+WISDM,30,3,amccnn_full,cos,C,99.16000000000001,100
+WISDM,30,3,amccnn_full,tuned,C,99.2,100
+WISDM,30,3,cnnlstm,ridge,C,96.66,100
+WISDM,30,3,cnnlstm,cos,C,96.5,100
+WISDM,30,3,cnnlstm,tuned,C,97.04,100
+WISDM,30,3,deepconvlstm,ridge,C,91.52000000000001,100
+WISDM,30,3,deepconvlstm,cos,C,91.05999999999999,100
+WISDM,30,3,deepconvlstm,tuned,C,92.3,100
+WISDM,30,3,smodnn_full,ridge,C,94.24,100
+WISDM,30,3,smodnn_full,cos,C,92.60000000000001,100
+WISDM,30,3,smodnn_full,tuned,C,94.24,100
+WISDM,30,3,mccnngru,ridge,D,94.08,100
+WISDM,30,3,mccnngru,cos,D,92.74,100
+WISDM,30,3,mccnngru,tuned,D,94.08,100
+WISDM,30,3,wisnet,ridge,D,92.98,100
+WISDM,30,3,wisnet,cos,D,91.76000000000002,100
+WISDM,30,3,wisnet,tuned,D,93.18000000000002,100
+WISDM,30,3,hdl_full,ridge,D,95.17999999999999,100
+WISDM,30,3,hdl_full,cos,D,95.29999999999998,100
+WISDM,30,3,hdl_full,tuned,D,94.82,100
+WISDM,30,3,blstm,ridge,D,93.16,100
+WISDM,30,3,blstm,cos,D,95.26,100
+WISDM,30,3,blstm,tuned,D,89.62000000000002,100
+WISDM,30,3,amccnn_full,ridge,D,92.59999999999998,100
+WISDM,30,3,amccnn_full,cos,D,97.54,100
+WISDM,30,3,amccnn_full,tuned,D,97.52000000000002,100
+WISDM,30,3,cnnlstm,ridge,D,91.46,100
+WISDM,30,3,cnnlstm,cos,D,92.52,100
+WISDM,30,3,cnnlstm,tuned,D,92.15999999999998,100
+WISDM,30,3,deepconvlstm,ridge,D,81.60000000000001,100
+WISDM,30,3,deepconvlstm,cos,D,84.46000000000001,100
+WISDM,30,3,deepconvlstm,tuned,D,82.76,100
+WISDM,30,3,smodnn_full,ridge,D,82.82,100
+WISDM,30,3,smodnn_full,cos,D,84.19999999999999,100
+WISDM,30,3,smodnn_full,tuned,D,82.82,100
+WISDM,30,3,mccnngru,ridge,E,92.55999999999999,100
+WISDM,30,3,mccnngru,cos,E,85.54,100
+WISDM,30,3,mccnngru,tuned,E,92.55999999999999,100
+WISDM,30,3,wisnet,ridge,E,89.58000000000001,100
+WISDM,30,3,wisnet,cos,E,77.32,100
+WISDM,30,3,wisnet,tuned,E,87.34,100
+WISDM,30,3,hdl_full,ridge,E,74.24000000000001,100
+WISDM,30,3,hdl_full,cos,E,66.78,100
+WISDM,30,3,hdl_full,tuned,E,70.64000000000001,100
+WISDM,30,3,blstm,ridge,E,84.96,100
+WISDM,30,3,blstm,cos,E,78.15999999999998,100
+WISDM,30,3,blstm,tuned,E,82.38,100
+WISDM,30,3,amccnn_full,ridge,E,91.7,100
+WISDM,30,3,amccnn_full,cos,E,82.97999999999999,100
+WISDM,30,3,amccnn_full,tuned,E,82.76,100
+WISDM,30,3,cnnlstm,ridge,E,85.29999999999998,100
+WISDM,30,3,cnnlstm,cos,E,74.33999999999999,100
+WISDM,30,3,cnnlstm,tuned,E,84.10000000000001,100
+WISDM,30,3,deepconvlstm,ridge,E,75.82000000000001,100
+WISDM,30,3,deepconvlstm,cos,E,68.25999999999999,100
+WISDM,30,3,deepconvlstm,tuned,E,75.18,100
+WISDM,30,3,smodnn_full,ridge,E,80.74,100
+WISDM,30,3,smodnn_full,cos,E,71.20000000000002,100
+WISDM,30,3,smodnn_full,tuned,E,80.74,100
+WISDM,30,3,mccnngru,ridge,D-strat,99.64000000000001,100
+WISDM,30,3,mccnngru,cos,D-strat,99.04,100
+WISDM,30,3,mccnngru,tuned,D-strat,99.64000000000001,100
+WISDM,30,3,wisnet,ridge,D-strat,99.66000000000003,100
+WISDM,30,3,wisnet,cos,D-strat,98.24000000000001,100
+WISDM,30,3,wisnet,tuned,D-strat,99.70000000000002,100
+WISDM,30,3,hdl_full,ridge,D-strat,98.44,100
+WISDM,30,3,hdl_full,cos,D-strat,98.0,100
+WISDM,30,3,hdl_full,tuned,D-strat,98.29999999999998,100
+WISDM,30,3,blstm,ridge,D-strat,97.76,100
+WISDM,30,3,blstm,cos,D-strat,98.91999999999999,100
+WISDM,30,3,blstm,tuned,D-strat,95.76,100
+WISDM,30,3,amccnn_full,ridge,D-strat,98.22000000000001,100
+WISDM,30,3,amccnn_full,cos,D-strat,99.56,100
+WISDM,30,3,amccnn_full,tuned,D-strat,99.36000000000001,100
+WISDM,30,3,cnnlstm,ridge,D-strat,96.54000000000002,100
+WISDM,30,3,cnnlstm,cos,D-strat,98.04,100
+WISDM,30,3,cnnlstm,tuned,D-strat,97.52000000000001,100
+WISDM,30,3,deepconvlstm,ridge,D-strat,90.38,100
+WISDM,30,3,deepconvlstm,cos,D-strat,91.5,100
+WISDM,30,3,deepconvlstm,tuned,D-strat,90.93999999999998,100
+WISDM,30,3,smodnn_full,ridge,D-strat,92.62,100
+WISDM,30,3,smodnn_full,cos,D-strat,92.09999999999998,100
+WISDM,30,3,smodnn_full,tuned,D-strat,92.62,100
+WISDM,30,3,mccnngru,ridge,F-strat,84.03999999999999,100
+WISDM,30,3,mccnngru,cos,F-strat,84.33999999999999,100
+WISDM,30,3,mccnngru,tuned,F-strat,84.03999999999999,100
+WISDM,30,3,wisnet,ridge,F-strat,80.48,100
+WISDM,30,3,wisnet,cos,F-strat,75.02000000000001,100
+WISDM,30,3,wisnet,tuned,F-strat,82.47999999999998,100
+WISDM,30,3,hdl_full,ridge,F-strat,69.74000000000001,100
+WISDM,30,3,hdl_full,cos,F-strat,63.94,100
+WISDM,30,3,hdl_full,tuned,F-strat,66.22,100
+WISDM,30,3,blstm,ridge,F-strat,74.96000000000001,100
+WISDM,30,3,blstm,cos,F-strat,76.82000000000001,100
+WISDM,30,3,blstm,tuned,F-strat,72.05999999999999,100
+WISDM,30,3,amccnn_full,ridge,F-strat,85.5,100
+WISDM,30,3,amccnn_full,cos,F-strat,79.24000000000001,100
+WISDM,30,3,amccnn_full,tuned,F-strat,81.46000000000001,100
+WISDM,30,3,cnnlstm,ridge,F-strat,76.75999999999999,100
+WISDM,30,3,cnnlstm,cos,F-strat,70.96000000000001,100
+WISDM,30,3,cnnlstm,tuned,F-strat,76.66,100
+WISDM,30,3,deepconvlstm,ridge,F-strat,66.24,100
+WISDM,30,3,deepconvlstm,cos,F-strat,64.36000000000001,100
+WISDM,30,3,deepconvlstm,tuned,F-strat,66.94,100
+WISDM,30,3,smodnn_full,ridge,F-strat,69.37999999999998,100
+WISDM,30,3,smodnn_full,cos,F-strat,66.44000000000001,100
+WISDM,30,3,smodnn_full,tuned,F-strat,69.37999999999998,100
+WISDM,30,3,mccnngru,ridge,H-gait-k1-strat,60.74,100
+WISDM,30,3,mccnngru,cos,H-gait-k1-strat,62.84,100
+WISDM,30,3,mccnngru,tuned,H-gait-k1-strat,60.74,100
+WISDM,30,3,wisnet,ridge,H-gait-k1-strat,52.540000000000006,100
+WISDM,30,3,wisnet,cos,H-gait-k1-strat,53.36000000000001,100
+WISDM,30,3,wisnet,tuned,H-gait-k1-strat,52.94000000000001,100
+WISDM,30,3,hdl_full,ridge,H-gait-k1-strat,45.160000000000004,100
+WISDM,30,3,hdl_full,cos,H-gait-k1-strat,45.6,100
+WISDM,30,3,hdl_full,tuned,H-gait-k1-strat,45.12,100
+WISDM,30,3,blstm,ridge,H-gait-k1-strat,55.84,100
+WISDM,30,3,blstm,cos,H-gait-k1-strat,56.00000000000001,100
+WISDM,30,3,blstm,tuned,H-gait-k1-strat,55.779999999999994,100
+WISDM,30,3,amccnn_full,ridge,H-gait-k1-strat,59.720000000000006,100
+WISDM,30,3,amccnn_full,cos,H-gait-k1-strat,63.12000000000001,100
+WISDM,30,3,amccnn_full,tuned,H-gait-k1-strat,62.13999999999999,100
+WISDM,30,3,cnnlstm,ridge,H-gait-k1-strat,53.339999999999996,100
+WISDM,30,3,cnnlstm,cos,H-gait-k1-strat,54.44,100
+WISDM,30,3,cnnlstm,tuned,H-gait-k1-strat,53.86,100
+WISDM,30,3,deepconvlstm,ridge,H-gait-k1-strat,47.839999999999996,100
+WISDM,30,3,deepconvlstm,cos,H-gait-k1-strat,48.42,100
+WISDM,30,3,deepconvlstm,tuned,H-gait-k1-strat,48.019999999999996,100
+WISDM,30,3,smodnn_full,ridge,H-gait-k1-strat,52.739999999999995,100
+WISDM,30,3,smodnn_full,cos,H-gait-k1-strat,53.56000000000001,100
+WISDM,30,3,smodnn_full,tuned,H-gait-k1-strat,52.739999999999995,100
+WISDM,29,3,mccnngru,ridge,B,97.16666666666666,100
+WISDM,29,3,mccnngru,cos,B,86.04999999999998,100
+WISDM,29,3,mccnngru,tuned,B,91.0333333333333,100
+WISDM,29,3,wisnet,ridge,B,93.56666666666666,100
+WISDM,29,3,wisnet,cos,B,90.63333333333335,100
+WISDM,29,3,wisnet,tuned,B,91.63333333333335,100
+WISDM,29,3,hdl_full,ridge,B,88.01666666666667,100
+WISDM,29,3,hdl_full,cos,B,83.89999999999998,100
+WISDM,29,3,hdl_full,tuned,B,85.04999999999998,100
+WISDM,29,3,blstm,ridge,B,90.26666666666664,100
+WISDM,29,3,blstm,cos,B,84.48333333333332,100
+WISDM,29,3,blstm,tuned,B,90.28333333333333,100
+WISDM,29,3,amccnn_full,ridge,B,92.65,100
+WISDM,29,3,amccnn_full,cos,B,92.11666666666665,100
+WISDM,29,3,amccnn_full,tuned,B,89.63333333333335,100
+WISDM,29,3,cnnlstm,ridge,B,85.41666666666664,100
+WISDM,29,3,cnnlstm,cos,B,83.53333333333332,100
+WISDM,29,3,cnnlstm,tuned,B,85.41666666666664,100
+WISDM,29,3,deepconvlstm,ridge,B,70.91666666666667,100
+WISDM,29,3,deepconvlstm,cos,B,72.15,100
+WISDM,29,3,deepconvlstm,tuned,B,70.91666666666667,100
+WISDM,29,3,smodnn_full,ridge,B,87.15,100
+WISDM,29,3,smodnn_full,cos,B,83.50000000000001,100
+WISDM,29,3,smodnn_full,tuned,B,87.15,100
+WISDM,29,3,mccnngru,ridge,H-har-k1,83.41666666666667,100
+WISDM,29,3,mccnngru,cos,H-har-k1,85.98333333333333,100
+WISDM,29,3,mccnngru,tuned,H-har-k1,84.01666666666667,100
+WISDM,29,3,wisnet,ridge,H-har-k1,87.11666666666666,100
+WISDM,29,3,wisnet,cos,H-har-k1,90.31666666666669,100
+WISDM,29,3,wisnet,tuned,H-har-k1,87.25,100
+WISDM,29,3,hdl_full,ridge,H-har-k1,82.43333333333332,100
+WISDM,29,3,hdl_full,cos,H-har-k1,83.3,100
+WISDM,29,3,hdl_full,tuned,H-har-k1,83.46666666666665,100
+WISDM,29,3,blstm,ridge,H-har-k1,77.05,100
+WISDM,29,3,blstm,cos,H-har-k1,77.55,100
+WISDM,29,3,blstm,tuned,H-har-k1,76.91666666666667,100
+WISDM,29,3,amccnn_full,ridge,H-har-k1,89.51666666666667,100
+WISDM,29,3,amccnn_full,cos,H-har-k1,90.86666666666667,100
+WISDM,29,3,amccnn_full,tuned,H-har-k1,86.66666666666664,100
+WISDM,29,3,cnnlstm,ridge,H-har-k1,74.33333333333333,100
+WISDM,29,3,cnnlstm,cos,H-har-k1,77.7,100
+WISDM,29,3,cnnlstm,tuned,H-har-k1,74.33333333333333,100
+WISDM,29,3,deepconvlstm,ridge,H-har-k1,67.46666666666668,100
+WISDM,29,3,deepconvlstm,cos,H-har-k1,68.71666666666667,100
+WISDM,29,3,deepconvlstm,tuned,H-har-k1,67.46666666666668,100
+WISDM,29,3,smodnn_full,ridge,H-har-k1,79.78333333333335,100
+WISDM,29,3,smodnn_full,cos,H-har-k1,80.11666666666666,100
+WISDM,29,3,smodnn_full,tuned,H-har-k1,79.78333333333335,100
+WISDM,29,3,mccnngru,ridge,F,59.57999999999999,100
+WISDM,29,3,mccnngru,cos,F,63.16,100
+WISDM,29,3,mccnngru,tuned,F,59.57999999999999,100
+WISDM,29,3,wisnet,ridge,F,58.740000000000016,100
+WISDM,29,3,wisnet,cos,F,56.360000000000014,100
+WISDM,29,3,wisnet,tuned,F,63.69999999999999,100
+WISDM,29,3,hdl_full,ridge,F,50.78,100
+WISDM,29,3,hdl_full,cos,F,46.96,100
+WISDM,29,3,hdl_full,tuned,F,48.06,100
+WISDM,29,3,blstm,ridge,F,53.1,100
+WISDM,29,3,blstm,cos,F,53.64,100
+WISDM,29,3,blstm,tuned,F,49.63999999999999,100
+WISDM,29,3,amccnn_full,ridge,F,61.3,100
+WISDM,29,3,amccnn_full,cos,F,60.96,100
+WISDM,29,3,amccnn_full,tuned,F,61.459999999999994,100
+WISDM,29,3,cnnlstm,ridge,F,62.38,100
+WISDM,29,3,cnnlstm,cos,F,52.24000000000001,100
+WISDM,29,3,cnnlstm,tuned,F,65.04,100
+WISDM,29,3,deepconvlstm,ridge,F,49.9,100
+WISDM,29,3,deepconvlstm,cos,F,50.51999999999999,100
+WISDM,29,3,deepconvlstm,tuned,F,51.42000000000001,100
+WISDM,29,3,smodnn_full,ridge,F,49.36000000000001,100
+WISDM,29,3,smodnn_full,cos,F,51.540000000000006,100
+WISDM,29,3,smodnn_full,tuned,F,49.36000000000001,100
+WISDM,29,3,mccnngru,ridge,H-gait-k1,49.42,100
+WISDM,29,3,mccnngru,cos,H-gait-k1,49.92,100
+WISDM,29,3,mccnngru,tuned,H-gait-k1,49.42,100
+WISDM,29,3,wisnet,ridge,H-gait-k1,42.660000000000004,100
+WISDM,29,3,wisnet,cos,H-gait-k1,43.36000000000001,100
+WISDM,29,3,wisnet,tuned,H-gait-k1,42.48000000000001,100
+WISDM,29,3,hdl_full,ridge,H-gait-k1,37.5,100
+WISDM,29,3,hdl_full,cos,H-gait-k1,37.26,100
+WISDM,29,3,hdl_full,tuned,H-gait-k1,37.480000000000004,100
+WISDM,29,3,blstm,ridge,H-gait-k1,48.83999999999999,100
+WISDM,29,3,blstm,cos,H-gait-k1,49.08,100
+WISDM,29,3,blstm,tuned,H-gait-k1,48.779999999999994,100
+WISDM,29,3,amccnn_full,ridge,H-gait-k1,49.46,100
+WISDM,29,3,amccnn_full,cos,H-gait-k1,54.420000000000016,100
+WISDM,29,3,amccnn_full,tuned,H-gait-k1,54.44,100
+WISDM,29,3,cnnlstm,ridge,H-gait-k1,45.56,100
+WISDM,29,3,cnnlstm,cos,H-gait-k1,46.60000000000001,100
+WISDM,29,3,cnnlstm,tuned,H-gait-k1,46.379999999999995,100
+WISDM,29,3,deepconvlstm,ridge,H-gait-k1,41.28,100
+WISDM,29,3,deepconvlstm,cos,H-gait-k1,41.5,100
+WISDM,29,3,deepconvlstm,tuned,H-gait-k1,42.1,100
+WISDM,29,3,smodnn_full,ridge,H-gait-k1,45.440000000000005,100
+WISDM,29,3,smodnn_full,cos,H-gait-k1,46.72,100
+WISDM,29,3,smodnn_full,tuned,H-gait-k1,45.440000000000005,100
+WISDM,29,3,mccnngru,ridge,C,99.16,100
+WISDM,29,3,mccnngru,cos,C,98.2,100
+WISDM,29,3,mccnngru,tuned,C,99.16,100
+WISDM,29,3,wisnet,ridge,C,98.55999999999999,100
+WISDM,29,3,wisnet,cos,C,97.12000000000002,100
+WISDM,29,3,wisnet,tuned,C,98.5,100
+WISDM,29,3,hdl_full,ridge,C,96.94000000000001,100
+WISDM,29,3,hdl_full,cos,C,95.06,100
+WISDM,29,3,hdl_full,tuned,C,96.42,100
+WISDM,29,3,blstm,ridge,C,96.32,100
+WISDM,29,3,blstm,cos,C,96.32000000000001,100
+WISDM,29,3,blstm,tuned,C,94.97999999999999,100
+WISDM,29,3,amccnn_full,ridge,C,97.69999999999999,100
+WISDM,29,3,amccnn_full,cos,C,96.69999999999999,100
+WISDM,29,3,amccnn_full,tuned,C,95.46,100
+WISDM,29,3,cnnlstm,ridge,C,95.7,100
+WISDM,29,3,cnnlstm,cos,C,93.82000000000001,100
+WISDM,29,3,cnnlstm,tuned,C,95.44,100
+WISDM,29,3,deepconvlstm,ridge,C,91.75999999999999,100
+WISDM,29,3,deepconvlstm,cos,C,92.04,100
+WISDM,29,3,deepconvlstm,tuned,C,92.58000000000001,100
+WISDM,29,3,smodnn_full,ridge,C,93.15999999999998,100
+WISDM,29,3,smodnn_full,cos,C,91.39999999999999,100
+WISDM,29,3,smodnn_full,tuned,C,93.15999999999998,100
+WISDM,29,3,mccnngru,ridge,D,98.52,100
+WISDM,29,3,mccnngru,cos,D,97.06,100
+WISDM,29,3,mccnngru,tuned,D,98.52,100
+WISDM,29,3,wisnet,ridge,D,96.42000000000002,100
+WISDM,29,3,wisnet,cos,D,96.9,100
+WISDM,29,3,wisnet,tuned,D,97.92000000000002,100
+WISDM,29,3,hdl_full,ridge,D,95.53999999999999,100
+WISDM,29,3,hdl_full,cos,D,94.39999999999999,100
+WISDM,29,3,hdl_full,tuned,D,95.02000000000001,100
+WISDM,29,3,blstm,ridge,D,90.03999999999999,100
+WISDM,29,3,blstm,cos,D,92.41999999999999,100
+WISDM,29,3,blstm,tuned,D,86.89999999999999,100
+WISDM,29,3,amccnn_full,ridge,D,91.63999999999999,100
+WISDM,29,3,amccnn_full,cos,D,94.30000000000001,100
+WISDM,29,3,amccnn_full,tuned,D,93.12,100
+WISDM,29,3,cnnlstm,ridge,D,88.12,100
+WISDM,29,3,cnnlstm,cos,D,91.79999999999998,100
+WISDM,29,3,cnnlstm,tuned,D,89.54,100
+WISDM,29,3,deepconvlstm,ridge,D,84.56,100
+WISDM,29,3,deepconvlstm,cos,D,86.80000000000001,100
+WISDM,29,3,deepconvlstm,tuned,D,85.79999999999998,100
+WISDM,29,3,smodnn_full,ridge,D,83.00000000000001,100
+WISDM,29,3,smodnn_full,cos,D,84.26,100
+WISDM,29,3,smodnn_full,tuned,D,83.00000000000001,100
+WISDM,29,3,mccnngru,ridge,E,92.42,100
+WISDM,29,3,mccnngru,cos,E,83.58,100
+WISDM,29,3,mccnngru,tuned,E,92.42,100
+WISDM,29,3,wisnet,ridge,E,89.14,100
+WISDM,29,3,wisnet,cos,E,76.46,100
+WISDM,29,3,wisnet,tuned,E,86.82,100
+WISDM,29,3,hdl_full,ridge,E,72.88000000000001,100
+WISDM,29,3,hdl_full,cos,E,65.02,100
+WISDM,29,3,hdl_full,tuned,E,68.49999999999999,100
+WISDM,29,3,blstm,ridge,E,83.54,100
+WISDM,29,3,blstm,cos,E,76.58,100
+WISDM,29,3,blstm,tuned,E,80.18,100
+WISDM,29,3,amccnn_full,ridge,E,90.92,100
+WISDM,29,3,amccnn_full,cos,E,82.64,100
+WISDM,29,3,amccnn_full,tuned,E,83.34,100
+WISDM,29,3,cnnlstm,ridge,E,84.82,100
+WISDM,29,3,cnnlstm,cos,E,71.66000000000001,100
+WISDM,29,3,cnnlstm,tuned,E,82.7,100
+WISDM,29,3,deepconvlstm,ridge,E,75.74000000000001,100
+WISDM,29,3,deepconvlstm,cos,E,67.94000000000001,100
+WISDM,29,3,deepconvlstm,tuned,E,75.33999999999999,100
+WISDM,29,3,smodnn_full,ridge,E,79.43999999999998,100
+WISDM,29,3,smodnn_full,cos,E,70.41999999999999,100
+WISDM,29,3,smodnn_full,tuned,E,79.43999999999998,100
+WISDM,29,3,mccnngru,ridge,D-strat,99.72,100
+WISDM,29,3,mccnngru,cos,D-strat,98.5,100
+WISDM,29,3,mccnngru,tuned,D-strat,99.72,100
+WISDM,29,3,wisnet,ridge,D-strat,98.75999999999999,100
+WISDM,29,3,wisnet,cos,D-strat,98.24,100
+WISDM,29,3,wisnet,tuned,D-strat,99.06,100
+WISDM,29,3,hdl_full,ridge,D-strat,97.12,100
+WISDM,29,3,hdl_full,cos,D-strat,95.97999999999998,100
+WISDM,29,3,hdl_full,tuned,D-strat,96.97999999999999,100
+WISDM,29,3,blstm,ridge,D-strat,95.04000000000002,100
+WISDM,29,3,blstm,cos,D-strat,95.50000000000001,100
+WISDM,29,3,blstm,tuned,D-strat,92.47999999999999,100
+WISDM,29,3,amccnn_full,ridge,D-strat,97.92000000000002,100
+WISDM,29,3,amccnn_full,cos,D-strat,96.53999999999999,100
+WISDM,29,3,amccnn_full,tuned,D-strat,94.83999999999999,100
+WISDM,29,3,cnnlstm,ridge,D-strat,94.64000000000001,100
+WISDM,29,3,cnnlstm,cos,D-strat,94.16000000000001,100
+WISDM,29,3,cnnlstm,tuned,D-strat,95.22000000000001,100
+WISDM,29,3,deepconvlstm,ridge,D-strat,91.52,100
+WISDM,29,3,deepconvlstm,cos,D-strat,92.88,100
+WISDM,29,3,deepconvlstm,tuned,D-strat,92.52,100
+WISDM,29,3,smodnn_full,ridge,D-strat,89.79999999999998,100
+WISDM,29,3,smodnn_full,cos,D-strat,91.8,100
+WISDM,29,3,smodnn_full,tuned,D-strat,89.79999999999998,100
+WISDM,29,3,mccnngru,ridge,F-strat,86.07999999999997,100
+WISDM,29,3,mccnngru,cos,F-strat,82.66,100
+WISDM,29,3,mccnngru,tuned,F-strat,86.07999999999997,100
+WISDM,29,3,wisnet,ridge,F-strat,79.93999999999998,100
+WISDM,29,3,wisnet,cos,F-strat,72.92,100
+WISDM,29,3,wisnet,tuned,F-strat,81.43999999999998,100
+WISDM,29,3,hdl_full,ridge,F-strat,68.84,100
+WISDM,29,3,hdl_full,cos,F-strat,60.620000000000005,100
+WISDM,29,3,hdl_full,tuned,F-strat,65.88000000000001,100
+WISDM,29,3,blstm,ridge,F-strat,75.0,100
+WISDM,29,3,blstm,cos,F-strat,73.5,100
+WISDM,29,3,blstm,tuned,F-strat,72.20000000000002,100
+WISDM,29,3,amccnn_full,ridge,F-strat,85.52,100
+WISDM,29,3,amccnn_full,cos,F-strat,78.51999999999998,100
+WISDM,29,3,amccnn_full,tuned,F-strat,79.51999999999998,100
+WISDM,29,3,cnnlstm,ridge,F-strat,75.78,100
+WISDM,29,3,cnnlstm,cos,F-strat,68.75999999999999,100
+WISDM,29,3,cnnlstm,tuned,F-strat,76.25999999999999,100
+WISDM,29,3,deepconvlstm,ridge,F-strat,68.02,100
+WISDM,29,3,deepconvlstm,cos,F-strat,66.06,100
+WISDM,29,3,deepconvlstm,tuned,F-strat,69.49999999999999,100
+WISDM,29,3,smodnn_full,ridge,F-strat,67.36,100
+WISDM,29,3,smodnn_full,cos,F-strat,65.39999999999999,100
+WISDM,29,3,smodnn_full,tuned,F-strat,67.36,100
+WISDM,29,3,mccnngru,ridge,H-gait-k1-strat,57.49999999999999,100
+WISDM,29,3,mccnngru,cos,H-gait-k1-strat,58.160000000000004,100
+WISDM,29,3,mccnngru,tuned,H-gait-k1-strat,57.49999999999999,100
+WISDM,29,3,wisnet,ridge,H-gait-k1-strat,50.18,100
+WISDM,29,3,wisnet,cos,H-gait-k1-strat,50.37999999999999,100
+WISDM,29,3,wisnet,tuned,H-gait-k1-strat,49.66,100
+WISDM,29,3,hdl_full,ridge,H-gait-k1-strat,41.720000000000006,100
+WISDM,29,3,hdl_full,cos,H-gait-k1-strat,41.1,100
+WISDM,29,3,hdl_full,tuned,H-gait-k1-strat,41.720000000000006,100
+WISDM,29,3,blstm,ridge,H-gait-k1-strat,54.420000000000016,100
+WISDM,29,3,blstm,cos,H-gait-k1-strat,55.84,100
+WISDM,29,3,blstm,tuned,H-gait-k1-strat,54.260000000000005,100
+WISDM,29,3,amccnn_full,ridge,H-gait-k1-strat,55.46000000000001,100
+WISDM,29,3,amccnn_full,cos,H-gait-k1-strat,59.839999999999996,100
+WISDM,29,3,amccnn_full,tuned,H-gait-k1-strat,59.599999999999994,100
+WISDM,29,3,cnnlstm,ridge,H-gait-k1-strat,47.68,100
+WISDM,29,3,cnnlstm,cos,H-gait-k1-strat,49.220000000000006,100
+WISDM,29,3,cnnlstm,tuned,H-gait-k1-strat,48.5,100
+WISDM,29,3,deepconvlstm,ridge,H-gait-k1-strat,45.379999999999995,100
+WISDM,29,3,deepconvlstm,cos,H-gait-k1-strat,46.76,100
+WISDM,29,3,deepconvlstm,tuned,H-gait-k1-strat,45.8,100
+WISDM,29,3,smodnn_full,ridge,H-gait-k1-strat,51.68000000000001,100
+WISDM,29,3,smodnn_full,cos,H-gait-k1-strat,51.86000000000001,100
+WISDM,29,3,smodnn_full,tuned,H-gait-k1-strat,51.68000000000001,100
+WISDM,10,3,mccnngru,ridge,B,99.98333333333333,100
+WISDM,10,3,mccnngru,cos,B,96.8,100
+WISDM,10,3,mccnngru,tuned,B,99.7,100
+WISDM,10,3,wisnet,ridge,B,99.44999999999999,100
+WISDM,10,3,wisnet,cos,B,99.33333333333333,100
+WISDM,10,3,wisnet,tuned,B,99.61666666666667,100
+WISDM,10,3,hdl_full,ridge,B,95.88333333333334,100
+WISDM,10,3,hdl_full,cos,B,91.36666666666667,100
+WISDM,10,3,hdl_full,tuned,B,94.56666666666668,100
+WISDM,10,3,blstm,ridge,B,92.43333333333335,100
+WISDM,10,3,blstm,cos,B,83.35,100
+WISDM,10,3,blstm,tuned,B,93.35000000000001,100
+WISDM,10,3,amccnn_full,ridge,B,99.41666666666667,100
+WISDM,10,3,amccnn_full,cos,B,96.76666666666667,100
+WISDM,10,3,amccnn_full,tuned,B,98.35,100
+WISDM,10,3,cnnlstm,ridge,B,81.96666666666665,100
+WISDM,10,3,cnnlstm,cos,B,77.23333333333333,100
+WISDM,10,3,cnnlstm,tuned,B,81.96666666666665,100
+WISDM,10,3,deepconvlstm,ridge,B,80.5,100
+WISDM,10,3,deepconvlstm,cos,B,75.3,100
+WISDM,10,3,deepconvlstm,tuned,B,80.5,100
+WISDM,10,3,smodnn_full,ridge,B,89.33333333333336,100
+WISDM,10,3,smodnn_full,cos,B,86.56666666666665,100
+WISDM,10,3,smodnn_full,tuned,B,89.33333333333336,100
+WISDM,10,3,mccnngru,ridge,H-har-k1,94.69999999999999,100
+WISDM,10,3,mccnngru,cos,H-har-k1,95.78333333333333,100
+WISDM,10,3,mccnngru,tuned,H-har-k1,95.33333333333334,100
+WISDM,10,3,wisnet,ridge,H-har-k1,99.53333333333333,100
+WISDM,10,3,wisnet,cos,H-har-k1,99.58333333333333,100
+WISDM,10,3,wisnet,tuned,H-har-k1,99.6,100
+WISDM,10,3,hdl_full,ridge,H-har-k1,90.71666666666667,100
+WISDM,10,3,hdl_full,cos,H-har-k1,90.50000000000001,100
+WISDM,10,3,hdl_full,tuned,H-har-k1,90.91666666666669,100
+WISDM,10,3,blstm,ridge,H-har-k1,83.43333333333332,100
+WISDM,10,3,blstm,cos,H-har-k1,81.39999999999999,100
+WISDM,10,3,blstm,tuned,H-har-k1,83.18333333333331,100
+WISDM,10,3,amccnn_full,ridge,H-har-k1,96.74999999999999,100
+WISDM,10,3,amccnn_full,cos,H-har-k1,94.13333333333331,100
+WISDM,10,3,amccnn_full,tuned,H-har-k1,94.96666666666667,100
+WISDM,10,3,cnnlstm,ridge,H-har-k1,77.41666666666666,100
+WISDM,10,3,cnnlstm,cos,H-har-k1,76.61666666666666,100
+WISDM,10,3,cnnlstm,tuned,H-har-k1,77.41666666666666,100
+WISDM,10,3,deepconvlstm,ridge,H-har-k1,74.31666666666665,100
+WISDM,10,3,deepconvlstm,cos,H-har-k1,71.93333333333335,100
+WISDM,10,3,deepconvlstm,tuned,H-har-k1,74.31666666666665,100
+WISDM,10,3,smodnn_full,ridge,H-har-k1,83.58333333333331,100
+WISDM,10,3,smodnn_full,cos,H-har-k1,80.81666666666665,100
+WISDM,10,3,smodnn_full,tuned,H-har-k1,83.58333333333331,100
+WISDM,10,3,mccnngru,ridge,F,58.60000000000001,100
+WISDM,10,3,mccnngru,cos,F,61.180000000000014,100
+WISDM,10,3,mccnngru,tuned,F,58.60000000000001,100
+WISDM,10,3,wisnet,ridge,F,57.71999999999999,100
+WISDM,10,3,wisnet,cos,F,56.74,100
+WISDM,10,3,wisnet,tuned,F,62.56,100
+WISDM,10,3,hdl_full,ridge,F,52.32000000000001,100
+WISDM,10,3,hdl_full,cos,F,47.42000000000001,100
+WISDM,10,3,hdl_full,tuned,F,50.12,100
+WISDM,10,3,blstm,ridge,F,50.92,100
+WISDM,10,3,blstm,cos,F,54.56000000000001,100
+WISDM,10,3,blstm,tuned,F,47.879999999999995,100
+WISDM,10,3,amccnn_full,ridge,F,57.599999999999994,100
+WISDM,10,3,amccnn_full,cos,F,61.53999999999999,100
+WISDM,10,3,amccnn_full,tuned,F,61.88,100
+WISDM,10,3,cnnlstm,ridge,F,60.64000000000001,100
+WISDM,10,3,cnnlstm,cos,F,48.279999999999994,100
+WISDM,10,3,cnnlstm,tuned,F,61.559999999999995,100
+WISDM,10,3,deepconvlstm,ridge,F,49.96000000000001,100
+WISDM,10,3,deepconvlstm,cos,F,50.14000000000001,100
+WISDM,10,3,deepconvlstm,tuned,F,52.0,100
+WISDM,10,3,smodnn_full,ridge,F,49.36,100
+WISDM,10,3,smodnn_full,cos,F,47.02000000000001,100
+WISDM,10,3,smodnn_full,tuned,F,49.36,100
+WISDM,10,3,mccnngru,ridge,H-gait-k1,49.3,100
+WISDM,10,3,mccnngru,cos,H-gait-k1,50.2,100
+WISDM,10,3,mccnngru,tuned,H-gait-k1,49.3,100
+WISDM,10,3,wisnet,ridge,H-gait-k1,44.580000000000005,100
+WISDM,10,3,wisnet,cos,H-gait-k1,44.58,100
+WISDM,10,3,wisnet,tuned,H-gait-k1,44.199999999999996,100
+WISDM,10,3,hdl_full,ridge,H-gait-k1,38.17999999999999,100
+WISDM,10,3,hdl_full,cos,H-gait-k1,38.12,100
+WISDM,10,3,hdl_full,tuned,H-gait-k1,38.14,100
+WISDM,10,3,blstm,ridge,H-gait-k1,43.839999999999996,100
+WISDM,10,3,blstm,cos,H-gait-k1,44.66,100
+WISDM,10,3,blstm,tuned,H-gait-k1,43.84,100
+WISDM,10,3,amccnn_full,ridge,H-gait-k1,46.88,100
+WISDM,10,3,amccnn_full,cos,H-gait-k1,52.07999999999999,100
+WISDM,10,3,amccnn_full,tuned,H-gait-k1,53.2,100
+WISDM,10,3,cnnlstm,ridge,H-gait-k1,40.580000000000005,100
+WISDM,10,3,cnnlstm,cos,H-gait-k1,41.160000000000004,100
+WISDM,10,3,cnnlstm,tuned,H-gait-k1,41.12,100
+WISDM,10,3,deepconvlstm,ridge,H-gait-k1,43.239999999999995,100
+WISDM,10,3,deepconvlstm,cos,H-gait-k1,43.3,100
+WISDM,10,3,deepconvlstm,tuned,H-gait-k1,43.64,100
+WISDM,10,3,smodnn_full,ridge,H-gait-k1,41.199999999999996,100
+WISDM,10,3,smodnn_full,cos,H-gait-k1,42.56,100
+WISDM,10,3,smodnn_full,tuned,H-gait-k1,41.199999999999996,100
+WISDM,10,3,mccnngru,ridge,C,99.60000000000001,100
+WISDM,10,3,mccnngru,cos,C,99.06,100
+WISDM,10,3,mccnngru,tuned,C,99.60000000000001,100
+WISDM,10,3,wisnet,ridge,C,99.34,100
+WISDM,10,3,wisnet,cos,C,98.64,100
+WISDM,10,3,wisnet,tuned,C,99.44,100
+WISDM,10,3,hdl_full,ridge,C,97.11999999999999,100
+WISDM,10,3,hdl_full,cos,C,94.10000000000001,100
+WISDM,10,3,hdl_full,tuned,C,96.86,100
+WISDM,10,3,blstm,ridge,C,97.06,100
+WISDM,10,3,blstm,cos,C,95.80000000000001,100
+WISDM,10,3,blstm,tuned,C,96.18,100
+WISDM,10,3,amccnn_full,ridge,C,99.02,100
+WISDM,10,3,amccnn_full,cos,C,98.37999999999998,100
+WISDM,10,3,amccnn_full,tuned,C,97.13999999999999,100
+WISDM,10,3,cnnlstm,ridge,C,95.62000000000002,100
+WISDM,10,3,cnnlstm,cos,C,93.28,100
+WISDM,10,3,cnnlstm,tuned,C,95.5,100
+WISDM,10,3,deepconvlstm,ridge,C,92.03999999999999,100
+WISDM,10,3,deepconvlstm,cos,C,90.03999999999999,100
+WISDM,10,3,deepconvlstm,tuned,C,92.06,100
+WISDM,10,3,smodnn_full,ridge,C,92.58,100
+WISDM,10,3,smodnn_full,cos,C,89.19999999999999,100
+WISDM,10,3,smodnn_full,tuned,C,92.58,100
+WISDM,10,3,mccnngru,ridge,D,98.54,100
+WISDM,10,3,mccnngru,cos,D,98.00000000000001,100
+WISDM,10,3,mccnngru,tuned,D,98.54,100
+WISDM,10,3,wisnet,ridge,D,98.3,100
+WISDM,10,3,wisnet,cos,D,96.8,100
+WISDM,10,3,wisnet,tuned,D,98.38,100
+WISDM,10,3,hdl_full,ridge,D,93.57999999999998,100
+WISDM,10,3,hdl_full,cos,D,90.08,100
+WISDM,10,3,hdl_full,tuned,D,93.82000000000001,100
+WISDM,10,3,blstm,ridge,D,91.58,100
+WISDM,10,3,blstm,cos,D,92.57999999999998,100
+WISDM,10,3,blstm,tuned,D,88.16,100
+WISDM,10,3,amccnn_full,ridge,D,92.25999999999999,100
+WISDM,10,3,amccnn_full,cos,D,95.04,100
+WISDM,10,3,amccnn_full,tuned,D,93.54,100
+WISDM,10,3,cnnlstm,ridge,D,88.04,100
+WISDM,10,3,cnnlstm,cos,D,88.99999999999999,100
+WISDM,10,3,cnnlstm,tuned,D,88.61999999999999,100
+WISDM,10,3,deepconvlstm,ridge,D,81.86,100
+WISDM,10,3,deepconvlstm,cos,D,84.87999999999998,100
+WISDM,10,3,deepconvlstm,tuned,D,83.21999999999998,100
+WISDM,10,3,smodnn_full,ridge,D,79.01999999999998,100
+WISDM,10,3,smodnn_full,cos,D,81.76000000000002,100
+WISDM,10,3,smodnn_full,tuned,D,79.01999999999998,100
+WISDM,10,3,mccnngru,ridge,E,93.17999999999999,100
+WISDM,10,3,mccnngru,cos,E,83.31999999999998,100
+WISDM,10,3,mccnngru,tuned,E,93.17999999999999,100
+WISDM,10,3,wisnet,ridge,E,89.94000000000001,100
+WISDM,10,3,wisnet,cos,E,77.70000000000002,100
+WISDM,10,3,wisnet,tuned,E,87.18,100
+WISDM,10,3,hdl_full,ridge,E,72.09999999999998,100
+WISDM,10,3,hdl_full,cos,E,64.92,100
+WISDM,10,3,hdl_full,tuned,E,68.16,100
+WISDM,10,3,blstm,ridge,E,83.56,100
+WISDM,10,3,blstm,cos,E,76.91999999999999,100
+WISDM,10,3,blstm,tuned,E,80.28,100
+WISDM,10,3,amccnn_full,ridge,E,91.06,100
+WISDM,10,3,amccnn_full,cos,E,82.57999999999998,100
+WISDM,10,3,amccnn_full,tuned,E,83.56,100
+WISDM,10,3,cnnlstm,ridge,E,84.52,100
+WISDM,10,3,cnnlstm,cos,E,70.36000000000001,100
+WISDM,10,3,cnnlstm,tuned,E,82.83999999999999,100
+WISDM,10,3,deepconvlstm,ridge,E,76.22,100
+WISDM,10,3,deepconvlstm,cos,E,67.88,100
+WISDM,10,3,deepconvlstm,tuned,E,75.82,100
+WISDM,10,3,smodnn_full,ridge,E,78.65999999999998,100
+WISDM,10,3,smodnn_full,cos,E,67.64000000000003,100
+WISDM,10,3,smodnn_full,tuned,E,78.65999999999998,100
+WISDM,10,3,mccnngru,ridge,D-strat,99.74,100
+WISDM,10,3,mccnngru,cos,D-strat,99.18,100
+WISDM,10,3,mccnngru,tuned,D-strat,99.74,100
+WISDM,10,3,wisnet,ridge,D-strat,99.38000000000001,100
+WISDM,10,3,wisnet,cos,D-strat,98.34,100
+WISDM,10,3,wisnet,tuned,D-strat,99.48000000000003,100
+WISDM,10,3,hdl_full,ridge,D-strat,96.91999999999999,100
+WISDM,10,3,hdl_full,cos,D-strat,93.26,100
+WISDM,10,3,hdl_full,tuned,D-strat,96.83999999999999,100
+WISDM,10,3,blstm,ridge,D-strat,95.86,100
+WISDM,10,3,blstm,cos,D-strat,96.32,100
+WISDM,10,3,blstm,tuned,D-strat,93.9,100
+WISDM,10,3,amccnn_full,ridge,D-strat,98.28000000000002,100
+WISDM,10,3,amccnn_full,cos,D-strat,98.18,100
+WISDM,10,3,amccnn_full,tuned,D-strat,95.9,100
+WISDM,10,3,cnnlstm,ridge,D-strat,94.42000000000002,100
+WISDM,10,3,cnnlstm,cos,D-strat,93.00000000000001,100
+WISDM,10,3,cnnlstm,tuned,D-strat,94.82000000000001,100
+WISDM,10,3,deepconvlstm,ridge,D-strat,90.56,100
+WISDM,10,3,deepconvlstm,cos,D-strat,90.72,100
+WISDM,10,3,deepconvlstm,tuned,D-strat,91.42,100
+WISDM,10,3,smodnn_full,ridge,D-strat,89.74,100
+WISDM,10,3,smodnn_full,cos,D-strat,89.74000000000001,100
+WISDM,10,3,smodnn_full,tuned,D-strat,89.74,100
+WISDM,10,3,mccnngru,ridge,F-strat,83.42000000000002,100
+WISDM,10,3,mccnngru,cos,F-strat,80.32000000000001,100
+WISDM,10,3,mccnngru,tuned,F-strat,83.42000000000002,100
+WISDM,10,3,wisnet,ridge,F-strat,79.3,100
+WISDM,10,3,wisnet,cos,F-strat,72.47999999999999,100
+WISDM,10,3,wisnet,tuned,F-strat,80.46000000000001,100
+WISDM,10,3,hdl_full,ridge,F-strat,66.16000000000001,100
+WISDM,10,3,hdl_full,cos,F-strat,59.77999999999999,100
+WISDM,10,3,hdl_full,tuned,F-strat,62.61999999999999,100
+WISDM,10,3,blstm,ridge,F-strat,74.76000000000002,100
+WISDM,10,3,blstm,cos,F-strat,71.25999999999999,100
+WISDM,10,3,blstm,tuned,F-strat,71.24,100
+WISDM,10,3,amccnn_full,ridge,F-strat,85.22,100
+WISDM,10,3,amccnn_full,cos,F-strat,77.46,100
+WISDM,10,3,amccnn_full,tuned,F-strat,79.52000000000001,100
+WISDM,10,3,cnnlstm,ridge,F-strat,75.92,100
+WISDM,10,3,cnnlstm,cos,F-strat,65.2,100
+WISDM,10,3,cnnlstm,tuned,F-strat,76.39999999999999,100
+WISDM,10,3,deepconvlstm,ridge,F-strat,67.4,100
+WISDM,10,3,deepconvlstm,cos,F-strat,65.04,100
+WISDM,10,3,deepconvlstm,tuned,F-strat,68.86,100
+WISDM,10,3,smodnn_full,ridge,F-strat,66.21999999999998,100
+WISDM,10,3,smodnn_full,cos,F-strat,62.419999999999995,100
+WISDM,10,3,smodnn_full,tuned,F-strat,66.21999999999998,100
+WISDM,10,3,mccnngru,ridge,H-gait-k1-strat,59.82000000000001,100
+WISDM,10,3,mccnngru,cos,H-gait-k1-strat,61.61999999999998,100
+WISDM,10,3,mccnngru,tuned,H-gait-k1-strat,59.82000000000001,100
+WISDM,10,3,wisnet,ridge,H-gait-k1-strat,51.35999999999999,100
+WISDM,10,3,wisnet,cos,H-gait-k1-strat,53.279999999999994,100
+WISDM,10,3,wisnet,tuned,H-gait-k1-strat,52.379999999999995,100
+WISDM,10,3,hdl_full,ridge,H-gait-k1-strat,40.9,100
+WISDM,10,3,hdl_full,cos,H-gait-k1-strat,41.6,100
+WISDM,10,3,hdl_full,tuned,H-gait-k1-strat,40.879999999999995,100
+WISDM,10,3,blstm,ridge,H-gait-k1-strat,51.14000000000001,100
+WISDM,10,3,blstm,cos,H-gait-k1-strat,51.94,100
+WISDM,10,3,blstm,tuned,H-gait-k1-strat,51.06,100
+WISDM,10,3,amccnn_full,ridge,H-gait-k1-strat,58.58,100
+WISDM,10,3,amccnn_full,cos,H-gait-k1-strat,61.82,100
+WISDM,10,3,amccnn_full,tuned,H-gait-k1-strat,61.24000000000001,100
+WISDM,10,3,cnnlstm,ridge,H-gait-k1-strat,47.76,100
+WISDM,10,3,cnnlstm,cos,H-gait-k1-strat,48.86000000000001,100
+WISDM,10,3,cnnlstm,tuned,H-gait-k1-strat,48.02,100
+WISDM,10,3,deepconvlstm,ridge,H-gait-k1-strat,48.58,100
+WISDM,10,3,deepconvlstm,cos,H-gait-k1-strat,48.800000000000004,100
+WISDM,10,3,deepconvlstm,tuned,H-gait-k1-strat,49.160000000000004,100
+WISDM,10,3,smodnn_full,ridge,H-gait-k1-strat,47.879999999999995,100
+WISDM,10,3,smodnn_full,cos,H-gait-k1-strat,48.940000000000005,100
+WISDM,10,3,smodnn_full,tuned,H-gait-k1-strat,47.879999999999995,100
+WISDM,31,3,mccnngru,ridge,B,92.05000000000001,100
+WISDM,31,3,mccnngru,cos,B,95.35000000000001,100
+WISDM,31,3,mccnngru,tuned,B,93.20000000000002,100
+WISDM,31,3,wisnet,ridge,B,93.58333333333334,100
+WISDM,31,3,wisnet,cos,B,95.63333333333334,100
+WISDM,31,3,wisnet,tuned,B,94.68333333333334,100
+WISDM,31,3,hdl_full,ridge,B,84.38333333333331,100
+WISDM,31,3,hdl_full,cos,B,85.14999999999999,100
+WISDM,31,3,hdl_full,tuned,B,84.43333333333331,100
+WISDM,31,3,blstm,ridge,B,86.38333333333334,100
+WISDM,31,3,blstm,cos,B,89.56666666666668,100
+WISDM,31,3,blstm,tuned,B,85.63333333333334,100
+WISDM,31,3,amccnn_full,ridge,B,95.86666666666666,100
+WISDM,31,3,amccnn_full,cos,B,95.66666666666667,100
+WISDM,31,3,amccnn_full,tuned,B,95.98333333333333,100
+WISDM,31,3,cnnlstm,ridge,B,81.86666666666666,100
+WISDM,31,3,cnnlstm,cos,B,81.7333333333333,100
+WISDM,31,3,cnnlstm,tuned,B,81.86666666666666,100
+WISDM,31,3,deepconvlstm,ridge,B,80.24999999999999,100
+WISDM,31,3,deepconvlstm,cos,B,80.41666666666666,100
+WISDM,31,3,deepconvlstm,tuned,B,80.24999999999999,100
+WISDM,31,3,smodnn_full,ridge,B,94.83333333333333,100
+WISDM,31,3,smodnn_full,cos,B,86.13333333333331,100
+WISDM,31,3,smodnn_full,tuned,B,94.83333333333333,100
+WISDM,31,3,mccnngru,ridge,H-har-k1,91.66666666666667,100
+WISDM,31,3,mccnngru,cos,H-har-k1,93.80000000000001,100
+WISDM,31,3,mccnngru,tuned,H-har-k1,92.00000000000001,100
+WISDM,31,3,wisnet,ridge,H-har-k1,94.36666666666667,100
+WISDM,31,3,wisnet,cos,H-har-k1,95.71666666666667,100
+WISDM,31,3,wisnet,tuned,H-har-k1,94.45,100
+WISDM,31,3,hdl_full,ridge,H-har-k1,84.21666666666664,100
+WISDM,31,3,hdl_full,cos,H-har-k1,84.16666666666663,100
+WISDM,31,3,hdl_full,tuned,H-har-k1,84.24999999999997,100
+WISDM,31,3,blstm,ridge,H-har-k1,86.66666666666669,100
+WISDM,31,3,blstm,cos,H-har-k1,86.25,100
+WISDM,31,3,blstm,tuned,H-har-k1,86.60000000000001,100
+WISDM,31,3,amccnn_full,ridge,H-har-k1,94.5,100
+WISDM,31,3,amccnn_full,cos,H-har-k1,94.58333333333334,100
+WISDM,31,3,amccnn_full,tuned,H-har-k1,93.85000000000001,100
+WISDM,31,3,cnnlstm,ridge,H-har-k1,79.21666666666665,100
+WISDM,31,3,cnnlstm,cos,H-har-k1,78.69999999999999,100
+WISDM,31,3,cnnlstm,tuned,H-har-k1,79.21666666666665,100
+WISDM,31,3,deepconvlstm,ridge,H-har-k1,78.44999999999999,100
+WISDM,31,3,deepconvlstm,cos,H-har-k1,78.35,100
+WISDM,31,3,deepconvlstm,tuned,H-har-k1,78.44999999999999,100
+WISDM,31,3,smodnn_full,ridge,H-har-k1,86.58333333333331,100
+WISDM,31,3,smodnn_full,cos,H-har-k1,86.49999999999999,100
+WISDM,31,3,smodnn_full,tuned,H-har-k1,86.58333333333331,100
+WISDM,31,3,mccnngru,ridge,F,56.220000000000006,100
+WISDM,31,3,mccnngru,cos,F,61.18,100
+WISDM,31,3,mccnngru,tuned,F,56.220000000000006,100
+WISDM,31,3,wisnet,ridge,F,57.440000000000005,100
+WISDM,31,3,wisnet,cos,F,53.96000000000001,100
+WISDM,31,3,wisnet,tuned,F,62.18,100
+WISDM,31,3,hdl_full,ridge,F,51.22,100
+WISDM,31,3,hdl_full,cos,F,46.120000000000005,100
+WISDM,31,3,hdl_full,tuned,F,49.15999999999999,100
+WISDM,31,3,blstm,ridge,F,51.819999999999986,100
+WISDM,31,3,blstm,cos,F,53.98,100
+WISDM,31,3,blstm,tuned,F,49.00000000000001,100
+WISDM,31,3,amccnn_full,ridge,F,59.540000000000006,100
+WISDM,31,3,amccnn_full,cos,F,62.78,100
+WISDM,31,3,amccnn_full,tuned,F,63.62000000000001,100
+WISDM,31,3,cnnlstm,ridge,F,60.72,100
+WISDM,31,3,cnnlstm,cos,F,51.97999999999999,100
+WISDM,31,3,cnnlstm,tuned,F,62.4,100
+WISDM,31,3,deepconvlstm,ridge,F,47.32,100
+WISDM,31,3,deepconvlstm,cos,F,49.660000000000004,100
+WISDM,31,3,deepconvlstm,tuned,F,49.339999999999996,100
+WISDM,31,3,smodnn_full,ridge,F,50.280000000000015,100
+WISDM,31,3,smodnn_full,cos,F,49.7,100
+WISDM,31,3,smodnn_full,tuned,F,50.280000000000015,100
+WISDM,31,3,mccnngru,ridge,H-gait-k1,48.040000000000006,100
+WISDM,31,3,mccnngru,cos,H-gait-k1,49.84,100
+WISDM,31,3,mccnngru,tuned,H-gait-k1,48.040000000000006,100
+WISDM,31,3,wisnet,ridge,H-gait-k1,43.14,100
+WISDM,31,3,wisnet,cos,H-gait-k1,43.8,100
+WISDM,31,3,wisnet,tuned,H-gait-k1,43.21999999999999,100
+WISDM,31,3,hdl_full,ridge,H-gait-k1,35.6,100
+WISDM,31,3,hdl_full,cos,H-gait-k1,35.17999999999999,100
+WISDM,31,3,hdl_full,tuned,H-gait-k1,35.64,100
+WISDM,31,3,blstm,ridge,H-gait-k1,45.53999999999999,100
+WISDM,31,3,blstm,cos,H-gait-k1,45.62,100
+WISDM,31,3,blstm,tuned,H-gait-k1,45.519999999999996,100
+WISDM,31,3,amccnn_full,ridge,H-gait-k1,47.08,100
+WISDM,31,3,amccnn_full,cos,H-gait-k1,51.660000000000004,100
+WISDM,31,3,amccnn_full,tuned,H-gait-k1,52.819999999999986,100
+WISDM,31,3,cnnlstm,ridge,H-gait-k1,41.680000000000014,100
+WISDM,31,3,cnnlstm,cos,H-gait-k1,42.599999999999994,100
+WISDM,31,3,cnnlstm,tuned,H-gait-k1,42.059999999999995,100
+WISDM,31,3,deepconvlstm,ridge,H-gait-k1,41.89999999999999,100
+WISDM,31,3,deepconvlstm,cos,H-gait-k1,42.7,100
+WISDM,31,3,deepconvlstm,tuned,H-gait-k1,42.339999999999996,100
+WISDM,31,3,smodnn_full,ridge,H-gait-k1,43.0,100
+WISDM,31,3,smodnn_full,cos,H-gait-k1,43.42,100
+WISDM,31,3,smodnn_full,tuned,H-gait-k1,43.0,100
+WISDM,31,3,mccnngru,ridge,C,99.44,100
+WISDM,31,3,mccnngru,cos,C,97.7,100
+WISDM,31,3,mccnngru,tuned,C,99.44,100
+WISDM,31,3,wisnet,ridge,C,99.04,100
+WISDM,31,3,wisnet,cos,C,98.44000000000001,100
+WISDM,31,3,wisnet,tuned,C,99.24000000000001,100
+WISDM,31,3,hdl_full,ridge,C,97.12000000000002,100
+WISDM,31,3,hdl_full,cos,C,94.33999999999999,100
+WISDM,31,3,hdl_full,tuned,C,97.10000000000001,100
+WISDM,31,3,blstm,ridge,C,95.33999999999999,100
+WISDM,31,3,blstm,cos,C,94.77999999999999,100
+WISDM,31,3,blstm,tuned,C,94.18,100
+WISDM,31,3,amccnn_full,ridge,C,97.72000000000001,100
+WISDM,31,3,amccnn_full,cos,C,96.96000000000001,100
+WISDM,31,3,amccnn_full,tuned,C,93.98000000000002,100
+WISDM,31,3,cnnlstm,ridge,C,95.42,100
+WISDM,31,3,cnnlstm,cos,C,93.42,100
+WISDM,31,3,cnnlstm,tuned,C,95.72000000000001,100
+WISDM,31,3,deepconvlstm,ridge,C,91.4,100
+WISDM,31,3,deepconvlstm,cos,C,90.28,100
+WISDM,31,3,deepconvlstm,tuned,C,91.74000000000001,100
+WISDM,31,3,smodnn_full,ridge,C,92.0,100
+WISDM,31,3,smodnn_full,cos,C,90.25999999999999,100
+WISDM,31,3,smodnn_full,tuned,C,92.0,100
+WISDM,31,3,mccnngru,ridge,D,96.58,100
+WISDM,31,3,mccnngru,cos,D,93.8,100
+WISDM,31,3,mccnngru,tuned,D,96.58,100
+WISDM,31,3,wisnet,ridge,D,96.72,100
+WISDM,31,3,wisnet,cos,D,95.50000000000001,100
+WISDM,31,3,wisnet,tuned,D,97.36,100
+WISDM,31,3,hdl_full,ridge,D,94.6,100
+WISDM,31,3,hdl_full,cos,D,91.28,100
+WISDM,31,3,hdl_full,tuned,D,94.36000000000003,100
+WISDM,31,3,blstm,ridge,D,86.96000000000001,100
+WISDM,31,3,blstm,cos,D,88.70000000000002,100
+WISDM,31,3,blstm,tuned,D,82.04,100
+WISDM,31,3,amccnn_full,ridge,D,91.17999999999999,100
+WISDM,31,3,amccnn_full,cos,D,94.26,100
+WISDM,31,3,amccnn_full,tuned,D,91.06,100
+WISDM,31,3,cnnlstm,ridge,D,88.77999999999999,100
+WISDM,31,3,cnnlstm,cos,D,89.14,100
+WISDM,31,3,cnnlstm,tuned,D,90.84,100
+WISDM,31,3,deepconvlstm,ridge,D,83.11999999999999,100
+WISDM,31,3,deepconvlstm,cos,D,83.86,100
+WISDM,31,3,deepconvlstm,tuned,D,84.71999999999998,100
+WISDM,31,3,smodnn_full,ridge,D,80.28000000000002,100
+WISDM,31,3,smodnn_full,cos,D,81.48,100
+WISDM,31,3,smodnn_full,tuned,D,80.28000000000002,100
+WISDM,31,3,mccnngru,ridge,E,91.5,100
+WISDM,31,3,mccnngru,cos,E,83.66,100
+WISDM,31,3,mccnngru,tuned,E,91.5,100
+WISDM,31,3,wisnet,ridge,E,88.97999999999999,100
+WISDM,31,3,wisnet,cos,E,78.55999999999999,100
+WISDM,31,3,wisnet,tuned,E,87.63999999999999,100
+WISDM,31,3,hdl_full,ridge,E,72.56,100
+WISDM,31,3,hdl_full,cos,E,65.36,100
+WISDM,31,3,hdl_full,tuned,E,68.80000000000001,100
+WISDM,31,3,blstm,ridge,E,83.49999999999999,100
+WISDM,31,3,blstm,cos,E,75.88,100
+WISDM,31,3,blstm,tuned,E,80.21999999999998,100
+WISDM,31,3,amccnn_full,ridge,E,91.06,100
+WISDM,31,3,amccnn_full,cos,E,82.6,100
+WISDM,31,3,amccnn_full,tuned,E,83.64,100
+WISDM,31,3,cnnlstm,ridge,E,82.96,100
+WISDM,31,3,cnnlstm,cos,E,72.12,100
+WISDM,31,3,cnnlstm,tuned,E,81.82000000000001,100
+WISDM,31,3,deepconvlstm,ridge,E,74.18,100
+WISDM,31,3,deepconvlstm,cos,E,67.22000000000001,100
+WISDM,31,3,deepconvlstm,tuned,E,74.24000000000001,100
+WISDM,31,3,smodnn_full,ridge,E,79.22,100
+WISDM,31,3,smodnn_full,cos,E,70.76000000000002,100
+WISDM,31,3,smodnn_full,tuned,E,79.22,100
+WISDM,31,3,mccnngru,ridge,D-strat,98.56,100
+WISDM,31,3,mccnngru,cos,D-strat,96.86000000000001,100
+WISDM,31,3,mccnngru,tuned,D-strat,98.56,100
+WISDM,31,3,wisnet,ridge,D-strat,98.66,100
+WISDM,31,3,wisnet,cos,D-strat,97.70000000000002,100
+WISDM,31,3,wisnet,tuned,D-strat,99.06,100
+WISDM,31,3,hdl_full,ridge,D-strat,96.35999999999997,100
+WISDM,31,3,hdl_full,cos,D-strat,94.69999999999999,100
+WISDM,31,3,hdl_full,tuned,D-strat,96.01999999999998,100
+WISDM,31,3,blstm,ridge,D-strat,92.3,100
+WISDM,31,3,blstm,cos,D-strat,93.59999999999998,100
+WISDM,31,3,blstm,tuned,D-strat,89.26000000000002,100
+WISDM,31,3,amccnn_full,ridge,D-strat,97.00000000000001,100
+WISDM,31,3,amccnn_full,cos,D-strat,95.74000000000001,100
+WISDM,31,3,amccnn_full,tuned,D-strat,93.32,100
+WISDM,31,3,cnnlstm,ridge,D-strat,93.16,100
+WISDM,31,3,cnnlstm,cos,D-strat,92.94,100
+WISDM,31,3,cnnlstm,tuned,D-strat,94.07999999999998,100
+WISDM,31,3,deepconvlstm,ridge,D-strat,87.57999999999998,100
+WISDM,31,3,deepconvlstm,cos,D-strat,88.88,100
+WISDM,31,3,deepconvlstm,tuned,D-strat,89.36,100
+WISDM,31,3,smodnn_full,ridge,D-strat,87.34,100
+WISDM,31,3,smodnn_full,cos,D-strat,86.32000000000001,100
+WISDM,31,3,smodnn_full,tuned,D-strat,87.34,100
+WISDM,31,3,mccnngru,ridge,F-strat,81.31999999999998,100
+WISDM,31,3,mccnngru,cos,F-strat,79.89999999999999,100
+WISDM,31,3,mccnngru,tuned,F-strat,81.31999999999998,100
+WISDM,31,3,wisnet,ridge,F-strat,79.12,100
+WISDM,31,3,wisnet,cos,F-strat,73.66,100
+WISDM,31,3,wisnet,tuned,F-strat,80.36,100
+WISDM,31,3,hdl_full,ridge,F-strat,64.46,100
+WISDM,31,3,hdl_full,cos,F-strat,60.199999999999996,100
+WISDM,31,3,hdl_full,tuned,F-strat,61.1,100
+WISDM,31,3,blstm,ridge,F-strat,71.24,100
+WISDM,31,3,blstm,cos,F-strat,72.68,100
+WISDM,31,3,blstm,tuned,F-strat,68.56,100
+WISDM,31,3,amccnn_full,ridge,F-strat,84.3,100
+WISDM,31,3,amccnn_full,cos,F-strat,76.90000000000002,100
+WISDM,31,3,amccnn_full,tuned,F-strat,78.66000000000001,100
+WISDM,31,3,cnnlstm,ridge,F-strat,74.24,100
+WISDM,31,3,cnnlstm,cos,F-strat,66.62,100
+WISDM,31,3,cnnlstm,tuned,F-strat,74.18000000000002,100
+WISDM,31,3,deepconvlstm,ridge,F-strat,64.96,100
+WISDM,31,3,deepconvlstm,cos,F-strat,63.019999999999996,100
+WISDM,31,3,deepconvlstm,tuned,F-strat,66.16000000000001,100
+WISDM,31,3,smodnn_full,ridge,F-strat,65.08,100
+WISDM,31,3,smodnn_full,cos,F-strat,62.74000000000001,100
+WISDM,31,3,smodnn_full,tuned,F-strat,65.08,100
+WISDM,31,3,mccnngru,ridge,H-gait-k1-strat,54.99999999999999,100
+WISDM,31,3,mccnngru,cos,H-gait-k1-strat,57.18000000000001,100
+WISDM,31,3,mccnngru,tuned,H-gait-k1-strat,54.99999999999999,100
+WISDM,31,3,wisnet,ridge,H-gait-k1-strat,51.04,100
+WISDM,31,3,wisnet,cos,H-gait-k1-strat,51.4,100
+WISDM,31,3,wisnet,tuned,H-gait-k1-strat,51.92000000000001,100
+WISDM,31,3,hdl_full,ridge,H-gait-k1-strat,42.58,100
+WISDM,31,3,hdl_full,cos,H-gait-k1-strat,42.46000000000001,100
+WISDM,31,3,hdl_full,tuned,H-gait-k1-strat,42.63999999999999,100
+WISDM,31,3,blstm,ridge,H-gait-k1-strat,52.07999999999999,100
+WISDM,31,3,blstm,cos,H-gait-k1-strat,53.12,100
+WISDM,31,3,blstm,tuned,H-gait-k1-strat,52.07999999999999,100
+WISDM,31,3,amccnn_full,ridge,H-gait-k1-strat,56.52,100
+WISDM,31,3,amccnn_full,cos,H-gait-k1-strat,60.4,100
+WISDM,31,3,amccnn_full,tuned,H-gait-k1-strat,59.56,100
+WISDM,31,3,cnnlstm,ridge,H-gait-k1-strat,47.019999999999996,100
+WISDM,31,3,cnnlstm,cos,H-gait-k1-strat,47.98,100
+WISDM,31,3,cnnlstm,tuned,H-gait-k1-strat,47.300000000000004,100
+WISDM,31,3,deepconvlstm,ridge,H-gait-k1-strat,46.919999999999995,100
+WISDM,31,3,deepconvlstm,cos,H-gait-k1-strat,47.72,100
+WISDM,31,3,deepconvlstm,tuned,H-gait-k1-strat,47.36,100
+WISDM,31,3,smodnn_full,ridge,H-gait-k1-strat,47.68,100
+WISDM,31,3,smodnn_full,cos,H-gait-k1-strat,48.080000000000005,100
+WISDM,31,3,smodnn_full,tuned,H-gait-k1-strat,47.68,100
+WISDM,20,3,mccnngru,ridge,B,99.78888888888889,100
+WISDM,20,3,mccnngru,cos,B,99.75555555555557,100
+WISDM,20,3,mccnngru,tuned,B,99.93333333333334,100
+WISDM,20,3,wisnet,ridge,B,99.37777777777778,100
+WISDM,20,3,wisnet,cos,B,99.7,100
+WISDM,20,3,wisnet,tuned,B,99.66666666666667,100
+WISDM,20,3,hdl_full,ridge,B,99.9,100
+WISDM,20,3,hdl_full,cos,B,100.0,100
+WISDM,20,3,hdl_full,tuned,B,99.95555555555555,100
+WISDM,20,3,blstm,ridge,B,95.18888888888888,100
+WISDM,20,3,blstm,cos,B,95.55555555555554,100
+WISDM,20,3,blstm,tuned,B,95.14444444444445,100
+WISDM,20,3,amccnn_full,ridge,B,99.96666666666667,100
+WISDM,20,3,amccnn_full,cos,B,100.0,100
+WISDM,20,3,amccnn_full,tuned,B,99.96666666666667,100
+WISDM,20,3,cnnlstm,ridge,B,99.84444444444445,100
+WISDM,20,3,cnnlstm,cos,B,99.37777777777778,100
+WISDM,20,3,cnnlstm,tuned,B,99.84444444444445,100
+WISDM,20,3,deepconvlstm,ridge,B,97.82222222222222,100
+WISDM,20,3,deepconvlstm,cos,B,97.8,100
+WISDM,20,3,deepconvlstm,tuned,B,97.82222222222222,100
+WISDM,20,3,smodnn_full,ridge,B,97.96666666666667,100
+WISDM,20,3,smodnn_full,cos,B,97.81111111111112,100
+WISDM,20,3,smodnn_full,tuned,B,97.96666666666667,100
+WISDM,20,3,mccnngru,ridge,H-har-k1,98.43333333333334,100
+WISDM,20,3,mccnngru,cos,H-har-k1,98.30000000000001,100
+WISDM,20,3,mccnngru,tuned,H-har-k1,98.46666666666667,100
+WISDM,20,3,wisnet,ridge,H-har-k1,96.35555555555557,100
+WISDM,20,3,wisnet,cos,H-har-k1,95.9,100
+WISDM,20,3,wisnet,tuned,H-har-k1,96.84444444444443,100
+WISDM,20,3,hdl_full,ridge,H-har-k1,98.69999999999999,100
+WISDM,20,3,hdl_full,cos,H-har-k1,98.36666666666667,100
+WISDM,20,3,hdl_full,tuned,H-har-k1,98.61111111111111,100
+WISDM,20,3,blstm,ridge,H-har-k1,91.78888888888888,100
+WISDM,20,3,blstm,cos,H-har-k1,90.96666666666668,100
+WISDM,20,3,blstm,tuned,H-har-k1,91.58888888888889,100
+WISDM,20,3,amccnn_full,ridge,H-har-k1,98.66666666666666,100
+WISDM,20,3,amccnn_full,cos,H-har-k1,98.66666666666667,100
+WISDM,20,3,amccnn_full,tuned,H-har-k1,98.82222222222222,100
+WISDM,20,3,cnnlstm,ridge,H-har-k1,97.04444444444445,100
+WISDM,20,3,cnnlstm,cos,H-har-k1,92.76666666666667,100
+WISDM,20,3,cnnlstm,tuned,H-har-k1,97.04444444444445,100
+WISDM,20,3,deepconvlstm,ridge,H-har-k1,95.14444444444446,100
+WISDM,20,3,deepconvlstm,cos,H-har-k1,93.43333333333335,100
+WISDM,20,3,deepconvlstm,tuned,H-har-k1,95.14444444444446,100
+WISDM,20,3,smodnn_full,ridge,H-har-k1,96.14444444444447,100
+WISDM,20,3,smodnn_full,cos,H-har-k1,96.13333333333334,100
+WISDM,20,3,smodnn_full,tuned,H-har-k1,96.14444444444447,100
+WISDM,20,3,mccnngru,ridge,F,56.66,100
+WISDM,20,3,mccnngru,cos,F,61.3,100
+WISDM,20,3,mccnngru,tuned,F,56.66,100
+WISDM,20,3,wisnet,ridge,F,58.4,100
+WISDM,20,3,wisnet,cos,F,53.44000000000001,100
+WISDM,20,3,wisnet,tuned,F,63.59999999999999,100
+WISDM,20,3,hdl_full,ridge,F,50.85999999999999,100
+WISDM,20,3,hdl_full,cos,F,47.00000000000001,100
+WISDM,20,3,hdl_full,tuned,F,47.879999999999995,100
+WISDM,20,3,blstm,ridge,F,49.7,100
+WISDM,20,3,blstm,cos,F,55.17999999999999,100
+WISDM,20,3,blstm,tuned,F,47.099999999999994,100
+WISDM,20,3,amccnn_full,ridge,F,56.08,100
+WISDM,20,3,amccnn_full,cos,F,59.12,100
+WISDM,20,3,amccnn_full,tuned,F,60.28,100
+WISDM,20,3,cnnlstm,ridge,F,59.440000000000005,100
+WISDM,20,3,cnnlstm,cos,F,48.739999999999995,100
+WISDM,20,3,cnnlstm,tuned,F,61.5,100
+WISDM,20,3,deepconvlstm,ridge,F,47.99999999999999,100
+WISDM,20,3,deepconvlstm,cos,F,47.22000000000001,100
+WISDM,20,3,deepconvlstm,tuned,F,50.6,100
+WISDM,20,3,smodnn_full,ridge,F,46.9,100
+WISDM,20,3,smodnn_full,cos,F,46.760000000000005,100
+WISDM,20,3,smodnn_full,tuned,F,46.9,100
+WISDM,20,3,mccnngru,ridge,H-gait-k1,49.28000000000001,100
+WISDM,20,3,mccnngru,cos,H-gait-k1,50.5,100
+WISDM,20,3,mccnngru,tuned,H-gait-k1,49.28000000000001,100
+WISDM,20,3,wisnet,ridge,H-gait-k1,42.6,100
+WISDM,20,3,wisnet,cos,H-gait-k1,42.3,100
+WISDM,20,3,wisnet,tuned,H-gait-k1,42.040000000000006,100
+WISDM,20,3,hdl_full,ridge,H-gait-k1,38.379999999999995,100
+WISDM,20,3,hdl_full,cos,H-gait-k1,38.04,100
+WISDM,20,3,hdl_full,tuned,H-gait-k1,38.400000000000006,100
+WISDM,20,3,blstm,ridge,H-gait-k1,45.959999999999994,100
+WISDM,20,3,blstm,cos,H-gait-k1,46.620000000000005,100
+WISDM,20,3,blstm,tuned,H-gait-k1,45.919999999999995,100
+WISDM,20,3,amccnn_full,ridge,H-gait-k1,47.64000000000001,100
+WISDM,20,3,amccnn_full,cos,H-gait-k1,52.459999999999994,100
+WISDM,20,3,amccnn_full,tuned,H-gait-k1,52.78,100
+WISDM,20,3,cnnlstm,ridge,H-gait-k1,43.620000000000005,100
+WISDM,20,3,cnnlstm,cos,H-gait-k1,43.9,100
+WISDM,20,3,cnnlstm,tuned,H-gait-k1,44.3,100
+WISDM,20,3,deepconvlstm,ridge,H-gait-k1,40.64,100
+WISDM,20,3,deepconvlstm,cos,H-gait-k1,39.879999999999995,100
+WISDM,20,3,deepconvlstm,tuned,H-gait-k1,40.900000000000006,100
+WISDM,20,3,smodnn_full,ridge,H-gait-k1,43.63999999999999,100
+WISDM,20,3,smodnn_full,cos,H-gait-k1,45.040000000000006,100
+WISDM,20,3,smodnn_full,tuned,H-gait-k1,43.63999999999999,100
+WISDM,20,3,mccnngru,ridge,C,98.74,100
+WISDM,20,3,mccnngru,cos,C,96.53999999999999,100
+WISDM,20,3,mccnngru,tuned,C,98.74,100
+WISDM,20,3,wisnet,ridge,C,98.7,100
+WISDM,20,3,wisnet,cos,C,95.43999999999998,100
+WISDM,20,3,wisnet,tuned,C,98.38000000000001,100
+WISDM,20,3,hdl_full,ridge,C,96.0,100
+WISDM,20,3,hdl_full,cos,C,93.38000000000001,100
+WISDM,20,3,hdl_full,tuned,C,95.92,100
+WISDM,20,3,blstm,ridge,C,95.45999999999998,100
+WISDM,20,3,blstm,cos,C,92.62,100
+WISDM,20,3,blstm,tuned,C,93.93999999999998,100
+WISDM,20,3,amccnn_full,ridge,C,97.25999999999999,100
+WISDM,20,3,amccnn_full,cos,C,95.82000000000001,100
+WISDM,20,3,amccnn_full,tuned,C,94.36000000000001,100
+WISDM,20,3,cnnlstm,ridge,C,94.56000000000002,100
+WISDM,20,3,cnnlstm,cos,C,92.64000000000001,100
+WISDM,20,3,cnnlstm,tuned,C,94.62,100
+WISDM,20,3,deepconvlstm,ridge,C,91.13999999999999,100
+WISDM,20,3,deepconvlstm,cos,C,89.06000000000002,100
+WISDM,20,3,deepconvlstm,tuned,C,91.3,100
+WISDM,20,3,smodnn_full,ridge,C,90.69999999999999,100
+WISDM,20,3,smodnn_full,cos,C,84.36,100
+WISDM,20,3,smodnn_full,tuned,C,90.69999999999999,100
+WISDM,20,3,mccnngru,ridge,D,96.4,100
+WISDM,20,3,mccnngru,cos,D,92.72,100
+WISDM,20,3,mccnngru,tuned,D,96.4,100
+WISDM,20,3,wisnet,ridge,D,96.42,100
+WISDM,20,3,wisnet,cos,D,91.98,100
+WISDM,20,3,wisnet,tuned,D,96.05999999999999,100
+WISDM,20,3,hdl_full,ridge,D,92.18,100
+WISDM,20,3,hdl_full,cos,D,91.5,100
+WISDM,20,3,hdl_full,tuned,D,92.53999999999999,100
+WISDM,20,3,blstm,ridge,D,87.27999999999999,100
+WISDM,20,3,blstm,cos,D,88.38000000000001,100
+WISDM,20,3,blstm,tuned,D,83.11999999999999,100
+WISDM,20,3,amccnn_full,ridge,D,89.88,100
+WISDM,20,3,amccnn_full,cos,D,93.0,100
+WISDM,20,3,amccnn_full,tuned,D,92.11999999999999,100
+WISDM,20,3,cnnlstm,ridge,D,87.14000000000001,100
+WISDM,20,3,cnnlstm,cos,D,87.18,100
+WISDM,20,3,cnnlstm,tuned,D,88.54,100
+WISDM,20,3,deepconvlstm,ridge,D,78.86,100
+WISDM,20,3,deepconvlstm,cos,D,79.88000000000001,100
+WISDM,20,3,deepconvlstm,tuned,D,80.56,100
+WISDM,20,3,smodnn_full,ridge,D,77.96000000000001,100
+WISDM,20,3,smodnn_full,cos,D,75.72,100
+WISDM,20,3,smodnn_full,tuned,D,77.96000000000001,100
+WISDM,20,3,mccnngru,ridge,E,92.12000000000002,100
+WISDM,20,3,mccnngru,cos,E,83.69999999999999,100
+WISDM,20,3,mccnngru,tuned,E,92.12000000000002,100
+WISDM,20,3,wisnet,ridge,E,88.67999999999999,100
+WISDM,20,3,wisnet,cos,E,76.03999999999999,100
+WISDM,20,3,wisnet,tuned,E,86.54,100
+WISDM,20,3,hdl_full,ridge,E,72.42,100
+WISDM,20,3,hdl_full,cos,E,64.96,100
+WISDM,20,3,hdl_full,tuned,E,68.13999999999999,100
+WISDM,20,3,blstm,ridge,E,82.12,100
+WISDM,20,3,blstm,cos,E,76.8,100
+WISDM,20,3,blstm,tuned,E,78.64,100
+WISDM,20,3,amccnn_full,ridge,E,91.32000000000001,100
+WISDM,20,3,amccnn_full,cos,E,82.66,100
+WISDM,20,3,amccnn_full,tuned,E,83.28,100
+WISDM,20,3,cnnlstm,ridge,E,83.02,100
+WISDM,20,3,cnnlstm,cos,E,71.72,100
+WISDM,20,3,cnnlstm,tuned,E,81.78,100
+WISDM,20,3,deepconvlstm,ridge,E,73.32000000000002,100
+WISDM,20,3,deepconvlstm,cos,E,65.16000000000001,100
+WISDM,20,3,deepconvlstm,tuned,E,73.4,100
+WISDM,20,3,smodnn_full,ridge,E,77.86,100
+WISDM,20,3,smodnn_full,cos,E,68.46000000000001,100
+WISDM,20,3,smodnn_full,tuned,E,77.86,100
+WISDM,20,3,mccnngru,ridge,D-strat,99.30000000000001,100
+WISDM,20,3,mccnngru,cos,D-strat,96.26000000000002,100
+WISDM,20,3,mccnngru,tuned,D-strat,99.30000000000001,100
+WISDM,20,3,wisnet,ridge,D-strat,98.92,100
+WISDM,20,3,wisnet,cos,D-strat,94.53999999999999,100
+WISDM,20,3,wisnet,tuned,D-strat,98.48,100
+WISDM,20,3,hdl_full,ridge,D-strat,95.16,100
+WISDM,20,3,hdl_full,cos,D-strat,93.05999999999999,100
+WISDM,20,3,hdl_full,tuned,D-strat,94.96,100
+WISDM,20,3,blstm,ridge,D-strat,91.6,100
+WISDM,20,3,blstm,cos,D-strat,90.58,100
+WISDM,20,3,blstm,tuned,D-strat,88.58000000000001,100
+WISDM,20,3,amccnn_full,ridge,D-strat,97.58,100
+WISDM,20,3,amccnn_full,cos,D-strat,95.24,100
+WISDM,20,3,amccnn_full,tuned,D-strat,93.9,100
+WISDM,20,3,cnnlstm,ridge,D-strat,90.88000000000001,100
+WISDM,20,3,cnnlstm,cos,D-strat,89.66,100
+WISDM,20,3,cnnlstm,tuned,D-strat,91.58000000000001,100
+WISDM,20,3,deepconvlstm,ridge,D-strat,90.42,100
+WISDM,20,3,deepconvlstm,cos,D-strat,88.21999999999998,100
+WISDM,20,3,deepconvlstm,tuned,D-strat,91.06000000000002,100
+WISDM,20,3,smodnn_full,ridge,D-strat,85.08,100
+WISDM,20,3,smodnn_full,cos,D-strat,80.19999999999999,100
+WISDM,20,3,smodnn_full,tuned,D-strat,85.08,100
+WISDM,20,3,mccnngru,ridge,F-strat,83.33999999999999,100
+WISDM,20,3,mccnngru,cos,F-strat,81.44000000000001,100
+WISDM,20,3,mccnngru,tuned,F-strat,83.33999999999999,100
+WISDM,20,3,wisnet,ridge,F-strat,78.67999999999999,100
+WISDM,20,3,wisnet,cos,F-strat,72.41999999999999,100
+WISDM,20,3,wisnet,tuned,F-strat,80.32,100
+WISDM,20,3,hdl_full,ridge,F-strat,66.98,100
+WISDM,20,3,hdl_full,cos,F-strat,59.720000000000006,100
+WISDM,20,3,hdl_full,tuned,F-strat,64.3,100
+WISDM,20,3,blstm,ridge,F-strat,72.08000000000001,100
+WISDM,20,3,blstm,cos,F-strat,72.24000000000001,100
+WISDM,20,3,blstm,tuned,F-strat,69.7,100
+WISDM,20,3,amccnn_full,ridge,F-strat,81.41999999999999,100
+WISDM,20,3,amccnn_full,cos,F-strat,77.04000000000002,100
+WISDM,20,3,amccnn_full,tuned,F-strat,78.28,100
+WISDM,20,3,cnnlstm,ridge,F-strat,72.84,100
+WISDM,20,3,cnnlstm,cos,F-strat,67.31999999999998,100
+WISDM,20,3,cnnlstm,tuned,F-strat,72.82,100
+WISDM,20,3,deepconvlstm,ridge,F-strat,64.83999999999999,100
+WISDM,20,3,deepconvlstm,cos,F-strat,63.64000000000001,100
+WISDM,20,3,deepconvlstm,tuned,F-strat,66.88000000000001,100
+WISDM,20,3,smodnn_full,ridge,F-strat,64.92,100
+WISDM,20,3,smodnn_full,cos,F-strat,60.81999999999999,100
+WISDM,20,3,smodnn_full,tuned,F-strat,64.92,100
+WISDM,20,3,mccnngru,ridge,H-gait-k1-strat,56.96,100
+WISDM,20,3,mccnngru,cos,H-gait-k1-strat,58.379999999999995,100
+WISDM,20,3,mccnngru,tuned,H-gait-k1-strat,56.96,100
+WISDM,20,3,wisnet,ridge,H-gait-k1-strat,48.42,100
+WISDM,20,3,wisnet,cos,H-gait-k1-strat,48.760000000000005,100
+WISDM,20,3,wisnet,tuned,H-gait-k1-strat,48.68,100
+WISDM,20,3,hdl_full,ridge,H-gait-k1-strat,42.0,100
+WISDM,20,3,hdl_full,cos,H-gait-k1-strat,41.540000000000006,100
+WISDM,20,3,hdl_full,tuned,H-gait-k1-strat,41.879999999999995,100
+WISDM,20,3,blstm,ridge,H-gait-k1-strat,50.93999999999998,100
+WISDM,20,3,blstm,cos,H-gait-k1-strat,52.35999999999999,100
+WISDM,20,3,blstm,tuned,H-gait-k1-strat,50.89999999999999,100
+WISDM,20,3,amccnn_full,ridge,H-gait-k1-strat,56.279999999999994,100
+WISDM,20,3,amccnn_full,cos,H-gait-k1-strat,59.20000000000001,100
+WISDM,20,3,amccnn_full,tuned,H-gait-k1-strat,58.740000000000016,100
+WISDM,20,3,cnnlstm,ridge,H-gait-k1-strat,47.63999999999999,100
+WISDM,20,3,cnnlstm,cos,H-gait-k1-strat,49.63999999999999,100
+WISDM,20,3,cnnlstm,tuned,H-gait-k1-strat,48.239999999999995,100
+WISDM,20,3,deepconvlstm,ridge,H-gait-k1-strat,45.099999999999994,100
+WISDM,20,3,deepconvlstm,cos,H-gait-k1-strat,46.11999999999999,100
+WISDM,20,3,deepconvlstm,tuned,H-gait-k1-strat,45.5,100
+WISDM,20,3,smodnn_full,ridge,H-gait-k1-strat,45.24,100
+WISDM,20,3,smodnn_full,cos,H-gait-k1-strat,46.739999999999995,100
+WISDM,20,3,smodnn_full,tuned,H-gait-k1-strat,45.24,100
